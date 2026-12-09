@@ -328,3 +328,5 @@ f7ca6b|Compartit: %s
 591804|Obre el contingut: %s
 f4f486|Historial: %s
 2396c6|Reps aquest correu perquè les notificacions de SmokyPost estan activades a %1$s. Canvia aquí qui les rep o desactiva-les: %2$s
+c96e4d|Tria d'on vols suprimir les publicacions compartides. L'element en si es queda al teu lloc web.
+450ae4|Tria almenys una plataforma d'on suprimir.

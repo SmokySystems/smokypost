@@ -328,3 +328,5 @@ f7ca6b|Distribuit: %s
 591804|Deschide conținutul: %s
 f4f486|Istoric: %s
 2396c6|Primești acest e-mail pentru că notificările SmokyPost sunt activate pentru %1$s. Schimbă aici cine le primește sau dezactivează-le: %2$s
+c96e4d|Alege de unde să ștergi postările distribuite. Elementul în sine rămâne pe site-ul tău.
+450ae4|Alege cel puțin o platformă de pe care să ștergi.

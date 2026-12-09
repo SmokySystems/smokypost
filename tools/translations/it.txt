@@ -328,3 +328,5 @@ f7ca6b|Condiviso: %s
 591804|Apri il contenuto: %s
 f4f486|Cronologia: %s
 2396c6|Ricevi questa e-mail perché le notifiche di SmokyPost sono attive per %1$s. Cambia chi le riceve o disattivale qui: %2$s
+c96e4d|Scegli da dove eliminare i post condivisi. Il contenuto resta sul tuo sito.
+450ae4|Scegli almeno una piattaforma da cui eliminare.

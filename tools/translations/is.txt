@@ -328,3 +328,5 @@ f7ca6b|Deilt: %s
 591804|Opna efnið: %s
 f4f486|Ferill: %s
 2396c6|Þú færð þennan tölvupóst vegna þess að tilkynningar SmokyPost eru virkar fyrir %1$s. Breyttu hér hverjir fá þær eða slökktu á þeim: %2$s
+c96e4d|Veldu hvaðan á að eyða deildum færslum. Atriðið sjálft helst á vefnum þínum.
+450ae4|Veldu að minnsta kosti einn vettvang til að eyða af.

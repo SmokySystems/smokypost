@@ -328,3 +328,5 @@ f7ca6b|Bendrinta: %s
 591804|Atidaryti turinį: %s
 f4f486|Istorija: %s
 2396c6|Gaunate šį el. laišką, nes „SmokyPost“ pranešimai įjungti svetainei %1$s. Čia galite pakeisti, kas juos gauna, arba juos išjungti: %2$s
+c96e4d|Pasirinkite, iš kur ištrinti bendrintus įrašus. Pats elementas lieka jūsų svetainėje.
+450ae4|Pasirinkite bent vieną platformą, iš kurios trinti.

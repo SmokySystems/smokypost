@@ -328,3 +328,5 @@ f7ca6b|Compartilhado: %s
 591804|Abrir o conteúdo: %s
 f4f486|Histórico: %s
 2396c6|Você recebe este e-mail porque as notificações do SmokyPost estão ativadas em %1$s. Altere quem as recebe ou desative aqui: %2$s
+c96e4d|Escolha onde excluir os posts compartilhados. O item em si permanece no seu site.
+450ae4|Escolha pelo menos uma plataforma para excluir.

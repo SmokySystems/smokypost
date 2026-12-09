@@ -328,3 +328,5 @@ f7ca6b|Delt: %s
 591804|Åpne innlegget: %s
 f4f486|Historikk: %s
 2396c6|Du får denne e-posten fordi SmokyPost-varsler er slått på for %1$s. Endre hvem som får dem, eller slå dem av, her: %2$s
+c96e4d|Velg hvor de delte innleggene skal slettes. Selve innlegget blir værende på nettstedet ditt.
+450ae4|Velg minst én plattform du vil slette fra.

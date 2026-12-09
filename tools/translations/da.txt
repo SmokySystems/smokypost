@@ -328,3 +328,5 @@ f7ca6b|Delt: %s
 591804|Åbn indlægget: %s
 f4f486|Historik: %s
 2396c6|Du får denne e-mail, fordi SmokyPost-notifikationer er slået til for %1$s. Skift, hvem der får dem, eller slå dem fra her: %2$s
+c96e4d|Vælg, hvor de delte opslag skal slettes. Selve indlægget bliver på dit websted.
+450ae4|Vælg mindst én platform at slette fra.

@@ -328,3 +328,5 @@ f7ca6b|Kopīgots: %s
 591804|Atvērt saturu: %s
 f4f486|Vēsture: %s
 2396c6|Jūs saņemat šo e-pastu, jo SmokyPost paziņojumi ir ieslēgti vietnei %1$s. Šeit varat mainīt, kas tos saņem, vai izslēgt tos: %2$s
+c96e4d|Izvēlieties, no kurienes dzēst kopīgotos ierakstus. Pats vienums paliek jūsu vietnē.
+450ae4|Izvēlieties vismaz vienu platformu, no kuras dzēst.

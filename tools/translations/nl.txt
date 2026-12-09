@@ -328,3 +328,5 @@ f7ca6b|Gedeeld: %s
 591804|Bericht openen: %s
 f4f486|Geschiedenis: %s
 2396c6|Je krijgt deze e-mail omdat de SmokyPost-meldingen aanstaan voor %1$s. Wijzig wie ze krijgt, of zet ze uit, hier: %2$s
+c96e4d|Kies waar de gedeelde berichten verwijderd moeten worden. Het item zelf blijft op uw site staan.
+450ae4|Kies minstens één platform om van te verwijderen.

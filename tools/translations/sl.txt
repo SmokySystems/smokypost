@@ -328,3 +328,5 @@ f7ca6b|Deljeno: %s
 591804|Odpri vsebino: %s
 f4f486|Zgodovina: %s
 2396c6|To e-pošto prejemate, ker so obvestila SmokyPost vklopljena za %1$s. Tukaj spremenite, kdo jih prejema, ali jih izklopite: %2$s
+c96e4d|Izberite, s katerih platform želite izbrisati deljene objave. Sam element ostane na vašem spletnem mestu.
+450ae4|Izberite vsaj eno platformo, s katere brišete.

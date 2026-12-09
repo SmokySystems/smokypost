@@ -328,3 +328,5 @@ f7ca6b|Dibagikan: %s
 591804|Buka konten: %s
 f4f486|Riwayat: %s
 2396c6|Anda menerima e-mail ini karena notifikasi SmokyPost aktif untuk %1$s. Ubah siapa yang menerimanya, atau matikan di sini: %2$s
+c96e4d|Pilih dari mana postingan yang dibagikan akan dihapus. Itemnya sendiri tetap ada di situs Anda.
+450ae4|Pilih setidaknya satu platform untuk dihapus.
