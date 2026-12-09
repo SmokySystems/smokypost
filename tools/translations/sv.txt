@@ -328,3 +328,5 @@ f7ca6b|Delat: %s
 591804|Öppna inlägget: %s
 f4f486|Historik: %s
 2396c6|Du får det här mejlet eftersom SmokyPosts aviseringar är aktiverade för %1$s. Ändra vem som får dem, eller stäng av dem, här: %2$s
+c96e4d|Välj var de delade inläggen ska tas bort. Själva inlägget finns kvar på din webbplats.
+450ae4|Välj minst en plattform att ta bort från.

@@ -328,3 +328,5 @@ f7ca6b|Partagé : %s
 591804|Ouvrir le contenu : %s
 f4f486|Historique : %s
 2396c6|Vous recevez cet e-mail car les notifications SmokyPost sont activées pour %1$s. Modifiez les destinataires ou désactivez-les ici : %2$s
+c96e4d|Choisissez où supprimer les publications partagées. Le contenu lui-même reste sur votre site.
+450ae4|Choisissez au moins une plateforme sur laquelle supprimer.

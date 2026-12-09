@@ -328,3 +328,5 @@ f7ca6b|Udostępniono: %s
 591804|Otwórz treść: %s
 f4f486|Historia: %s
 2396c6|Dostajesz ten e-mail, ponieważ powiadomienia SmokyPost są włączone dla %1$s. Zmień, kto je dostaje, lub wyłącz je tutaj: %2$s
+c96e4d|Wybierz, skąd usunąć udostępnione posty. Sam element pozostaje w Twojej witrynie.
+450ae4|Wybierz co najmniej jedną platformę, z której usunąć.

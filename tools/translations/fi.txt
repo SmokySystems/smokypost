@@ -328,3 +328,5 @@ f7ca6b|Jaettu: %s
 591804|Avaa sisältö: %s
 f4f486|Historia: %s
 2396c6|Saat tämän sähköpostin, koska SmokyPostin ilmoitukset ovat käytössä sivustolla %1$s. Muuta tästä, kuka niitä saa, tai poista ne käytöstä: %2$s
+c96e4d|Valitse, mistä jaetut julkaisut poistetaan. Itse sisältö jää sivustollesi.
+450ae4|Valitse vähintään yksi palvelu, josta poistetaan.

@@ -328,3 +328,5 @@ f7ca6b|Sdíleno: %s
 591804|Otevřít obsah: %s
 f4f486|Historie: %s
 2396c6|Tento e-mail dostáváte, protože jsou pro %1$s zapnutá oznámení SmokyPost. Zde můžete změnit, kdo je dostává, nebo je vypnout: %2$s
+c96e4d|Vyberte, odkud se mají sdílené příspěvky smazat. Samotná položka zůstane na vašem webu.
+450ae4|Vyberte alespoň jednu platformu, ze které se má mazat.

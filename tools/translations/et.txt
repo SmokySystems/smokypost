@@ -328,3 +328,5 @@ f7ca6b|Jagatud: %s
 591804|Ava sisu: %s
 f4f486|Ajalugu: %s
 2396c6|Saate selle e-kirja, sest SmokyPosti teavitused on saidi %1$s jaoks sisse lülitatud. Siin saate muuta, kes neid saab, või need välja lülitada: %2$s
+c96e4d|Vali, kust jagatud postitused kustutada. Sisu ise jääb sinu saidile.
+450ae4|Vali kustutamiseks vähemalt üks platvorm.
