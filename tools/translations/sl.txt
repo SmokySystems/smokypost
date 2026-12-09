@@ -239,7 +239,6 @@ d0bfeb|Ni kaj deliti: izberite vsaj eno povezano platformo.
 97c806|Za ta element ni nič načrtovano.
 4e96d7|Načrtovano deljenje je bilo preklicano.
 2b0bb4|Ni kaj preklicati: že je bilo poslano.
-e4c50f|Želite izbrisati deljene objave s platforme %s? Sam element ostane na vašem spletnem mestu.
 fe2165|Objav na platformi %s od tu ni mogoče izbrisati. Izbrišite jih sami v aplikaciji.
 0f2121|Nimate dovoljenja za spreminjanje tega elementa.
 605da5|Za ta element ni kaj brisati.

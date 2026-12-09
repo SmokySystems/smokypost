@@ -239,7 +239,6 @@ d0bfeb|Nada para compartilhar: escolha pelo menos uma plataforma conectada.
 97c806|Nada está agendado para este item.
 4e96d7|O compartilhamento agendado foi cancelado.
 2b0bb4|Nada para cancelar: já foi enviado.
-e4c50f|Excluir os posts compartilhados em %s? O item em si permanece no seu site.
 fe2165|Os posts em %s não podem ser excluídos daqui. Exclua-os você mesmo no aplicativo.
 0f2121|Você não tem permissão para alterar este item.
 605da5|Não há nada para excluir neste item.

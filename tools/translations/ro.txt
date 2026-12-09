@@ -239,7 +239,6 @@ d0bfeb|Nu este nimic de distribuit: alege cel puțin o platformă conectată.
 97c806|Nimic nu este programat pentru acest element.
 4e96d7|Distribuirea programată a fost anulată.
 2b0bb4|Nu este nimic de anulat: a fost deja trimisă.
-e4c50f|Ștergi postările distribuite de pe %s? Elementul în sine rămâne pe site-ul tău.
 fe2165|Postările de pe %s nu pot fi șterse de aici. Șterge-le singur din aplicație.
 0f2121|Nu ai permisiunea de a modifica acest element.
 605da5|Nu este nimic de șters pentru acest element.

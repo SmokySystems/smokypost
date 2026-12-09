@@ -239,7 +239,6 @@ d0bfeb|Nichts zu teilen: Wählen Sie mindestens eine verbundene Plattform.
 97c806|Für diesen Beitrag ist nichts geplant.
 4e96d7|Das geplante Teilen wurde abgebrochen.
 2b0bb4|Nichts abzubrechen: Es wurde bereits gesendet.
-e4c50f|Die geteilten Posts auf %s löschen? Der Beitrag selbst bleibt auf Ihrer Website.
 fe2165|Posts auf %s können von hier aus nicht gelöscht werden. Löschen Sie sie selbst in der App.
 0f2121|Sie dürfen diesen Beitrag nicht ändern.
 605da5|Für diesen Beitrag gibt es nichts zu löschen.

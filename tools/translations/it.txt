@@ -239,7 +239,6 @@ d0bfeb|Niente da condividere: scegli almeno una piattaforma collegata.
 97c806|Per questo contenuto non è pianificato nulla.
 4e96d7|La condivisione pianificata è stata annullata.
 2b0bb4|Niente da annullare: è già stato inviato.
-e4c50f|Eliminare i post condivisi da %s? Il contenuto resta sul tuo sito.
 fe2165|I post su %s non possono essere eliminati da qui. Eliminali tu stesso nell’app.
 0f2121|Non sei autorizzato a modificare questo contenuto.
 605da5|Non c’è nulla da eliminare per questo contenuto.

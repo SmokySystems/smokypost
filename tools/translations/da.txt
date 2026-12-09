@@ -239,7 +239,6 @@ d0bfeb|Intet at dele: vælg mindst én forbundet platform.
 97c806|Intet er planlagt for dette indlæg.
 4e96d7|Den planlagte deling blev annulleret.
 2b0bb4|Intet at annullere: den er allerede sendt.
-e4c50f|Vil du slette de delte opslag fra %s? Selve indlægget bliver på dit websted.
 fe2165|Opslag på %s kan ikke slettes herfra. Slet dem selv i appen.
 0f2121|Du har ikke tilladelse til at ændre dette indlæg.
 605da5|Der er intet at slette for dette indlæg.

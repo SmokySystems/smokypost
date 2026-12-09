@@ -239,7 +239,6 @@ d0bfeb|Pole midagi jagada: vali vähemalt üks ühendatud platvorm.
 97c806|Selle sisu jaoks pole midagi ajastatud.
 4e96d7|Ajastatud jagamine tühistati.
 2b0bb4|Pole midagi tühistada: see on juba saadetud.
-e4c50f|Kas kustutada jagatud postitused platvormilt %s? Sisu ise jääb sinu saidile.
 fe2165|Platvormi %s postitusi ei saa siit kustutada. Kustuta need ise rakenduses.
 0f2121|Sul pole luba seda sisu muuta.
 605da5|Selle sisu jaoks pole midagi kustutada.

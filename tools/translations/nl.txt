@@ -239,7 +239,6 @@ d0bfeb|Niets om te delen: kies ten minste één gekoppeld platform.
 97c806|Er is niets gepland voor dit item.
 4e96d7|Het geplande delen is geannuleerd.
 2b0bb4|Niets te annuleren: het is al verzonden.
-e4c50f|De gedeelde berichten op %s verwijderen? Het item zelf blijft op uw site staan.
 fe2165|Berichten op %s kunnen hier niet worden verwijderd. Verwijder ze zelf in de app.
 0f2121|U mag dit item niet wijzigen.
 605da5|Er is niets te verwijderen voor dit item.
