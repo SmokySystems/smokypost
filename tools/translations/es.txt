@@ -239,7 +239,6 @@ d0bfeb|Nada que compartir: elige al menos una plataforma conectada.
 97c806|No hay nada programado para este elemento.
 4e96d7|Se canceló el uso compartido programado.
 2b0bb4|Nada que cancelar: ya se envió.
-e4c50f|¿Eliminar las publicaciones compartidas en %s? El elemento en sí permanece en tu sitio.
 fe2165|Las publicaciones en %s no se pueden eliminar desde aquí. Elimínalas tú mismo en la aplicación.
 0f2121|No tienes permiso para cambiar este elemento.
 605da5|No hay nada que eliminar para este elemento.

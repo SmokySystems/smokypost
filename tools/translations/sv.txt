@@ -239,7 +239,6 @@ d0bfeb|Inget att dela: välj minst en ansluten plattform.
 97c806|Inget är schemalagt för det här inlägget.
 4e96d7|Den schemalagda delningen avbröts.
 2b0bb4|Inget att avbryta: den har redan skickats.
-e4c50f|Ta bort de delade inläggen från %s? Själva inlägget finns kvar på din webbplats.
 fe2165|Inlägg på %s kan inte tas bort härifrån. Ta bort dem själv i appen.
 0f2121|Du har inte behörighet att ändra det här inlägget.
 605da5|Det finns inget att ta bort för det här inlägget.

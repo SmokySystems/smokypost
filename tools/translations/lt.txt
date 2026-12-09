@@ -239,7 +239,6 @@ d0bfeb|Nėra ką bendrinti: pasirinkite bent vieną prijungtą platformą.
 97c806|Šiam elementui nieko nesuplanuota.
 4e96d7|Suplanuotas bendrinimas atšauktas.
 2b0bb4|Nėra ko atšaukti: jau išsiųsta.
-e4c50f|Ištrinti bendrintus įrašus iš %s? Pats elementas lieka jūsų svetainėje.
 fe2165|Įrašų platformoje %s iš čia ištrinti negalima. Ištrinkite juos patys programoje.
 0f2121|Neturite teisės keisti šio elemento.
 605da5|Šiam elementui nėra ką trinti.

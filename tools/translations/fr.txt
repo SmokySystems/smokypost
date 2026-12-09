@@ -239,7 +239,6 @@ d0bfeb|Rien à partager : choisissez au moins une plateforme connectée.
 97c806|Rien n’est planifié pour ce contenu.
 4e96d7|Le partage planifié est annulé.
 2b0bb4|Rien à annuler : il a déjà été envoyé.
-e4c50f|Supprimer les publications partagées sur %s ? Le contenu lui-même reste sur votre site.
 fe2165|Les publications sur %s ne peuvent pas être supprimées d’ici. Supprimez-les vous-même dans l’application.
 0f2121|Vous n’êtes pas autorisé à modifier ce contenu.
 605da5|Il n’y a rien à supprimer pour ce contenu.

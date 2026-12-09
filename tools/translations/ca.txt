@@ -239,7 +239,6 @@ d0bfeb|No hi ha res per compartir: tria almenys una plataforma connectada.
 97c806|No hi ha res programat per a aquest element.
 4e96d7|La compartició programada s'ha cancel·lat.
 2b0bb4|No hi ha res per cancel·lar: ja s'ha enviat.
-e4c50f|Vols suprimir les publicacions compartides de %s? L'element en si es queda al teu lloc web.
 fe2165|Les publicacions de %s no es poden suprimir des d'aquí. Suprimeix-les tu mateix a l'aplicació.
 0f2121|No tens permís per canviar aquest element.
 605da5|No hi ha res per suprimir per a aquest element.

@@ -239,7 +239,6 @@ d0bfeb|Není co sdílet: vyberte alespoň jednu připojenou platformu.
 97c806|Pro tuto položku není nic naplánováno.
 4e96d7|Naplánované sdílení bylo zrušeno.
 2b0bb4|Není co rušit: už bylo odesláno.
-e4c50f|Smazat sdílené příspěvky z platformy %s? Samotná položka zůstane na vašem webu.
 fe2165|Příspěvky na platformě %s odsud smazat nelze. Smažte je sami v aplikaci.
 0f2121|Nemáte oprávnění tuto položku měnit.
 605da5|Pro tuto položku není co mazat.

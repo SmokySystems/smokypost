@@ -239,7 +239,6 @@ d0bfeb|Không có gì để chia sẻ: hãy chọn ít nhất một nền tảng
 97c806|Mục này không có lịch chia sẻ nào.
 4e96d7|Đã hủy lịch chia sẻ.
 2b0bb4|Không có gì để hủy: đã được gửi.
-e4c50f|Xóa các bài đã chia sẻ khỏi %s? Bản thân mục vẫn còn trên trang web của bạn.
 fe2165|Không thể xóa bài đăng trên %s từ đây. Hãy tự xóa trong ứng dụng.
 0f2121|Bạn không có quyền thay đổi mục này.
 605da5|Không có gì để xóa cho mục này.
