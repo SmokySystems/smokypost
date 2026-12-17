@@ -311,7 +311,7 @@ New: upgrade to a paid plan from the Account tab.
 * Account tab: a short explanation of how Pro works before you pay, a download button for the Pro add-on afterwards, and the page checks by itself while the plan is being activated.
 
 = 0.2.6 =
-* The plugin author is now SmokySystems (smokysystems.com).
+* The plugin author is now SmokySystems (www.smokysystems.com).
 
 = 0.2.5 =
 * New: "Share at" in the editor schedules a share for a date and time in your site time zone, once. It works for an item that is already published and for one you are still writing (it is then shared at that time after you publish). "Cancel the scheduled share" takes it back.
