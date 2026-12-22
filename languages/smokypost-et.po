@@ -62,7 +62,7 @@ msgstr "Jaga kohe"
 msgid "Settings"
 msgstr "Seaded"
 
-#: includes/Admin/Page.php:47 includes/Admin/Page.php:153 includes/Admin/Page.php:718
+#: includes/Admin/Page.php:47 includes/Admin/Page.php:153 includes/Admin/Page.php:719
 msgid "Buy Pro"
 msgstr "Osta Pro"
 
@@ -274,7 +274,7 @@ msgstr "Oled sisse logitud, kuid sinu kontosid ei õnnestunud loetleda: %s"
 msgid "Try again"
 msgstr "Proovi uuesti"
 
-#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:607 includes/Admin/Page.php:768 includes/Admin/Page.php:824 includes/Editor.php:149 includes/Editor.php:485
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:769 includes/Admin/Page.php:825 includes/Editor.php:149 includes/Editor.php:485
 msgid "Cancel"
 msgstr "Tühista"
 
@@ -562,7 +562,7 @@ msgstr "Kuu"
 msgid "Year"
 msgstr "Aasta"
 
-#: includes/Admin/Page.php:590 includes/Admin/Page.php:701
+#: includes/Admin/Page.php:590 includes/Admin/Page.php:702
 msgid "Plan"
 msgstr "Pakett"
 
@@ -575,485 +575,485 @@ msgid "Shared today"
 msgstr "Täna jagatud"
 
 #. translators: 1: items used, 2: daily limit
-#: includes/Admin/Page.php:595 includes/Admin/Page.php:597
+#: includes/Admin/Page.php:595 includes/Admin/Page.php:598
 #, php-format
 msgid "%1$d of %2$d items"
 msgstr "%1$d / %2$d sisuühikut"
 
-#: includes/Admin/Page.php:600
+#: includes/Admin/Page.php:601
 msgid "This site"
 msgstr "See sait"
 
-#: includes/Admin/Page.php:605
+#: includes/Admin/Page.php:606
 msgid "Disconnect this site"
 msgstr "Katkesta selle saidi ühendus"
 
-#: includes/Admin/Page.php:605
+#: includes/Admin/Page.php:606
 msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
 msgstr "Kas katkestada selle saidi ühendus SmokyPostiga? Jagamine peatub, kuni logid uuesti sisse."
 
-#: includes/Admin/Page.php:607
+#: includes/Admin/Page.php:608
 msgid "Yes, disconnect"
 msgstr "Jah, katkesta ühendus"
 
-#: includes/Admin/Page.php:616
+#: includes/Admin/Page.php:617
 msgid "How Pro works"
 msgstr "Kuidas Pro töötab"
 
-#: includes/Admin/Page.php:617
+#: includes/Admin/Page.php:618
 msgid "Pay securely through Paddle."
 msgstr "Maksa turvaliselt Paddle'i kaudu."
 
-#: includes/Admin/Page.php:618
+#: includes/Admin/Page.php:619
 msgid "Download SmokyPost Pro with the button below."
 msgstr "Laadi SmokyPost Pro alla allolevast nupust."
 
-#: includes/Admin/Page.php:618
+#: includes/Admin/Page.php:619
 msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
 msgstr "Tule sellele lehele tagasi. Ilmub nupp „Laadi SmokyPost Pro alla“ ning saadame sama lingi sulle ka e-postiga."
 
-#: includes/Admin/Page.php:619
+#: includes/Admin/Page.php:620
 msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
 msgstr "Paigalda see menüüst Pistikprogrammid > Lisa uus > Laadi pistikprogramm üles ja aktiveeri. Sinu litsents leitakse automaatselt, võtit pole vaja sisestada."
 
-#: includes/Admin/Page.php:620
+#: includes/Admin/Page.php:621
 msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
 msgstr "SmokyPost Pro on teine pistikprogramm, mis töötab koos SmokyPostiga: hoia mõlemad aktiivsena. See võtab umbes minuti. Täielik tagasimakse 14 päeva jooksul pärast esimest makset."
 
-#: includes/Admin/Page.php:634
+#: includes/Admin/Page.php:635
 msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
 msgstr "Sinu makse ilmumine siia võtab tavalisest kauem aega. Laadi leht paari minuti pärast uuesti. Kui tunni aja pärast on sinu pakett endiselt Free, kirjuta aadressil info@smokypost.com."
 
-#: includes/Admin/Page.php:638
+#: includes/Admin/Page.php:639
 msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
 msgstr "Makse on kätte saadud. Sinu pakett aktiveerub peagi ja see leht kontrollib seda ise."
 
-#: includes/Admin/Page.php:650
+#: includes/Admin/Page.php:651
 msgid "SmokyPost Pro"
 msgstr "SmokyPost Pro"
 
 #. translators: %s: version number
-#: includes/Admin/Page.php:653
+#: includes/Admin/Page.php:654
 #, php-format
 msgid "SmokyPost Pro %s is installed and active."
 msgstr "SmokyPost Pro %s on paigaldatud ja aktiivne."
 
-#: includes/Admin/Page.php:654
+#: includes/Admin/Page.php:655
 msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
 msgstr "Selle seaded asuvad menüüs SmokyPost > Pro ja kalender menüüs SmokyPost > Kalender. See uueneb ise."
 
-#: includes/Admin/Page.php:661
+#: includes/Admin/Page.php:662
 msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
 msgstr "SmokyPost Pro on paigaldatud, kuid mitte aktiivne. Aktiveeri see lehel Pistikprogrammid."
 
-#: includes/Admin/Page.php:661
+#: includes/Admin/Page.php:662
 msgid "Open Plugins"
 msgstr "Ava Pistikprogrammid"
 
-#: includes/Admin/Page.php:666
+#: includes/Admin/Page.php:667
 msgid "Download SmokyPost Pro"
 msgstr "Laadi SmokyPost Pro alla"
 
-#: includes/Admin/Page.php:667
+#: includes/Admin/Page.php:668
 msgid "The link works for an hour. You can come back here and get a new one any time."
 msgstr "Link kehtib ühe tunni. Võid alati siia tagasi tulla uue saamiseks."
 
-#: includes/Admin/Page.php:677 includes/Admin/Page.php:1318 includes/Api.php:134
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1319 includes/Api.php:134
 msgid "Something went wrong. Please try again."
 msgstr "Midagi läks valesti. Proovi uuesti."
 
-#: includes/Admin/Page.php:696
+#: includes/Admin/Page.php:697
 msgid "Plans"
 msgstr "Paketid"
 
-#: includes/Admin/Page.php:701
+#: includes/Admin/Page.php:702
 msgid "Sites"
 msgstr "Saidid"
 
-#: includes/Admin/Page.php:701
+#: includes/Admin/Page.php:702
 msgid "Items per day"
 msgstr "Sisuühikuid päevas"
 
-#: includes/Admin/Page.php:701
+#: includes/Admin/Page.php:702
 msgid "Price"
 msgstr "Hind"
 
 #. translators: %s: price, for example $39
-#: includes/Admin/Page.php:713
+#: includes/Admin/Page.php:714
 #, php-format
 msgid "%s per year"
 msgstr "%s aastas"
 
-#: includes/Admin/Page.php:715
+#: includes/Admin/Page.php:716
 msgid "Current plan"
 msgstr "Praegune pakett"
 
-#: includes/Admin/Page.php:718
+#: includes/Admin/Page.php:719
 msgid "Switch to this plan"
 msgstr "Vaheta sellele paketile"
 
-#: includes/Admin/Page.php:718
+#: includes/Admin/Page.php:719
 msgid "Upgrade"
 msgstr "Uuenda"
 
-#: includes/Admin/Page.php:723
+#: includes/Admin/Page.php:724
 msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
 msgstr "Makseid töötleb turvaliselt Paddle. Hinnad on USA dollarites ja maksud lisatakse kassas seal, kus need kehtivad."
 
-#: includes/Admin/Page.php:725
+#: includes/Admin/Page.php:726
 msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
 msgstr "Paketi vahetus jõustub kohe. Näed täpset summat ja kinnitad selle enne, kui midagi maha võetakse."
 
-#: includes/Admin/Page.php:727 includes/Admin/Page.php:828
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:829
 msgid "Manage subscription"
 msgstr "Halda tellimust"
 
-#: includes/Admin/Page.php:737
+#: includes/Admin/Page.php:738
 msgid "Queue and calendar"
 msgstr "Järjekord ja kalender"
 
-#: includes/Admin/Page.php:738
+#: includes/Admin/Page.php:739
 msgid "Automatic re-sharing"
 msgstr "Automaatne uuestijagamine"
 
-#: includes/Admin/Page.php:739
+#: includes/Admin/Page.php:740
 msgid "Different text for each platform"
 msgstr "Erinev tekst iga platvormi jaoks"
 
-#: includes/Admin/Page.php:740
+#: includes/Admin/Page.php:741
 msgid "Connection links for clients"
 msgstr "Klientide ühendamislingid"
 
-#: includes/Admin/Page.php:755
+#: includes/Admin/Page.php:756
 msgid "Cancel and refund"
 msgstr "Tühista ja saa raha tagasi"
 
-#: includes/Admin/Page.php:757
+#: includes/Admin/Page.php:758
 msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
 msgstr "Tagasimakse on võimalik 14 päeva jooksul pärast esimest makset. Uuenemise võid alati peatada jaotises „Halda tellimust“."
 
-#: includes/Admin/Page.php:758 includes/Admin/Page.php:769
+#: includes/Admin/Page.php:759 includes/Admin/Page.php:770
 msgid "Questions about a payment? Write to info@smokypost.com."
 msgstr "Küsimusi makse kohta? Kirjuta aadressil info@smokypost.com."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:764
+#: includes/Admin/Page.php:765
 #, php-format
 msgid "You can cancel and get a full refund until %s."
 msgstr "Võid tühistada ja saada täieliku tagasimakse kuni %s."
 
-#: includes/Admin/Page.php:766
+#: includes/Admin/Page.php:767
 msgid "Cancel and get a refund"
 msgstr "Tühista ja saa tagasimakse"
 
-#: includes/Admin/Page.php:766
+#: includes/Admin/Page.php:767
 msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
 msgstr "Kas tühistada tellimus ja saada täielik tagasimakse? Kõik, mida maksid, tagastatakse kaardile, millega maksid. Kasutatud päevade eest ei peeta midagi kinni. Sinu pakett lõpeb kohe ja see sait läheb tagasi paketile Free."
 
-#: includes/Admin/Page.php:768
+#: includes/Admin/Page.php:769
 msgid "Yes, cancel and refund"
 msgstr "Jah, tühista ja maksa tagasi"
 
-#: includes/Admin/Page.php:782 includes/Admin/Page.php:866
+#: includes/Admin/Page.php:783 includes/Admin/Page.php:867
 msgid "Starter"
 msgstr "Starter"
 
-#: includes/Admin/Page.php:783 includes/Admin/Page.php:867
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
 msgid "Pro"
 msgstr "Pro"
 
-#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
 msgid "Agency"
 msgstr "Agency"
 
 #. translators: %s: plan name
-#: includes/Admin/Page.php:793
+#: includes/Admin/Page.php:794
 #, php-format
 msgid "Switch to the %s plan"
 msgstr "Vaheta paketile %s"
 
 #. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
-#: includes/Admin/Page.php:799
+#: includes/Admin/Page.php:800
 #, php-format
 msgid "You will be charged %1$s today on the card you paid with (%2$s)."
 msgstr "Täna võetakse kaardilt, millega maksid, maha %1$s (%2$s)."
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:802
+#: includes/Admin/Page.php:803
 #, php-format
 msgid "You will be charged %s today on the card you paid with."
 msgstr "Täna võetakse kaardilt, millega maksid, maha %s."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:807
+#: includes/Admin/Page.php:808
 #, php-format
 msgid "Your next renewal stays on %s."
 msgstr "Järgmine uuenemine jääb kuupäevale %s."
 
-#: includes/Admin/Page.php:810
+#: includes/Admin/Page.php:811
 msgid "Nothing is charged today."
 msgstr "Täna ei võeta midagi maha."
 
 #. translators: %s: date
-#: includes/Admin/Page.php:814
+#: includes/Admin/Page.php:815
 #, php-format
 msgid "The price difference is credited at your next renewal on %s."
 msgstr "Hinnavahe arvestatakse maha järgmisel uuenemisel, %s."
 
-#: includes/Admin/Page.php:816
+#: includes/Admin/Page.php:817
 msgid "The price difference is credited at your next renewal."
 msgstr "Hinnavahe arvestatakse maha järgmisel uuenemisel."
 
-#: includes/Admin/Page.php:819
+#: includes/Admin/Page.php:820
 msgid "Shall we continue?"
 msgstr "Kas jätkata?"
 
 #. translators: %s: amount, for example $30.00
-#: includes/Admin/Page.php:822
+#: includes/Admin/Page.php:823
 #, php-format
 msgid "Yes, charge %s"
 msgstr "Jah, võta maha %s"
 
-#: includes/Admin/Page.php:822
+#: includes/Admin/Page.php:823
 msgid "Yes, switch plan"
 msgstr "Jah, vaheta pakett"
 
-#: includes/Admin/Page.php:826
+#: includes/Admin/Page.php:827
 msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
 msgstr "Soovid maksta teise kaardiga? Ava „Halda tellimust“, uuenda makseviisi ja vaheta seejärel pakett uuesti."
 
 #. translators: %s: last four digits of a card
-#: includes/Admin/Page.php:854
+#: includes/Admin/Page.php:855
 #, php-format
 msgid "ending in %s"
 msgstr "lõpeb numbritega %s"
 
 #. translators: 1: card brand, for example Visa, 2: last four digits
-#: includes/Admin/Page.php:857
+#: includes/Admin/Page.php:858
 #, php-format
 msgid "%1$s ending in %2$s"
 msgstr "%1$s, lõpeb numbritega %2$s"
 
-#: includes/Admin/Page.php:865
+#: includes/Admin/Page.php:866
 msgid "Free"
 msgstr "Free"
 
-#: includes/Admin/Page.php:883
+#: includes/Admin/Page.php:884
 msgid "Sharing is paused until you confirm your e-mail address."
 msgstr "Jagamine on peatatud, kuni kinnitad oma e-posti aadressi."
 
 #. translators: %d: days left
-#: includes/Admin/Page.php:885
+#: includes/Admin/Page.php:886
 #, php-format
 msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
 msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
 msgstr[0] "Kinnita oma e-posti aadress. Jagamine peatatakse %d päeva pärast, kui seda ei tee."
 msgstr[1] "Kinnita oma e-posti aadress. Jagamine peatatakse %d päeva pärast, kui seda ei tee."
 
-#: includes/Admin/Page.php:888
+#: includes/Admin/Page.php:889
 msgid "Send the link again"
 msgstr "Saada link uuesti"
 
-#: includes/Admin/Page.php:921
+#: includes/Admin/Page.php:922
 msgid "Bluesky handle"
 msgstr "Blueskyi kasutajanimi"
 
-#: includes/Admin/Page.php:922
+#: includes/Admin/Page.php:923
 msgid "App password"
 msgstr "Rakenduseparool"
 
-#: includes/Admin/Page.php:923
+#: includes/Admin/Page.php:924
 msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
 msgstr "Kasuta rakenduseparooli, mitte oma Blueskyi põhiparooli. Seda saavad kasutada ainult sellised rakendused ja sa võid selle Blueskys igal ajal kustutada."
 
-#: includes/Admin/Page.php:924
+#: includes/Admin/Page.php:925
 msgid "How do I get an app password?"
 msgstr "Kuidas rakenduseparooli saada?"
 
 #. translators: %s: link to the Bluesky app password page
-#: includes/Admin/Page.php:925
+#: includes/Admin/Page.php:926
 #, php-format
 msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
 msgstr "Ava %s (või Blueskys: Seaded > Privaatsus ja turvalisus > Rakenduseparoolid)."
 
-#: includes/Admin/Page.php:926
+#: includes/Admin/Page.php:927
 msgid "Click \"Add App Password\" and name it SmokyPost."
 msgstr "Klõpsa „Add App Password“ ja pane sellele nimeks SmokyPost."
 
-#: includes/Admin/Page.php:927
+#: includes/Admin/Page.php:928
 msgid "Copy the password Bluesky shows and paste it here."
 msgstr "Kopeeri Blueskyi näidatud parool ja kleebi see siia."
 
-#: includes/Admin/Page.php:933
+#: includes/Admin/Page.php:934
 msgid "Your Mastodon server"
 msgstr "Sinu Mastodoni server"
 
-#: includes/Admin/Page.php:934
+#: includes/Admin/Page.php:935
 msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
 msgstr "Selle serveri aadress, kus sinu konto asub, näiteks mastodon.social, või sinu täisnimi kujul @nimi@mastodon.social. Kinnitad SmokyPosti selles serveris."
 
-#: includes/Admin/Page.php:973
+#: includes/Admin/Page.php:974
 msgid "Signed in. Now choose the account this site shares to."
 msgstr "Sisse logitud. Nüüd vali konto, kuhu see sait jagab."
 
-#: includes/Admin/Page.php:975
+#: includes/Admin/Page.php:976
 msgid "The sign-in was cancelled."
 msgstr "Sisselogimine tühistati."
 
-#: includes/Admin/Page.php:976
+#: includes/Admin/Page.php:977
 msgid "The sign-in did not work. Please try again."
 msgstr "Sisselogimine ebaõnnestus. Proovi uuesti."
 
-#: includes/Admin/Page.php:992
+#: includes/Admin/Page.php:993
 msgid "Good to know:"
 msgstr "Hea teada:"
 
-#: includes/Admin/Page.php:992
+#: includes/Admin/Page.php:993
 msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
 msgstr "SmokyPost jagab uusi postitusi automaatselt avaldamisel, sealhulgas teiste pistikprogrammide, importijate või REST API loodud postitusi. Automaatset jagamist saad iga platvormi jaoks sisse või välja lülitada selle kaardil allpool või jaotises Seaded."
 
-#: includes/Admin/Page.php:994
+#: includes/Admin/Page.php:995
 msgid "Got it"
 msgstr "Sain aru"
 
-#: includes/Admin/Page.php:994
+#: includes/Admin/Page.php:995
 msgid "Open settings"
 msgstr "Ava seaded"
 
-#: includes/Admin/Page.php:1006
+#: includes/Admin/Page.php:1007
 msgid "SmokyPost is almost ready."
 msgstr "SmokyPost on peaaegu valmis."
 
-#: includes/Admin/Page.php:1006
+#: includes/Admin/Page.php:1007
 msgid "Connect this site"
 msgstr "Ühenda see sait"
 
-#: includes/Admin/Page.php:1019
+#: includes/Admin/Page.php:1020
 msgid "You are not allowed to do this."
 msgstr "Sul pole selleks luba."
 
-#: includes/Admin/Page.php:1065 includes/Admin/Page.php:1133
+#: includes/Admin/Page.php:1066 includes/Admin/Page.php:1134
 msgid "Please enter a valid e-mail address."
 msgstr "Sisesta kehtiv e-posti aadress."
 
-#: includes/Admin/Page.php:1067
+#: includes/Admin/Page.php:1068
 msgid "Please enter your password."
 msgstr "Sisesta parool."
 
-#: includes/Admin/Page.php:1069
+#: includes/Admin/Page.php:1070
 msgid "Please use a password with at least 8 characters."
 msgstr "Kasuta vähemalt 8-märgilist parooli."
 
-#: includes/Admin/Page.php:1071
+#: includes/Admin/Page.php:1072
 msgid "Please accept the Terms of Service and the Privacy Policy."
 msgstr "Nõustu kasutustingimuste ja privaatsuspoliitikaga."
 
-#: includes/Admin/Page.php:1094
+#: includes/Admin/Page.php:1095
 msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
 msgstr "Sinu konto on valmis ja see sait on ühendatud. Saatsime sulle e-kirja aadressi kinnitamiseks."
 
-#: includes/Admin/Page.php:1110
+#: includes/Admin/Page.php:1111
 msgid "Signed in. This site is connected."
 msgstr "Sisse logitud. See sait on ühendatud."
 
-#: includes/Admin/Page.php:1116
+#: includes/Admin/Page.php:1117
 msgid "Please enter your license key."
 msgstr "Sisesta litsentsivõti."
 
-#: includes/Admin/Page.php:1127
+#: includes/Admin/Page.php:1128
 msgid "License activated. This site is connected."
 msgstr "Litsents on aktiveeritud. See sait on ühendatud."
 
-#: includes/Admin/Page.php:1136
+#: includes/Admin/Page.php:1137
 msgid "If an account exists for this address, we sent a link to reset the password."
 msgstr "Kui sellel aadressil on konto, saatsime parooli lähtestamise lingi."
 
-#: includes/Admin/Page.php:1144
+#: includes/Admin/Page.php:1145
 msgid "This site is disconnected from SmokyPost."
 msgstr "See sait on SmokyPostist lahti ühendatud."
 
-#: includes/Admin/Page.php:1169
+#: includes/Admin/Page.php:1170
 msgid "Please choose valid dates."
 msgstr "Vali kehtivad kuupäevad."
 
-#: includes/Admin/Page.php:1173
+#: includes/Admin/Page.php:1174
 msgid "The first date must be before the last date."
 msgstr "Esimene kuupäev peab olema enne viimast."
 
 #. translators: %d: number of items
-#: includes/Admin/Page.php:1187
+#: includes/Admin/Page.php:1188
 #, php-format
 msgid "Cleared %d item from the history."
 msgid_plural "Cleared %d items from the history."
 msgstr[0] "Ajaloost tühjendati %d kirje."
 msgstr[1] "Ajaloost tühjendati %d kirjet."
 
-#: includes/Admin/Page.php:1187
+#: includes/Admin/Page.php:1188
 msgid "There was nothing to clear. Items that are still being sent stay in the list."
 msgstr "Tühjendada polnud midagi. Kirjed, mida veel saadetakse, jäävad loendisse."
 
-#: includes/Admin/Page.php:1195
+#: includes/Admin/Page.php:1196
 msgid "We sent the confirmation link again."
 msgstr "Saatsime kinnituslingi uuesti."
 
-#: includes/Admin/Page.php:1245
+#: includes/Admin/Page.php:1246
 msgid "Connected. Now choose the account this site shares to."
 msgstr "Ühendatud. Nüüd vali konto, kuhu see sait jagab."
 
-#: includes/Admin/Page.php:1280
+#: includes/Admin/Page.php:1281
 msgid "That plan change has expired. Please choose the plan again."
 msgstr "See paketivahetus on aegunud. Vali pakett uuesti."
 
-#: includes/Admin/Page.php:1292
+#: includes/Admin/Page.php:1293
 msgid "Your plan is being changed. It can take a minute to show here."
 msgstr "Sinu paketti vahetatakse. Siin ilmumine võib võtta minuti."
 
-#: includes/Admin/Page.php:1309
+#: includes/Admin/Page.php:1310
 msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
 msgstr "Tagasimakset on taotletud ja tellimus tühistatud. Paddle maksab raha tagasi kaardile, millega maksid; see võib võtta paar päeva."
 
 #. translators: 1: page name, 2: platform name
-#: includes/Admin/Page.php:1331
+#: includes/Admin/Page.php:1332
 #, php-format
 msgid "%1$s is now connected to %2$s."
 msgstr "%1$s on nüüd ühendatud kontoga %2$s."
 
-#: includes/Admin/Page.php:1347 includes/Admin/Page.php:1357
+#: includes/Admin/Page.php:1348 includes/Admin/Page.php:1358
 msgid "Settings saved."
 msgstr "Seaded salvestatud."
 
-#: includes/Admin/Page.php:1365
+#: includes/Admin/Page.php:1366
 msgid "SmokyPost test e-mail"
 msgstr "SmokyPosti testkiri"
 
-#: includes/Admin/Page.php:1366
+#: includes/Admin/Page.php:1367
 msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
 msgstr "See on SmokyPosti testkiri. Kui saate seda lugeda, jõuavad SmokyPosti e-kirjad teieni."
 
 #. translators: %s: e-mail addresses
-#: includes/Admin/Page.php:1370
+#: includes/Admin/Page.php:1371
 #, php-format
 msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
 msgstr "Testkiri saadeti aadressile %s. Kontrollige sissetulevaid kirju ja rämpsposti kausta."
 
 #. translators: %s: error from the mail server
-#: includes/Admin/Page.php:1377
+#: includes/Admin/Page.php:1378
 #, php-format
 msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
 msgstr "Testkirja ei õnnestunud saata: %s Kontrollige serverit, porti ja krüpteerimist."
 
-#: includes/Admin/Page.php:1378
+#: includes/Admin/Page.php:1379
 msgid "The test e-mail could not be sent. Check the server, port and encryption."
 msgstr "Testkirja ei õnnestunud saata. Kontrollige serverit, porti ja krüpteerimist."
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1393
+#: includes/Admin/Page.php:1394
 #, php-format
 msgid "Automatic sharing to %s is on."
 msgstr "Automaatne jagamine platvormile %s on sees."
 
 #. translators: %s: platform name
-#: includes/Admin/Page.php:1395
+#: includes/Admin/Page.php:1396
 #, php-format
 msgid "Automatic sharing to %s is off."
 msgstr "Automaatne jagamine platvormile %s on väljas."

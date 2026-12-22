@@ -594,6 +594,7 @@ final class Page {
 			/* translators: 1: items used, 2: daily limit */
 			echo esc_html( sprintf( __( '%1$d of %2$d items', 'smokypost' ), (int) $quota['used'], (int) $quota['limit'] ) );
 		} else {
+			/* translators: 1: items used, 2: daily limit */
 			echo esc_html( sprintf( __( '%1$d of %2$d items', 'smokypost' ), (int) ( $quota['site_used'] ?? 0 ), (int) ( $quota['fair_use_cap'] ?? 100 ) ) );
 		}
 		echo '</td></tr>';
