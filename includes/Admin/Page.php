@@ -150,7 +150,7 @@ final class Page {
 				echo '<a class="nav-tab' . ( $key === $tab ? ' nav-tab-active' : '' ) . '" href="' . esc_url( self::url( array( 'tab' => $key ) ) ) . '">' . esc_html( $label ) . '</a>';
 			}
 			if ( self::offer_pro() ) {
-				echo '<a class="button button-primary smokypost-buy-pro" href="' . esc_url( self::buy_url() ) . '">' . esc_html__( 'Buy Pro', 'smokypost' ) . '</a>';
+				echo '<a class="button button-primary button-small smokypost-buy-pro" href="' . esc_url( self::buy_url() ) . '">' . esc_html__( 'Buy Pro', 'smokypost' ) . '</a>';
 			}
 			echo '</nav>';
 		} elseif ( isset( $_GET['buy'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
