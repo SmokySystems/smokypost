@@ -329,3 +329,9 @@ f4f486|Historial: %s
 2396c6|Recibes este correo porque las notificaciones de SmokyPost están activadas en %1$s. Cambia quién las recibe o desactívalas aquí: %2$s
 c96e4d|Elige dónde eliminar las publicaciones compartidas. El elemento en sí permanece en tu sitio.
 450ae4|Elige al menos una plataforma de la que eliminar.
+e2f974|Comprar Pro
+ff6ad9|Cola y calendario
+698b5d|Enlaces de conexión para clientes
+52a76a|Primero cree una cuenta gratuita o inicie sesión y después compre Pro en la pestaña Cuenta.
+c92778|Recompartir automático
+5c5dba|Un texto distinto para cada plataforma

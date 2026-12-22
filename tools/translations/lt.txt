@@ -329,3 +329,9 @@ f4f486|Istorija: %s
 2396c6|Gaunate šį el. laišką, nes „SmokyPost“ pranešimai įjungti svetainei %1$s. Čia galite pakeisti, kas juos gauna, arba juos išjungti: %2$s
 c96e4d|Pasirinkite, iš kur ištrinti bendrintus įrašus. Pats elementas lieka jūsų svetainėje.
 450ae4|Pasirinkite bent vieną platformą, iš kurios trinti.
+e2f974|Pirkti „Pro“
+ff6ad9|Eilė ir kalendorius
+698b5d|Klientų prisijungimo nuorodos
+52a76a|Pirmiausia sukurkite nemokamą paskyrą arba prisijunkite, tada įsigykite „Pro“ skirtuke „Paskyra“.
+c92778|Automatinis pakartotinis bendrinimas
+5c5dba|Skirtingas tekstas kiekvienai platformai

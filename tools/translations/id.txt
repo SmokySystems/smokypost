@@ -329,3 +329,9 @@ f4f486|Riwayat: %s
 2396c6|Anda menerima e-mail ini karena notifikasi SmokyPost aktif untuk %1$s. Ubah siapa yang menerimanya, atau matikan di sini: %2$s
 c96e4d|Pilih dari mana postingan yang dibagikan akan dihapus. Itemnya sendiri tetap ada di situs Anda.
 450ae4|Pilih setidaknya satu platform untuk dihapus.
+e2f974|Beli Pro
+ff6ad9|Antrean dan kalender
+698b5d|Tautan koneksi untuk klien
+52a76a|Buat akun gratis atau masuk terlebih dahulu, lalu beli Pro di tab Akun.
+c92778|Berbagi ulang otomatis
+5c5dba|Teks berbeda untuk setiap platform

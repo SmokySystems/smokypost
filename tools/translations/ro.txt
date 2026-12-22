@@ -329,3 +329,9 @@ f4f486|Istoric: %s
 2396c6|Primești acest e-mail pentru că notificările SmokyPost sunt activate pentru %1$s. Schimbă aici cine le primește sau dezactivează-le: %2$s
 c96e4d|Alege de unde să ștergi postările distribuite. Elementul în sine rămâne pe site-ul tău.
 450ae4|Alege cel puțin o platformă de pe care să ștergi.
+e2f974|Cumpără Pro
+ff6ad9|Coadă și calendar
+698b5d|Linkuri de conectare pentru clienți
+52a76a|Mai întâi creați un cont gratuit sau conectați-vă, apoi cumpărați Pro din fila Cont.
+c92778|Redistribuire automată
+5c5dba|Text diferit pentru fiecare platformă

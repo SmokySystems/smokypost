@@ -329,3 +329,9 @@ f4f486|Povijest: %s
 2396c6|Ovu e-poštu dobivate jer su SmokyPost obavijesti uključene za %1$s. Ovdje promijenite tko ih dobiva ili ih isključite: %2$s
 c96e4d|Odaberite s kojih platformi želite izbrisati podijeljene objave. Sama stavka ostaje na vašem web-mjestu.
 450ae4|Odaberite barem jednu platformu s koje brišete.
+e2f974|Kupi Pro
+ff6ad9|Red čekanja i kalendar
+698b5d|Poveznice za povezivanje klijenata
+52a76a|Najprije izradite besplatan račun ili se prijavite, a zatim kupite Pro na kartici Račun.
+c92778|Automatsko ponovno dijeljenje
+5c5dba|Različit tekst za svaku platformu

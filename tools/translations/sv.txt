@@ -329,3 +329,9 @@ f4f486|Historik: %s
 2396c6|Du får det här mejlet eftersom SmokyPosts aviseringar är aktiverade för %1$s. Ändra vem som får dem, eller stäng av dem, här: %2$s
 c96e4d|Välj var de delade inläggen ska tas bort. Själva inlägget finns kvar på din webbplats.
 450ae4|Välj minst en plattform att ta bort från.
+e2f974|Köp Pro
+ff6ad9|Kö och kalender
+698b5d|Anslutningslänkar för kunder
+52a76a|Skapa först ett gratis konto eller logga in och köp sedan Pro på fliken Konto.
+c92778|Automatisk återdelning
+5c5dba|Olika text för varje plattform

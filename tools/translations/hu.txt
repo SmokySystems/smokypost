@@ -329,3 +329,9 @@ f4f486|Előzmények: %s
 2396c6|Azért kapja ezt az e-mailt, mert a SmokyPost-értesítések be vannak kapcsolva itt: %1$s. Itt módosíthatja, ki kapja őket, vagy kikapcsolhatja őket: %2$s
 c96e4d|Válaszd ki, honnan töröljük a megosztott posztokat. Maga a tartalom megmarad az oldaladon.
 450ae4|Válassz legalább egy platformot a törléshez.
+e2f974|Pro vásárlása
+ff6ad9|Sor és naptár
+698b5d|Csatlakozási hivatkozások ügyfeleknek
+52a76a|Először hozzon létre egy ingyenes fiókot, vagy jelentkezzen be, majd vásárolja meg a Pro csomagot a Fiók lapon.
+c92778|Automatikus újramegosztás
+5c5dba|Eltérő szöveg minden platformhoz

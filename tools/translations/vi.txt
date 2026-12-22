@@ -329,3 +329,9 @@ f4f486|Lịch sử: %s
 2396c6|Bạn nhận email này vì thông báo của SmokyPost đang bật cho %1$s. Thay đổi người nhận hoặc tắt thông báo tại đây: %2$s
 c96e4d|Chọn nơi cần xóa các bài đã chia sẻ. Bản thân mục vẫn còn trên trang web của bạn.
 450ae4|Chọn ít nhất một nền tảng để xóa.
+e2f974|Mua Pro
+ff6ad9|Hàng đợi và lịch
+698b5d|Liên kết kết nối cho khách hàng
+52a76a|Trước tiên hãy tạo tài khoản miễn phí hoặc đăng nhập, sau đó mua Pro trong tab Tài khoản.
+c92778|Tự động chia sẻ lại
+5c5dba|Văn bản khác nhau cho từng nền tảng

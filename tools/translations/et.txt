@@ -329,3 +329,9 @@ f4f486|Ajalugu: %s
 2396c6|Saate selle e-kirja, sest SmokyPosti teavitused on saidi %1$s jaoks sisse lülitatud. Siin saate muuta, kes neid saab, või need välja lülitada: %2$s
 c96e4d|Vali, kust jagatud postitused kustutada. Sisu ise jääb sinu saidile.
 450ae4|Vali kustutamiseks vähemalt üks platvorm.
+e2f974|Osta Pro
+ff6ad9|Järjekord ja kalender
+698b5d|Klientide ühendamislingid
+52a76a|Loo esmalt tasuta konto või logi sisse, seejärel osta Pro vahekaardil Konto.
+c92778|Automaatne uuestijagamine
+5c5dba|Erinev tekst iga platvormi jaoks

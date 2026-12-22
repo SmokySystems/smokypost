@@ -329,3 +329,9 @@ f4f486|História: %s
 2396c6|Tento e-mail dostávate, pretože sú pre %1$s zapnuté upozornenia SmokyPost. Tu môžete zmeniť, kto ich dostáva, alebo ich vypnúť: %2$s
 c96e4d|Vyberte, odkiaľ sa majú zdieľané príspevky zmazať. Samotná položka zostane na vašej stránke.
 450ae4|Vyberte aspoň jednu platformu, z ktorej sa má mazať.
+e2f974|Kúpiť Pro
+ff6ad9|Fronta a kalendár
+698b5d|Odkazy na prepojenie klientov
+52a76a|Najprv si vytvorte bezplatný účet alebo sa prihláste a potom kúpte Pro na karte Účet.
+c92778|Automatické opätovné zdieľanie
+5c5dba|Iný text pre každú platformu

@@ -329,3 +329,9 @@ f4f486|Historikk: %s
 2396c6|Du får denne e-posten fordi SmokyPost-varsler er slått på for %1$s. Endre hvem som får dem, eller slå dem av, her: %2$s
 c96e4d|Velg hvor de delte innleggene skal slettes. Selve innlegget blir værende på nettstedet ditt.
 450ae4|Velg minst én plattform du vil slette fra.
+e2f974|Kjøp Pro
+ff6ad9|Kø og kalender
+698b5d|Tilkoblingslenker for kunder
+52a76a|Opprett først en gratis konto eller logg inn, og kjøp deretter Pro på fanen Konto.
+c92778|Automatisk redeling
+5c5dba|Ulik tekst for hver plattform

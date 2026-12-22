@@ -329,3 +329,9 @@ f4f486|Cronologia: %s
 2396c6|Ricevi questa e-mail perché le notifiche di SmokyPost sono attive per %1$s. Cambia chi le riceve o disattivale qui: %2$s
 c96e4d|Scegli da dove eliminare i post condivisi. Il contenuto resta sul tuo sito.
 450ae4|Scegli almeno una piattaforma da cui eliminare.
+e2f974|Acquista Pro
+ff6ad9|Coda e calendario
+698b5d|Link di collegamento per i clienti
+52a76a|Prima crea un account gratuito o accedi, poi acquista Pro nella scheda Account.
+c92778|Ricondivisione automatica
+5c5dba|Testo diverso per ogni piattaforma

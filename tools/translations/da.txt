@@ -329,3 +329,9 @@ f4f486|Historik: %s
 2396c6|Du får denne e-mail, fordi SmokyPost-notifikationer er slået til for %1$s. Skift, hvem der får dem, eller slå dem fra her: %2$s
 c96e4d|Vælg, hvor de delte opslag skal slettes. Selve indlægget bliver på dit websted.
 450ae4|Vælg mindst én platform at slette fra.
+e2f974|Køb Pro
+ff6ad9|Kø og kalender
+698b5d|Tilslutningslinks til kunder
+52a76a|Opret først en gratis konto, eller log ind, og køb derefter Pro på fanen Konto.
+c92778|Automatisk gendeling
+5c5dba|Forskellig tekst til hver platform

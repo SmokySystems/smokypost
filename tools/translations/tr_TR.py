@@ -331,4 +331,10 @@ T = {
 "Open the item: %s": "Ögeyi aç: %s",
 "History: %s": "Geçmiş: %s",
 "You get this e-mail because SmokyPost notifications are on for %1$s. Change who gets them, or turn them off, here: %2$s": "Bu e-postayı, %1$s için SmokyPost bildirimleri açık olduğu için alıyorsunuz. Kimlerin alacağını değiştirmek veya kapatmak için: %2$s",
+"Buy Pro": "Pro satın al",
+"Queue and calendar": "Kuyruk ve takvim",
+"Connection links for clients": "Müşteri bağlantı linkleri",
+"Create a free account or sign in first, then buy Pro on the Account tab.": "Önce ücretsiz bir hesap oluşturun veya giriş yapın, sonra Hesap sekmesinden Pro'yu satın alın.",
+"Automatic re-sharing": "Otomatik yeniden paylaşım",
+"Different text for each platform": "Her platform için ayrı metin",
 }

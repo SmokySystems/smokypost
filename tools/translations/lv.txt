@@ -329,3 +329,9 @@ f4f486|Vēsture: %s
 2396c6|Jūs saņemat šo e-pastu, jo SmokyPost paziņojumi ir ieslēgti vietnei %1$s. Šeit varat mainīt, kas tos saņem, vai izslēgt tos: %2$s
 c96e4d|Izvēlieties, no kurienes dzēst kopīgotos ierakstus. Pats vienums paliek jūsu vietnē.
 450ae4|Izvēlieties vismaz vienu platformu, no kuras dzēst.
+e2f974|Pirkt Pro
+ff6ad9|Rinda un kalendārs
+698b5d|Savienošanas saites klientiem
+52a76a|Vispirms izveidojiet bezmaksas kontu vai pierakstieties, pēc tam iegādājieties Pro cilnē “Konts”.
+c92778|Automātiska atkārtota kopīgošana
+5c5dba|Atšķirīgs teksts katrai platformai

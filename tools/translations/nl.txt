@@ -329,3 +329,9 @@ f4f486|Geschiedenis: %s
 2396c6|Je krijgt deze e-mail omdat de SmokyPost-meldingen aanstaan voor %1$s. Wijzig wie ze krijgt, of zet ze uit, hier: %2$s
 c96e4d|Kies waar de gedeelde berichten verwijderd moeten worden. Het item zelf blijft op uw site staan.
 450ae4|Kies minstens één platform om van te verwijderen.
+e2f974|Pro kopen
+ff6ad9|Wachtrij en agenda
+698b5d|Verbindingslinks voor klanten
+52a76a|Maak eerst een gratis account aan of log in en koop daarna Pro op het tabblad Account.
+c92778|Automatisch opnieuw delen
+5c5dba|Een andere tekst voor elk platform

@@ -329,3 +329,9 @@ f4f486|Verlauf: %s
 2396c6|Sie erhalten diese E-Mail, weil die SmokyPost-Benachrichtigungen für %1$s aktiviert sind. Hier können Sie ändern, wer sie erhält, oder sie ausschalten: %2$s
 c96e4d|Wählen Sie, wo die geteilten Posts gelöscht werden sollen. Der Beitrag selbst bleibt auf Ihrer Website.
 450ae4|Wählen Sie mindestens eine Plattform zum Löschen aus.
+e2f974|Pro kaufen
+ff6ad9|Warteschlange und Kalender
+698b5d|Verbindungslinks für Kunden
+52a76a|Erstellen Sie zuerst ein kostenloses Konto oder melden Sie sich an. Kaufen Sie Pro dann im Tab „Konto“.
+c92778|Automatisches erneutes Teilen
+5c5dba|Unterschiedlicher Text für jede Plattform
