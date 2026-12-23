@@ -16,7 +16,7 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 - Works with the block editor, the classic editor, page builders, autoblogs, importers and the REST API
 - English by default, follows the site language, 63 languages included
 
-Platforms: Bluesky, Mastodon, Facebook Pages, Instagram business accounts, LinkedIn company pages, Threads and Tumblr. See the WordPress.org page for which platforms are available today.
+Platforms: Bluesky, Mastodon, Facebook Pages, Instagram business accounts, LinkedIn company pages, Threads and Tumblr. Google Business Profile comes with the SmokyPost Pro add-on. See the WordPress.org page for which platforms are available today.
 
 The plugin connects to the SmokyPost service at www.smokypost.com to link your accounts and publish your posts. See "External service" in `readme.txt`.
 
