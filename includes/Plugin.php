@@ -12,6 +12,7 @@ defined( 'ABSPATH' ) || exit;
 final class Plugin {
 
 	public static function boot() {
+		Languages::init();
 		add_action( 'init', array( self::class, 'load_translations' ) );
 		Settings::add_fediverse_to_defaults();
 		Settings::add_threads_tumblr_to_defaults();
@@ -31,7 +32,7 @@ final class Plugin {
 	}
 
 	/**
-	 * Bundled translations, used until WordPress has a language pack for this plugin.
+	 * Announces the included translations; Languages picks the right file.
 	 */
 	public static function load_translations() {
 		load_plugin_textdomain( 'smokypost', false, dirname( plugin_basename( SMOKYPOST_FILE ) ) . '/languages' ); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- The bundled translations need it before WordPress 6.8.
