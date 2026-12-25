@@ -1,0 +1,1455 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: bn_BD\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "এই আইটেম শেয়ার করতে আপনার পেজগুলো সংযুক্ত করুন।"
+
+#: assets/js/editor.js:161 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "SmokyPost খুলুন"
+
+#: assets/js/editor.js:179 includes/Admin/Page.php:97
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "এখনো পাঠানো হচ্ছে। কয়েক মিনিট পর ইতিহাস ট্যাব দেখুন।"
+
+#: assets/js/editor.js:239 assets/js/editor.js:262 assets/js/editor.js:307 includes/Api.php:113
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "SmokyPost-এর সঙ্গে যোগাযোগ করা যায়নি। কয়েক মিনিট পর আবার চেষ্টা করুন।"
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "এখনই শেয়ার করুন:"
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "প্রকাশের সময় শেয়ার করুন:"
+
+#: assets/js/editor.js:319
+msgid "reconnect needed"
+msgstr "আবার সংযোগ দরকার"
+
+#: assets/js/editor.js:332 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "কাস্টম বার্তা (ঐচ্ছিক)"
+
+#: assets/js/editor.js:333
+msgid "Leave empty to use your template."
+msgstr "আপনার টেমপ্লেট ব্যবহার করতে খালি রাখুন।"
+
+#: assets/js/editor.js:352
+msgid "Shared to the ticked platforms when you publish."
+msgstr "আপনি প্রকাশ করলে টিক দেওয়া প্ল্যাটফর্মে শেয়ার হয়।"
+
+#: assets/js/editor.js:355
+msgid "Shared automatically when it was published."
+msgstr "প্রকাশের সময় স্বয়ংক্রিয়ভাবে শেয়ার হয়েছে।"
+
+#: assets/js/editor.js:358 includes/Editor.php:232
+msgid "Share now"
+msgstr "এখনই শেয়ার করুন"
+
+#: includes/Admin/Page.php:45 includes/Admin/Page.php:143
+msgid "Settings"
+msgstr "সেটিংস"
+
+#: includes/Admin/Page.php:47 includes/Admin/Page.php:153 includes/Admin/Page.php:719
+msgid "Buy Pro"
+msgstr "Pro কিনুন"
+
+#: includes/Admin/Page.php:94 includes/Status.php:87
+msgid "Sending…"
+msgstr "পাঠানো হচ্ছে…"
+
+#: includes/Admin/Page.php:95 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "মুছে ফেলা হচ্ছে…"
+
+#: includes/Admin/Page.php:96 includes/Editor.php:512
+msgid "Choose at least one platform to delete from."
+msgstr "যেখান থেকে মুছবেন এমন অন্তত একটি প্ল্যাটফর্ম বাছুন।"
+
+#: includes/Admin/Page.php:134
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "SmokyPost-এর নতুন সংস্করণ দরকার। প্লাগইনটি আপডেট করুন।"
+
+#: includes/Admin/Page.php:142
+msgid "Platforms"
+msgstr "প্ল্যাটফর্ম"
+
+#: includes/Admin/Page.php:144
+msgid "History"
+msgstr "ইতিহাস"
+
+#: includes/Admin/Page.php:145
+msgid "Notifications"
+msgstr "নোটিফিকেশন"
+
+#: includes/Admin/Page.php:146 includes/Admin/Page.php:589
+msgid "Account"
+msgstr "অ্যাকাউন্ট"
+
+#: includes/Admin/Page.php:157
+msgid "Create a free account or sign in first, then buy Pro on the Account tab."
+msgstr "আগে একটি ফ্রি অ্যাকাউন্ট তৈরি করুন বা সাইন ইন করুন, তারপর অ্যাকাউন্ট ট্যাব থেকে Pro কিনুন।"
+
+#: includes/Admin/Page.php:182
+msgid "Terms of Service"
+msgstr "সেবার শর্তাবলি"
+
+#: includes/Admin/Page.php:183
+msgid "Privacy Policy"
+msgstr "গোপনীয়তা নীতি"
+
+#: includes/Admin/Page.php:184
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "আপনার পোস্ট ও পেজ স্বয়ংক্রিয়ভাবে সোশ্যাল মিডিয়া অ্যাকাউন্টে শেয়ার করুন। এই সাইট সংযুক্ত করতে একটি ফ্রি অ্যাকাউন্ট তৈরি করুন বা সাইন ইন করুন।"
+
+#: includes/Admin/Page.php:185
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "সংযোগ করলে এই সাইট তার ঠিকানা, WordPress ও PHP সংস্করণ, ভাষা ও সময় অঞ্চল SmokyPost সেবায় (www.smokypost.com) পাঠায়। আপনি যে আইটেম শেয়ার করেন তার কনটেন্ট শেয়ারের সময় পাঠানো হয়।"
+
+#: includes/Admin/Page.php:189
+msgid "Create a free account"
+msgstr "ফ্রি অ্যাকাউন্ট তৈরি করুন"
+
+#: includes/Admin/Page.php:191 includes/Admin/Page.php:200 includes/Admin/Page.php:213
+msgid "E-mail"
+msgstr "ই-মেইল"
+
+#: includes/Admin/Page.php:192
+msgid "Password (at least 8 characters)"
+msgstr "পাসওয়ার্ড (অন্তত ৮ অক্ষর)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:194
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "আমি %1$s ও %2$s মেনে নিচ্ছি।"
+
+#: includes/Admin/Page.php:195
+msgid "Create account and connect"
+msgstr "অ্যাকাউন্ট তৈরি করে সংযুক্ত করুন"
+
+#: includes/Admin/Page.php:198
+msgid "I already have an account"
+msgstr "আমার আগেই অ্যাকাউন্ট আছে"
+
+#: includes/Admin/Page.php:201 includes/Admin/Page.php:471
+msgid "Password"
+msgstr "পাসওয়ার্ড"
+
+#: includes/Admin/Page.php:202
+msgid "Sign in and connect"
+msgstr "সাইন ইন করে সংযুক্ত করুন"
+
+#: includes/Admin/Page.php:205
+msgid "Use a license key instead"
+msgstr "বরং লাইসেন্স কী ব্যবহার করুন"
+
+#: includes/Admin/Page.php:208
+msgid "Connect with license key"
+msgstr "লাইসেন্স কী দিয়ে সংযুক্ত করুন"
+
+#: includes/Admin/Page.php:211
+msgid "Forgot your password?"
+msgstr "পাসওয়ার্ড ভুলে গেছেন?"
+
+#: includes/Admin/Page.php:214
+msgid "Send reset link"
+msgstr "রিসেট লিংক পাঠান"
+
+#: includes/Admin/Page.php:233
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "প্রতিটি প্ল্যাটফর্ম সংযুক্ত করুন এবং এই সাইট কোন পেজ বা অ্যাকাউন্টে শেয়ার করবে তা বাছুন।"
+
+#: includes/Admin/Page.php:248
+msgid "Not included in your plan."
+msgstr "আপনার প্ল্যানে অন্তর্ভুক্ত নয়।"
+
+#: includes/Admin/Page.php:252
+msgid "Temporarily unavailable. Please try again later."
+msgstr "সাময়িকভাবে অনুপলব্ধ। পরে আবার চেষ্টা করুন।"
+
+#: includes/Admin/Page.php:263
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "সংযোগের মেয়াদ শেষ হয়েছে। শেয়ার চালিয়ে যেতে আবার সংযুক্ত করুন।"
+
+#: includes/Admin/Page.php:264
+msgid "Connect again"
+msgstr "আবার সংযুক্ত করুন"
+
+#: includes/Admin/Page.php:267
+msgid "Change"
+msgstr "পরিবর্তন করুন"
+
+#: includes/Admin/Page.php:269
+msgid "Remove"
+msgstr "সরান"
+
+#: includes/Admin/Page.php:273
+msgid "Not connected."
+msgstr "সংযুক্ত নয়।"
+
+#: includes/Admin/Page.php:275 includes/Admin/Page.php:367
+msgid "Connect"
+msgstr "সংযুক্ত করুন"
+
+#: includes/Admin/Page.php:279
+msgid "Choose from your Facebook login"
+msgstr "আপনার Facebook লগইন থেকে বাছুন"
+
+#: includes/Admin/Page.php:303
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "আপনার লেখা ও একটি লিংক আপনার একটি Facebook পেজে পোস্ট করে। আপনি Facebook দিয়ে সাইন ইন করবেন।"
+
+#: includes/Admin/Page.php:305
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Facebook পেজের সঙ্গে যুক্ত একটি Instagram প্রফেশনাল অ্যাকাউন্ট দরকার। আপনি Facebook দিয়ে সাইন ইন করবেন।"
+
+#: includes/Admin/Page.php:307
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "আপনার লেখা ও একটি লিংক আপনার একটি LinkedIn কোম্পানি পেজে পোস্ট করে। আপনি LinkedIn দিয়ে সাইন ইন করবেন।"
+
+#: includes/Admin/Page.php:309
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "আপনার লেখা, হ্যাশট্যাগ ও ছবিসহ লিংক কার্ড আপনার Bluesky অ্যাকাউন্টে পোস্ট করে। আপনি আপনার হ্যান্ডেল ও একটি অ্যাপ পাসওয়ার্ড দিয়ে সংযোগ করবেন।"
+
+#: includes/Admin/Page.php:311
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "আপনার লেখা, হ্যাশট্যাগ ও একটি লিংক যেকোনো Mastodon সার্ভারে আপনার অ্যাকাউন্টে পোস্ট করে। আপনি নিজের সার্ভারে SmokyPost অনুমোদন করবেন।"
+
+#: includes/Admin/Page.php:313
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "আপনার লেখা ও একটি লিংক কার্ড আপনার Threads প্রোফাইলে পোস্ট করে। আপনি Threads দিয়ে সাইন ইন করবেন।"
+
+#: includes/Admin/Page.php:315
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "আপনার লেখা, ট্যাগ ও ছবিসহ লিংক কার্ড আপনার একটি Tumblr ব্লগে পোস্ট করে। আপনি Tumblr দিয়ে সাইন ইন করবেন।"
+
+#: includes/Admin/Page.php:330
+msgid "Automatic sharing:"
+msgstr "স্বয়ংক্রিয় শেয়ারিং:"
+
+#: includes/Admin/Page.php:330
+msgid "On"
+msgstr "চালু"
+
+#: includes/Admin/Page.php:330
+msgid "Off"
+msgstr "বন্ধ"
+
+#: includes/Admin/Page.php:331
+msgid "Turn off"
+msgstr "বন্ধ করুন"
+
+#: includes/Admin/Page.php:331
+msgid "Turn on"
+msgstr "চালু করুন"
+
+#: includes/Admin/Page.php:332
+msgid "New items are shared here when they are published."
+msgstr "নতুন আইটেম প্রকাশিত হলে এখানে শেয়ার হয়।"
+
+#: includes/Admin/Page.php:332
+msgid "Only shared when you click \"Share now\"."
+msgstr "শুধু \"এখনই শেয়ার করুন\" ক্লিক করলে শেয়ার হয়।"
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:348
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "আপনি সাইন ইন করেছেন, কিন্তু আপনার অ্যাকাউন্টের তালিকা আনা যায়নি: %s"
+
+#: includes/Admin/Page.php:349
+msgid "Try again"
+msgstr "আবার চেষ্টা করুন"
+
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:770 includes/Admin/Page.php:826 includes/Editor.php:149 includes/Editor.php:485
+msgid "Cancel"
+msgstr "বাতিল"
+
+#: includes/Admin/Page.php:354
+msgid "Connect your account first."
+msgstr "আগে আপনার অ্যাকাউন্ট সংযুক্ত করুন।"
+
+#: includes/Admin/Page.php:354
+msgid "Sign in first to see your pages."
+msgstr "আপনার পেজগুলো দেখতে আগে সাইন ইন করুন।"
+
+#: includes/Admin/Page.php:355
+msgid "No page or account with posting rights was found for this login."
+msgstr "এই লগইনে পোস্ট করার অধিকারসহ কোনো পেজ বা অ্যাকাউন্ট পাওয়া যায়নি।"
+
+#: includes/Admin/Page.php:357
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "দেখুন আপনার Instagram অ্যাকাউন্টটি প্রফেশনাল কি না এবং আপনার কোনো Facebook পেজের সঙ্গে যুক্ত কি না।"
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:381
+#, php-format
+msgid "(via %s)"
+msgstr "(%s-এর মাধ্যমে)"
+
+#: includes/Admin/Page.php:386
+msgid "Use this account"
+msgstr "এই অ্যাকাউন্ট ব্যবহার করুন"
+
+#: includes/Admin/Page.php:389
+msgid "Missing a page?"
+msgstr "কোনো পেজ নেই?"
+
+#: includes/Admin/Page.php:390
+msgid "Sign in with another account"
+msgstr "অন্য অ্যাকাউন্ট দিয়ে সাইন ইন করুন"
+
+#: includes/Admin/Page.php:403
+msgid "Content types"
+msgstr "কনটেন্টের ধরন"
+
+#: includes/Admin/Page.php:407
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "শুধু এই ধরনগুলো স্বয়ংক্রিয়ভাবে শেয়ার হয় এবং এডিটরে SmokyPost বক্স পায়।"
+
+#: includes/Admin/Page.php:409
+msgid "Automatic sharing"
+msgstr "স্বয়ংক্রিয় শেয়ারিং"
+
+#: includes/Admin/Page.php:410
+msgid "Share new items automatically when they are published to:"
+msgstr "নতুন আইটেম প্রকাশিত হলে স্বয়ংক্রিয়ভাবে শেয়ার করুন:"
+
+#: includes/Admin/Page.php:412
+msgid "not connected"
+msgstr "সংযুক্ত নয়"
+
+#: includes/Admin/Page.php:415
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "কোনো প্ল্যাটফর্মে স্বয়ংক্রিয় শেয়ার বন্ধ করতে তার টিক তুলে দিন। স্বয়ংক্রিয় শেয়ারিং পুরো বন্ধ করতে সব টিক তুলে দিন। এডিটর বা পোস্ট তালিকার \"এখনই শেয়ার করুন\" দিয়ে আপনি যেকোনো আইটেম নিজে শেয়ার করতে পারবেন, আর এডিটরে একটি আইটেমের জন্য প্ল্যাটফর্মের টিক তুলতে পারবেন।"
+
+#: includes/Admin/Page.php:417
+msgid "Automatically created items"
+msgstr "স্বয়ংক্রিয়ভাবে তৈরি আইটেম"
+
+#: includes/Admin/Page.php:417
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "অন্য প্লাগইন, ইমপোর্টার, REST API বা WP-CLI দিয়ে প্রকাশিত আইটেমও শেয়ার করুন"
+
+#: includes/Admin/Page.php:418
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "ডিফল্টভাবে চালু। কোড দিয়ে তৈরি আইটেম (যেমন অটোব্লগ বা ফিড ইমপোর্টার) ওপরের প্ল্যাটফর্মে শেয়ার হয়। শুধু এডিটরে প্রকাশ করা আইটেম শেয়ার করতে চাইলে এটি বন্ধ করুন।"
+
+#: includes/Admin/Page.php:419
+msgid "Skip imported items older than"
+msgstr "এর চেয়ে পুরোনো ইমপোর্ট করা আইটেম বাদ দিন"
+
+#: includes/Admin/Page.php:419
+msgid "hours"
+msgstr "ঘণ্টা"
+
+#: includes/Admin/Page.php:421
+msgid "Deleting items"
+msgstr "আইটেম মোছা"
+
+#: includes/Admin/Page.php:421
+msgid "Delete the shared posts when the item is deleted"
+msgstr "আইটেম মুছলে শেয়ার করা পোস্টও মুছুন"
+
+#: includes/Admin/Page.php:422
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "ডিফল্টভাবে বন্ধ। আপনি কোনো আইটেম ট্র্যাশে সরালে বা মুছলে SmokyPost Facebook, LinkedIn, Bluesky, Mastodon, Threads ও Tumblr থেকেও তার পোস্ট সরিয়ে দেয়। Instagram অন্য অ্যাপকে পোস্ট মুছতে দেয় না, তাই সেগুলো Instagram অ্যাপে মুছতে হয়। ট্র্যাশ থেকে আইটেম ফিরিয়ে আনলে সোশ্যাল পোস্ট ফিরে আসে না।"
+
+#: includes/Admin/Page.php:424
+msgid "Message template"
+msgstr "বার্তার টেমপ্লেট"
+
+#: includes/Admin/Page.php:426
+msgid "Placeholders:"
+msgstr "প্লেসহোল্ডার:"
+
+#: includes/Admin/Page.php:426
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "প্রতিটি প্ল্যাটফর্ম লিংকটি প্রিভিউ কার্ড হিসেবে যোগ করে; Instagram-এ তা লেখার শেষে যোগ হয়।"
+
+#: includes/Admin/Page.php:427
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "{hashtags}-এর জন্য পোস্টের ট্যাগকে হ্যাশট্যাগে পরিণত করুন"
+
+#: includes/Admin/Page.php:429
+msgid "Default image"
+msgstr "ডিফল্ট ছবি"
+
+#: includes/Admin/Page.php:430
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "আইটেমে ফিচার্ড ইমেজ ও কনটেন্টে কোনো ছবি না থাকলে ব্যবহার হয়। Instagram-এর জন্য সবসময় ছবি দরকার।"
+
+#: includes/Admin/Page.php:444
+msgid "E-mail me when"
+msgstr "আমাকে ই-মেইল করুন যখন"
+
+#: includes/Admin/Page.php:445
+msgid "a share fails"
+msgstr "কোনো শেয়ার ব্যর্থ হয়"
+
+#: includes/Admin/Page.php:446
+msgid "an item was shared"
+msgstr "কোনো আইটেম শেয়ার হয়"
+
+#: includes/Admin/Page.php:447
+msgid "You get one e-mail per item. A failed share is reported after SmokyPost has tried several times, and the same problem on the same platform is reported once a day. An e-mail that a connection has expired is always sent."
+msgstr "প্রতি আইটেমের জন্য আপনি একটি ই-মেইল পাবেন। SmokyPost কয়েকবার চেষ্টা করার পর ব্যর্থ শেয়ার জানানো হয়, আর একই প্ল্যাটফর্মের একই সমস্যা দিনে একবার জানানো হয়। সংযোগের মেয়াদ শেষ হওয়ার ই-মেইল সবসময় পাঠানো হয়।"
+
+#: includes/Admin/Page.php:449
+msgid "Send e-mails to"
+msgstr "ই-মেইল পাঠান এই ঠিকানায়"
+
+#. translators: %s: e-mail address
+#: includes/Admin/Page.php:452
+#, php-format
+msgid "Separate several addresses with commas. Leave empty to use the administrator address of this site (%s)."
+msgstr "একাধিক ঠিকানা কমা দিয়ে আলাদা করুন। এই সাইটের প্রশাসকের ঠিকানা (%s) ব্যবহার করতে খালি রাখুন।"
+
+#: includes/Admin/Page.php:454
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Admin/Page.php:455
+msgid "Send SmokyPost e-mails through an SMTP account"
+msgstr "SMTP অ্যাকাউন্টের মাধ্যমে SmokyPost-এর ই-মেইল পাঠান"
+
+#: includes/Admin/Page.php:456
+msgid "Use this when e-mails from your site do not arrive. Only the e-mails of SmokyPost use this account, other e-mails of your site stay as they are. You do not need a separate SMTP plugin for SmokyPost."
+msgstr "আপনার সাইটের ই-মেইল না পৌঁছালে এটি ব্যবহার করুন। শুধু SmokyPost-এর ই-মেইল এই অ্যাকাউন্ট ব্যবহার করে, সাইটের অন্য ই-মেইল আগের মতোই থাকে। SmokyPost-এর জন্য আলাদা SMTP প্লাগইন লাগে না।"
+
+#: includes/Admin/Page.php:458
+msgid "SMTP server"
+msgstr "SMTP সার্ভার"
+
+#: includes/Admin/Page.php:459
+msgid "Port"
+msgstr "পোর্ট"
+
+#: includes/Admin/Page.php:460
+msgid "Encryption"
+msgstr "এনক্রিপশন"
+
+#: includes/Admin/Page.php:462
+msgid "TLS (usually port 587)"
+msgstr "TLS (সাধারণত পোর্ট 587)"
+
+#: includes/Admin/Page.php:463
+msgid "SSL (usually port 465)"
+msgstr "SSL (সাধারণত পোর্ট 465)"
+
+#: includes/Admin/Page.php:464
+msgid "No encryption"
+msgstr "এনক্রিপশন নেই"
+
+#: includes/Admin/Page.php:469
+msgid "Username"
+msgstr "ব্যবহারকারীর নাম"
+
+#: includes/Admin/Page.php:473
+msgid "The password is set in wp-config.php."
+msgstr "পাসওয়ার্ডটি wp-config.php-তে ঠিক করা আছে।"
+
+#: includes/Admin/Page.php:477
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "একটি পাসওয়ার্ড সংরক্ষিত আছে। রাখতে চাইলে এটি খালি রাখুন।"
+
+#: includes/Admin/Page.php:477
+msgid "Remove the saved password"
+msgstr "সংরক্ষিত পাসওয়ার্ড সরান"
+
+#: includes/Admin/Page.php:479
+msgid "The password is stored encrypted and never shown again. For Gmail and Outlook use an app password."
+msgstr "পাসওয়ার্ড এনক্রিপ্ট করে রাখা হয় এবং আর কখনো দেখানো হয় না। Gmail ও Outlook-এর জন্য অ্যাপ পাসওয়ার্ড ব্যবহার করুন।"
+
+#: includes/Admin/Page.php:483
+msgid "From e-mail"
+msgstr "প্রেরকের ই-মেইল"
+
+#: includes/Admin/Page.php:484
+msgid "Most providers only accept an address that belongs to the account."
+msgstr "বেশিরভাগ সেবাদাতা শুধু সেই অ্যাকাউন্টের ঠিকানাই গ্রহণ করে।"
+
+#: includes/Admin/Page.php:485
+msgid "From name"
+msgstr "প্রেরকের নাম"
+
+#: includes/Admin/Page.php:488
+msgid "Save Changes"
+msgstr "পরিবর্তন সংরক্ষণ করুন"
+
+#: includes/Admin/Page.php:489
+msgid "Send a test e-mail"
+msgstr "পরীক্ষামূলক ই-মেইল পাঠান"
+
+#: includes/Admin/Page.php:490
+msgid "The test e-mail saves the values above first and then uses them."
+msgstr "পরীক্ষামূলক ই-মেইল আগে ওপরের মানগুলো সংরক্ষণ করে, তারপর ব্যবহার করে।"
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:505
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "গত %d দিনের শেয়ার।"
+msgstr[1] "গত %d দিনের শেয়ার।"
+
+#: includes/Admin/Page.php:517
+msgid "Date"
+msgstr "তারিখ"
+
+#: includes/Admin/Page.php:517
+msgid "Item"
+msgstr "আইটেম"
+
+#: includes/Admin/Page.php:517
+msgid "Result"
+msgstr "ফলাফল"
+
+#: includes/Admin/Page.php:538
+msgid "Nothing shared yet."
+msgstr "এখনো কিছু শেয়ার হয়নি।"
+
+#: includes/Admin/Page.php:547
+msgid "Clear history"
+msgstr "ইতিহাস মুছুন"
+
+#: includes/Admin/Page.php:547
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "আপনার বাছা তারিখের ইতিহাস মুছবেন, নাকি সবটুকু? যা শেয়ার হয়েছে তা আপনার সোশ্যাল অ্যাকাউন্টে থাকবে। মোছা আইটেম এই তালিকায় আর দেখাবে না।"
+
+#: includes/Admin/Page.php:549
+msgid "From"
+msgstr "থেকে"
+
+#: includes/Admin/Page.php:551
+msgid "To"
+msgstr "পর্যন্ত"
+
+#: includes/Admin/Page.php:554
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "প্রথম আইটেম থেকে শুরু করতে বা আজ শেষ করতে তারিখ খালি রাখুন।"
+
+#: includes/Admin/Page.php:555
+msgid "Clear these dates"
+msgstr "এই তারিখগুলো মুছুন"
+
+#: includes/Admin/Page.php:555
+msgid "Clear all history"
+msgstr "সব ইতিহাস মুছুন"
+
+#: includes/Admin/Page.php:565 includes/Admin/Page.php:565
+msgid "Day"
+msgstr "দিন"
+
+#: includes/Admin/Page.php:569 includes/Admin/Page.php:569
+msgid "Month"
+msgstr "মাস"
+
+#: includes/Admin/Page.php:573 includes/Admin/Page.php:573
+msgid "Year"
+msgstr "বছর"
+
+#: includes/Admin/Page.php:590 includes/Admin/Page.php:702
+msgid "Plan"
+msgstr "প্ল্যান"
+
+#: includes/Admin/Page.php:591
+msgid "License key"
+msgstr "লাইসেন্স কী"
+
+#: includes/Admin/Page.php:592
+msgid "Shared today"
+msgstr "আজ শেয়ার হয়েছে"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:595 includes/Admin/Page.php:598
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%2$dটির মধ্যে %1$dটি আইটেম"
+
+#: includes/Admin/Page.php:601
+msgid "This site"
+msgstr "এই সাইট"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site"
+msgstr "এই সাইটের সংযোগ বিচ্ছিন্ন করুন"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "SmokyPost থেকে এই সাইটের সংযোগ বিচ্ছিন্ন করবেন? আপনি আবার সাইন ইন না করা পর্যন্ত শেয়ারিং বন্ধ থাকবে।"
+
+#: includes/Admin/Page.php:608
+msgid "Yes, disconnect"
+msgstr "হ্যাঁ, বিচ্ছিন্ন করুন"
+
+#: includes/Admin/Page.php:617
+msgid "How Pro works"
+msgstr "Pro যেভাবে কাজ করে"
+
+#: includes/Admin/Page.php:618
+msgid "Pay securely through Paddle."
+msgstr "Paddle-এর মাধ্যমে নিরাপদে পেমেন্ট করুন।"
+
+#: includes/Admin/Page.php:619
+msgid "Download SmokyPost Pro with the button below."
+msgstr "নিচের বোতাম দিয়ে SmokyPost Pro ডাউনলোড করুন।"
+
+#: includes/Admin/Page.php:619
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "এই পেজে ফিরে আসুন। \"SmokyPost Pro ডাউনলোড করুন\" বোতাম দেখা যাবে, আর আমরা একই লিংক ই-মেইলে পাঠাব।"
+
+#: includes/Admin/Page.php:620
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "প্লাগইন > নতুন যোগ করুন > প্লাগইন আপলোড থেকে ইনস্টল করে সক্রিয় করুন। আপনার লাইসেন্স স্বয়ংক্রিয়ভাবে ধরা হয়, কোনো কী দিতে হয় না।"
+
+#: includes/Admin/Page.php:621
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro একটি দ্বিতীয় প্লাগইন যা SmokyPost-এর সঙ্গে কাজ করে: দুটিই সক্রিয় রাখুন। প্রায় এক মিনিট লাগে। প্রথম পেমেন্টের ১৪ দিনের মধ্যে সম্পূর্ণ টাকা ফেরত।"
+
+#: includes/Admin/Page.php:635
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "আপনার পেমেন্ট এখানে দেখাতে স্বাভাবিকের চেয়ে বেশি সময় লাগছে। কয়েক মিনিট পর এই পেজ আবার লোড করুন। এক ঘণ্টা পরও আপনার প্ল্যান ফ্রি থাকলে info@smokypost.com-এ লিখুন।"
+
+#: includes/Admin/Page.php:639
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "পেমেন্ট পাওয়া গেছে। আপনার প্ল্যান একটু পরেই সক্রিয় হবে, এই পেজ নিজে থেকেই আবার দেখবে।"
+
+#: includes/Admin/Page.php:651
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:654
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s ইনস্টল করা ও সক্রিয় আছে।"
+
+#: includes/Admin/Page.php:655
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "এর সেটিংস SmokyPost > Pro-তে, ক্যালেন্ডার SmokyPost > ক্যালেন্ডার-এ। এটি নিজে থেকে আপডেট হয়।"
+
+#: includes/Admin/Page.php:662
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro ইনস্টল করা আছে কিন্তু সক্রিয় নয়। প্লাগইন পেজে এটি সক্রিয় করুন।"
+
+#: includes/Admin/Page.php:662
+msgid "Open Plugins"
+msgstr "প্লাগইন খুলুন"
+
+#: includes/Admin/Page.php:667
+msgid "Download SmokyPost Pro"
+msgstr "SmokyPost Pro ডাউনলোড করুন"
+
+#: includes/Admin/Page.php:668
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "লিংকটি এক ঘণ্টা কাজ করে। আপনি যেকোনো সময় এখানে ফিরে নতুন লিংক নিতে পারেন।"
+
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1320 includes/Api.php:134
+msgid "Something went wrong. Please try again."
+msgstr "কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করুন।"
+
+#: includes/Admin/Page.php:697
+msgid "Plans"
+msgstr "প্ল্যান"
+
+#: includes/Admin/Page.php:702
+msgid "Sites"
+msgstr "সাইট"
+
+#: includes/Admin/Page.php:702
+msgid "Items per day"
+msgstr "প্রতিদিন আইটেম"
+
+#: includes/Admin/Page.php:702
+msgid "Price"
+msgstr "দাম"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:714
+#, php-format
+msgid "%s per year"
+msgstr "বছরে %s"
+
+#: includes/Admin/Page.php:716
+msgid "Current plan"
+msgstr "বর্তমান প্ল্যান"
+
+#: includes/Admin/Page.php:719
+msgid "Switch to this plan"
+msgstr "এই প্ল্যানে যান"
+
+#: includes/Admin/Page.php:719
+msgid "Upgrade"
+msgstr "আপগ্রেড করুন"
+
+#: includes/Admin/Page.php:724
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "Paddle নিরাপদে পেমেন্ট পরিচালনা করে। দাম মার্কিন ডলারে, প্রযোজ্য হলে চেকআউটে কর যোগ হয়।"
+
+#: includes/Admin/Page.php:726
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "প্ল্যান পরিবর্তন সঙ্গে সঙ্গে কার্যকর হয়। কোনো টাকা নেওয়ার আগে আপনি সঠিক পরিমাণ দেখে নিশ্চিত করবেন।"
+
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:830
+msgid "Manage subscription"
+msgstr "সাবস্ক্রিপশন পরিচালনা করুন"
+
+#: includes/Admin/Page.php:739
+msgid "Queue and calendar"
+msgstr "সারি ও ক্যালেন্ডার"
+
+#: includes/Admin/Page.php:740
+msgid "Automatic re-sharing"
+msgstr "স্বয়ংক্রিয় পুনঃশেয়ার"
+
+#: includes/Admin/Page.php:741
+msgid "Different text for each platform"
+msgstr "প্রতিটি প্ল্যাটফর্মের জন্য আলাদা লেখা"
+
+#: includes/Admin/Page.php:742
+msgid "Connection links for clients"
+msgstr "গ্রাহকদের জন্য সংযোগের লিংক"
+
+#: includes/Admin/Page.php:757
+msgid "Cancel and refund"
+msgstr "বাতিল ও টাকা ফেরত"
+
+#: includes/Admin/Page.php:759
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "প্রথম পেমেন্টের ১৪ দিনের মধ্যে টাকা ফেরত পাওয়া যায়। সাবস্ক্রিপশন পরিচালনা করুন থেকে আপনি যেকোনো সময় নবায়ন বন্ধ করতে পারেন।"
+
+#: includes/Admin/Page.php:760 includes/Admin/Page.php:771
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "পেমেন্ট নিয়ে প্রশ্ন আছে? info@smokypost.com-এ লিখুন।"
+
+#. translators: %s: date
+#: includes/Admin/Page.php:766
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "আপনি %s পর্যন্ত বাতিল করে সম্পূর্ণ টাকা ফেরত পেতে পারেন।"
+
+#: includes/Admin/Page.php:768
+msgid "Cancel and get a refund"
+msgstr "বাতিল করে টাকা ফেরত নিন"
+
+#: includes/Admin/Page.php:768
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "সাবস্ক্রিপশন বাতিল করে সম্পূর্ণ টাকা ফেরত নেবেন? আপনি যা দিয়েছেন সব আপনার পেমেন্ট করা কার্ডে ফেরত যাবে। ব্যবহৃত দিনের জন্য কিছু কাটা হবে না। আপনার প্ল্যান সঙ্গে সঙ্গে শেষ হবে এবং এই সাইট ফ্রি প্ল্যানে ফিরে যাবে।"
+
+#: includes/Admin/Page.php:770
+msgid "Yes, cancel and refund"
+msgstr "হ্যাঁ, বাতিল করে টাকা ফেরত নিন"
+
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+msgid "Starter"
+msgstr "স্টার্টার"
+
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:786 includes/Admin/Page.php:870
+msgid "Agency"
+msgstr "এজেন্সি"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:795
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "%s প্ল্যানে যান"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:801
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "আজ আপনার পেমেন্ট করা কার্ড (%2$s) থেকে %1$s নেওয়া হবে।"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:804
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "আজ আপনার পেমেন্ট করা কার্ড থেকে %s নেওয়া হবে।"
+
+#. translators: %s: date
+#: includes/Admin/Page.php:809
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "আপনার পরবর্তী নবায়ন %s তারিখেই থাকবে।"
+
+#: includes/Admin/Page.php:812
+msgid "Nothing is charged today."
+msgstr "আজ কোনো টাকা নেওয়া হবে না।"
+
+#. translators: %s: date
+#: includes/Admin/Page.php:816
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "দামের পার্থক্য %s তারিখের পরবর্তী নবায়নে সমন্বয় করা হবে।"
+
+#: includes/Admin/Page.php:818
+msgid "The price difference is credited at your next renewal."
+msgstr "দামের পার্থক্য আপনার পরবর্তী নবায়নে সমন্বয় করা হবে।"
+
+#: includes/Admin/Page.php:821
+msgid "Shall we continue?"
+msgstr "আমরা কি এগোব?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:824
+#, php-format
+msgid "Yes, charge %s"
+msgstr "হ্যাঁ, %s নিন"
+
+#: includes/Admin/Page.php:824
+msgid "Yes, switch plan"
+msgstr "হ্যাঁ, প্ল্যান বদলান"
+
+#: includes/Admin/Page.php:828
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "অন্য কার্ড দিয়ে পেমেন্ট করতে চান? সাবস্ক্রিপশন পরিচালনা করুন খুলে পেমেন্ট পদ্ধতি আপডেট করুন, তারপর আবার প্ল্যান বদলান।"
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:856
+#, php-format
+msgid "ending in %s"
+msgstr "শেষ সংখ্যা %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:859
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s, শেষ সংখ্যা %2$s"
+
+#: includes/Admin/Page.php:867
+msgid "Free"
+msgstr "ফ্রি"
+
+#: includes/Admin/Page.php:885
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "আপনি ই-মেইল ঠিকানা নিশ্চিত না করা পর্যন্ত শেয়ারিং স্থগিত আছে।"
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:887
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "আপনার ই-মেইল ঠিকানা নিশ্চিত করুন। না করলে %d দিন পর শেয়ারিং স্থগিত হবে।"
+msgstr[1] "আপনার ই-মেইল ঠিকানা নিশ্চিত করুন। না করলে %d দিন পর শেয়ারিং স্থগিত হবে।"
+
+#: includes/Admin/Page.php:890
+msgid "Send the link again"
+msgstr "লিংকটি আবার পাঠান"
+
+#: includes/Admin/Page.php:923
+msgid "Bluesky handle"
+msgstr "Bluesky হ্যান্ডেল"
+
+#: includes/Admin/Page.php:924
+msgid "App password"
+msgstr "অ্যাপ পাসওয়ার্ড"
+
+#: includes/Admin/Page.php:925
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "আপনার Bluesky-এর মূল পাসওয়ার্ড নয়, একটি অ্যাপ পাসওয়ার্ড ব্যবহার করুন। এটি শুধু এমন অ্যাপেই ব্যবহার করা যায় এবং আপনি Bluesky-তে যেকোনো সময় মুছতে পারেন।"
+
+#: includes/Admin/Page.php:926
+msgid "How do I get an app password?"
+msgstr "আমি অ্যাপ পাসওয়ার্ড কীভাবে পাব?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:927
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "%s খুলুন (বা Bluesky-তে Settings > Privacy and security > App passwords)।"
+
+#: includes/Admin/Page.php:928
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "\"Add App Password\" ক্লিক করুন এবং নাম দিন SmokyPost।"
+
+#: includes/Admin/Page.php:929
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Bluesky যে পাসওয়ার্ড দেখায় তা কপি করে এখানে পেস্ট করুন।"
+
+#: includes/Admin/Page.php:935
+msgid "Your Mastodon server"
+msgstr "আপনার Mastodon সার্ভার"
+
+#: includes/Admin/Page.php:936
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "যে সার্ভারে আপনার অ্যাকাউন্ট আছে তার ঠিকানা, যেমন mastodon.social, অথবা আপনার পুরো নাম যেমন @name@mastodon.social। আপনি সেই সার্ভারে SmokyPost অনুমোদন করবেন।"
+
+#: includes/Admin/Page.php:975
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "সাইন ইন হয়েছে। এখন এই সাইট যে অ্যাকাউন্টে শেয়ার করবে তা বাছুন।"
+
+#: includes/Admin/Page.php:977
+msgid "The sign-in was cancelled."
+msgstr "সাইন ইন বাতিল করা হয়েছে।"
+
+#: includes/Admin/Page.php:978
+msgid "The sign-in did not work. Please try again."
+msgstr "সাইন ইন কাজ করেনি। আবার চেষ্টা করুন।"
+
+#: includes/Admin/Page.php:994
+msgid "Good to know:"
+msgstr "জেনে রাখা ভালো:"
+
+#: includes/Admin/Page.php:994
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost নতুন পোস্ট প্রকাশিত হলে স্বয়ংক্রিয়ভাবে শেয়ার করে, অন্য প্লাগইন, ইমপোর্টার বা REST API দিয়ে তৈরি পোস্টও। নিচের কার্ডে বা সেটিংসে প্রতিটি প্ল্যাটফর্মের জন্য স্বয়ংক্রিয় শেয়ারিং চালু বা বন্ধ করতে পারেন।"
+
+#: includes/Admin/Page.php:996
+msgid "Got it"
+msgstr "বুঝেছি"
+
+#: includes/Admin/Page.php:996
+msgid "Open settings"
+msgstr "সেটিংস খুলুন"
+
+#: includes/Admin/Page.php:1008
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost প্রায় প্রস্তুত।"
+
+#: includes/Admin/Page.php:1008
+msgid "Connect this site"
+msgstr "এই সাইট সংযুক্ত করুন"
+
+#: includes/Admin/Page.php:1021
+msgid "You are not allowed to do this."
+msgstr "আপনার এটি করার অনুমতি নেই।"
+
+#: includes/Admin/Page.php:1067 includes/Admin/Page.php:1135
+msgid "Please enter a valid e-mail address."
+msgstr "একটি সঠিক ই-মেইল ঠিকানা দিন।"
+
+#: includes/Admin/Page.php:1069
+msgid "Please enter your password."
+msgstr "আপনার পাসওয়ার্ড দিন।"
+
+#: includes/Admin/Page.php:1071
+msgid "Please use a password with at least 8 characters."
+msgstr "অন্তত ৮ অক্ষরের পাসওয়ার্ড ব্যবহার করুন।"
+
+#: includes/Admin/Page.php:1073
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "সেবার শর্তাবলি ও গোপনীয়তা নীতি মেনে নিন।"
+
+#: includes/Admin/Page.php:1096
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "আপনার অ্যাকাউন্ট প্রস্তুত এবং এই সাইট সংযুক্ত হয়েছে। আপনার ঠিকানা নিশ্চিত করতে আমরা একটি ই-মেইল পাঠিয়েছি।"
+
+#: includes/Admin/Page.php:1112
+msgid "Signed in. This site is connected."
+msgstr "সাইন ইন হয়েছে। এই সাইট সংযুক্ত।"
+
+#: includes/Admin/Page.php:1118
+msgid "Please enter your license key."
+msgstr "আপনার লাইসেন্স কী লিখুন।"
+
+#: includes/Admin/Page.php:1129
+msgid "License activated. This site is connected."
+msgstr "লাইসেন্স সক্রিয় হয়েছে। এই সাইট সংযুক্ত।"
+
+#: includes/Admin/Page.php:1138
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "এই ঠিকানায় কোনো অ্যাকাউন্ট থাকলে আমরা পাসওয়ার্ড রিসেট করার লিংক পাঠিয়েছি।"
+
+#: includes/Admin/Page.php:1146
+msgid "This site is disconnected from SmokyPost."
+msgstr "SmokyPost থেকে এই সাইটের সংযোগ বিচ্ছিন্ন হয়েছে।"
+
+#: includes/Admin/Page.php:1171
+msgid "Please choose valid dates."
+msgstr "সঠিক তারিখ বাছুন।"
+
+#: includes/Admin/Page.php:1175
+msgid "The first date must be before the last date."
+msgstr "প্রথম তারিখ শেষ তারিখের আগে হতে হবে।"
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1189
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "ইতিহাস থেকে %dটি আইটেম মোছা হয়েছে।"
+msgstr[1] "ইতিহাস থেকে %dটি আইটেম মোছা হয়েছে।"
+
+#: includes/Admin/Page.php:1189
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "মোছার কিছু ছিল না। যে আইটেম এখনো পাঠানো হচ্ছে তা তালিকায় থাকবে।"
+
+#: includes/Admin/Page.php:1197
+msgid "We sent the confirmation link again."
+msgstr "আমরা নিশ্চিতকরণ লিংক আবার পাঠিয়েছি।"
+
+#: includes/Admin/Page.php:1247
+msgid "Connected. Now choose the account this site shares to."
+msgstr "সংযুক্ত হয়েছে। এখন এই সাইট যে অ্যাকাউন্টে শেয়ার করবে তা বাছুন।"
+
+#: includes/Admin/Page.php:1282
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "ওই প্ল্যান পরিবর্তনের মেয়াদ শেষ হয়েছে। আবার প্ল্যান বাছুন।"
+
+#: includes/Admin/Page.php:1294
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "আপনার প্ল্যান বদলানো হচ্ছে। এখানে দেখাতে এক মিনিট লাগতে পারে।"
+
+#: includes/Admin/Page.php:1311
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "টাকা ফেরতের অনুরোধ করা হয়েছে এবং আপনার সাবস্ক্রিপশন বাতিল হয়েছে। Paddle আপনার পেমেন্ট করা কার্ডে টাকা ফেরত দেবে; দেখাতে কয়েক দিন লাগতে পারে।"
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1333
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s এখন %2$s-এর সঙ্গে সংযুক্ত।"
+
+#: includes/Admin/Page.php:1349 includes/Admin/Page.php:1359
+msgid "Settings saved."
+msgstr "সেটিংস সংরক্ষিত হয়েছে।"
+
+#: includes/Admin/Page.php:1367
+msgid "SmokyPost test e-mail"
+msgstr "SmokyPost পরীক্ষামূলক ই-মেইল"
+
+#: includes/Admin/Page.php:1368
+msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
+msgstr "এটি SmokyPost-এর একটি পরীক্ষামূলক ই-মেইল। আপনি এটি পড়তে পারলে SmokyPost-এর ই-মেইল আপনার কাছে পৌঁছায়।"
+
+#. translators: %s: e-mail addresses
+#: includes/Admin/Page.php:1372
+#, php-format
+msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
+msgstr "পরীক্ষামূলক ই-মেইল %s-এ পাঠানো হয়েছে। আপনার ইনবক্স ও স্প্যাম ফোল্ডার দেখুন।"
+
+#. translators: %s: error from the mail server
+#: includes/Admin/Page.php:1379
+#, php-format
+msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
+msgstr "পরীক্ষামূলক ই-মেইল পাঠানো যায়নি: %s সার্ভার, পোর্ট ও এনক্রিপশন দেখুন।"
+
+#: includes/Admin/Page.php:1380
+msgid "The test e-mail could not be sent. Check the server, port and encryption."
+msgstr "পরীক্ষামূলক ই-মেইল পাঠানো যায়নি। সার্ভার, পোর্ট ও এনক্রিপশন দেখুন।"
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1395
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "%s-এ স্বয়ংক্রিয় শেয়ারিং চালু আছে।"
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1397
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "%s-এ স্বয়ংক্রিয় শেয়ারিং বন্ধ আছে।"
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "শেয়ার হয়নি"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "SmokyPost দিয়ে শেয়ার করুন"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%dটি আইটেম শেয়ারের সারিতে আছে।"
+msgstr[1] "%dটি আইটেম শেয়ারের সারিতে আছে।"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%dটি আইটেম শেয়ার করা যায়নি; SmokyPost কলাম দেখুন।"
+msgstr[1] "%dটি আইটেম শেয়ার করা যায়নি; SmokyPost কলাম দেখুন।"
+
+#: includes/Api.php:92
+msgid "This site is not connected to SmokyPost yet."
+msgstr "এই সাইট এখনো SmokyPost-এর সঙ্গে সংযুক্ত নয়।"
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "শেয়ারের ছবি"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "শেয়ারের জন্য বাছা"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "অন্য ছবি বাছুন"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "ছবি বাছুন"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "স্বয়ংক্রিয় পছন্দ ব্যবহার করুন"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "এই আইটেমের ছবি:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "এই ছবি ব্যবহার করুন"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "এই আইটেম আপডেট করলে আবার শেয়ার হয় না। শেয়ার করতে \"এখনই শেয়ার করুন\" ক্লিক করুন।"
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "ফিচার্ড ইমেজ"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "কনটেন্টের প্রথম ছবি (এই আইটেমে ফিচার্ড ইমেজ নেই)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "SmokyPost সেটিংসের ডিফল্ট ছবি (এই আইটেমে ছবি নেই)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram-এর জন্য ছবি দরকার, কিন্তু এই আইটেমে নেই। ফিচার্ড ইমেজ বা কনটেন্টে ছবি যোগ করুন, নইলে এটি Instagram-এ শেয়ার হবে না।"
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "শেয়ারের সময় (ঐচ্ছিক)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "ফরম্যাট: %1$s, আপনার সাইটের সময়ে (%2$s)। এখনই শেয়ার করতে খালি রাখুন।"
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "এটি সঠিক তারিখ ও সময় নয়। YYYY-MM-DD HH:MM ফরম্যাট ব্যবহার করুন, যেমন 2026-12-31 18:30।"
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "সময় ঠিক করুন"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "নির্ধারিত শেয়ার বাতিল করুন"
+
+#: includes/Editor.php:147 includes/Editor.php:477
+msgid "Delete shared posts"
+msgstr "শেয়ার করা পোস্ট মুছুন"
+
+#: includes/Editor.php:148 includes/Editor.php:484
+msgid "Yes, delete"
+msgstr "হ্যাঁ, মুছুন"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "পরিবর্তন কার্যকর করতে আইটেমটি সংরক্ষণ করুন।"
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:542
+msgid "You are not allowed to share this item."
+msgstr "এই আইটেম শেয়ার করার অনুমতি আপনার নেই।"
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "শেয়ার করার কিছু নেই: অন্তত একটি সংযুক্ত প্ল্যাটফর্ম বাছুন।"
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "পাঠানো হচ্ছে… আপনি এই পেজ ছেড়ে যেতে পারেন, শেয়ারিং পেছনে চলতে থাকবে।"
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "%s-এর জন্য নির্ধারিত। আপনি এই পেজ ছেড়ে যেতে পারেন।"
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "এই আইটেমের জন্য কিছু নির্ধারিত নেই।"
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "নির্ধারিত শেয়ার বাতিল হয়েছে।"
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "বাতিল করার কিছু নেই: এটি আগেই পাঠানো হয়েছে।"
+
+#: includes/Editor.php:455
+msgid "Choose where to delete the shared posts. The item itself stays on your site."
+msgstr "কোথা থেকে শেয়ার করা পোস্ট মুছবেন তা বাছুন। আইটেমটি আপনার সাইটে থাকবে।"
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:458 includes/Editor.php:522
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "%s-এর পোস্ট এখান থেকে মোছা যায় না। অ্যাপে নিজে মুছুন।"
+
+#: includes/Editor.php:497
+msgid "You are not allowed to change this item."
+msgstr "এই আইটেম পরিবর্তনের অনুমতি আপনার নেই।"
+
+#: includes/Editor.php:503
+msgid "There is nothing to delete for this item."
+msgstr "এই আইটেমের জন্য মোছার কিছু নেই।"
+
+#: includes/Editor.php:519
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "মুছে ফেলা হচ্ছে… আপনি এই পেজ ছেড়ে যেতে পারেন, এটি পেছনে চলতে থাকবে।"
+
+#: includes/Editor.php:562
+msgid "Finished, but something failed. See below."
+msgstr "শেষ হয়েছে, তবে কিছু ব্যর্থ হয়েছে। নিচে দেখুন।"
+
+#: includes/Editor.php:562
+msgid "Done."
+msgstr "হয়ে গেছে।"
+
+#. translators: %s: platform name
+#: includes/Notifier.php:92
+#, php-format
+msgid "Connect %s again"
+msgstr "%s আবার সংযুক্ত করুন"
+
+#. translators: 1: platform name, 2: link
+#: includes/Notifier.php:94
+#, php-format
+msgid "The connection to %1$s has expired, so new items cannot be shared there. Connect it again: %2$s"
+msgstr "%1$s-এর সংযোগের মেয়াদ শেষ হয়েছে, তাই সেখানে নতুন আইটেম শেয়ার করা যাচ্ছে না। আবার সংযুক্ত করুন: %2$s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:107
+#, php-format
+msgid "Could not share: %s"
+msgstr "শেয়ার করা যায়নি: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:109
+#, php-format
+msgid "\"%s\" could not be shared everywhere:"
+msgstr "\"%s\" সব জায়গায় শেয়ার করা যায়নি:"
+
+#. translators: %s: item title
+#: includes/Notifier.php:113
+#, php-format
+msgid "Shared: %s"
+msgstr "শেয়ার হয়েছে: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:115
+#, php-format
+msgid "\"%s\" was shared:"
+msgstr "\"%s\" শেয়ার হয়েছে:"
+
+#: includes/Notifier.php:140
+msgid "SmokyPost: daily limit reached"
+msgstr "SmokyPost: দৈনিক সীমা পূর্ণ"
+
+#: includes/Notifier.php:141
+msgid "The daily limit of your plan is reached. The remaining items are shared after midnight."
+msgstr "আপনার প্ল্যানের দৈনিক সীমা পূর্ণ হয়েছে। বাকি আইটেম মধ্যরাতের পর শেয়ার হবে।"
+
+#. translators: %s: link
+#: includes/Notifier.php:191
+#, php-format
+msgid "Open the item: %s"
+msgstr "আইটেম খুলুন: %s"
+
+#. translators: %s: link
+#: includes/Notifier.php:193
+#, php-format
+msgid "History: %s"
+msgstr "ইতিহাস: %s"
+
+#. translators: 1: site name, 2: link
+#: includes/Notifier.php:240
+#, php-format
+msgid "You get this e-mail because SmokyPost notifications are on for %1$s. Change who gets them, or turn them off, here: %2$s"
+msgstr "%1$s-এর জন্য SmokyPost নোটিফিকেশন চালু থাকায় আপনি এই ই-মেইল পাচ্ছেন। কে পাবে তা বদলান বা বন্ধ করুন এখানে: %2$s"
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "প্রতি ৫ মিনিটে (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Instagram-এ শেয়ার হয়নি: Instagram-এর জন্য ছবি দরকার, কিন্তু এই আইটেমে নেই। ফিচার্ড ইমেজ বা কনটেন্টে ছবি যোগ করুন।"
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "শেয়ার হয়নি: ছবি দরকার"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "শেয়ার হয়েছে (অ্যাপে নিজে মুছুন)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "শেয়ার হয়েছে"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "ব্যর্থ: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "ব্যর্থ"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "বাতিল হয়েছে"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "সরানো হচ্ছে…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "সরানো হয়েছে"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "সরানো যায়নি: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "সরানো যায়নি"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "অপেক্ষায়: দৈনিক সীমা পূর্ণ, মধ্যরাতের পর শেয়ার হবে"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "অপেক্ষায়: আপনার ই-মেইল ঠিকানা নিশ্চিত করুন"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "%s-এর জন্য নির্ধারিত"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "শিগগিরই আবার চেষ্টা হবে"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "সারিতে আছে"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "সংযোগের মেয়াদ শেষ হয়েছে। SmokyPost-এ আবার সংযুক্ত করুন।"
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "এই প্ল্যাটফর্মের জন্য কোনো পেজ বা অ্যাকাউন্ট বাছা হয়নি।"
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "এই সাইট আর SmokyPost-এর সঙ্গে সংযুক্ত নেই।"
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "আপনার SmokyPost অ্যাকাউন্ট বা লাইসেন্স সক্রিয় নয়।"
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "এই প্ল্যাটফর্ম আপনার প্ল্যানে অন্তর্ভুক্ত নয়।"
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "প্ল্যাটফর্ম পোস্টটির অনুমতি দেয়নি। আপনি এখনো পেজের অ্যাডমিন কি না দেখুন এবং আবার সংযুক্ত করুন।"
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "প্ল্যাটফর্ম এই পোস্ট আটকে দিয়েছে।"
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "প্ল্যাটফর্ম এই পোস্টটি ডুপ্লিকেট বলে প্রত্যাখ্যান করেছে।"
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram-এর জন্য ছবি দরকার। ফিচার্ড ইমেজ যোগ করুন।"
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "প্ল্যাটফর্ম ছবিটি ব্যবহার করতে পারেনি। অন্তত 600 পিক্সেল চওড়া JPEG বা PNG ছবি দিয়ে চেষ্টা করুন।"
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "ছবিটি পড়া যায়নি। JPEG, PNG বা WebP ছবি ব্যবহার করুন।"
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "ছবিটি খুব ছোট। অন্তত 600 পিক্সেল চওড়া ছবি ব্যবহার করুন।"
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost আপনার সাইট থেকে ছবিটি ডাউনলোড করতে পারেনি।"
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "ছবিটি প্রস্তুত করা যায়নি।"
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "প্ল্যাটফর্মটি অনুপলব্ধ ছিল। SmokyPost কয়েকবার চেষ্টা করেছে।"
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "প্ল্যাটফর্মের সঙ্গে যোগাযোগ করা যায়নি। SmokyPost কয়েকবার চেষ্টা করেছে।"
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram সময়মতো ছবিটি গ্রহণ করেনি।"
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "প্ল্যাটফর্ম পোস্টটি প্রত্যাখ্যান করেছে।"
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "যে অ্যাকাউন্ট এই পোস্ট প্রকাশ করেছিল তা আর সংযুক্ত নেই। প্ল্যাটফর্মে পোস্টটি নিজে মুছুন।"
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "এই পোস্ট স্বয়ংক্রিয়ভাবে মোছা যায় না। প্ল্যাটফর্মে নিজে মুছুন।"
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share"
+msgstr "SmokyPost – সোশ্যাল মিডিয়ায় স্বয়ংক্রিয় শেয়ার"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "নতুন ও পুরোনো পোস্ট ও পেজ স্বয়ংক্রিয়ভাবে আপনার সোশ্যাল মিডিয়া অ্যাকাউন্টে শেয়ার করুন। কোনো ডেভেলপার অ্যাকাউন্ট বা API কী লাগে না।"

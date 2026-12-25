@@ -1,0 +1,1455 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "برای هم‌رسانی این مورد برگه‌های خود را متصل کنید."
+
+#: assets/js/editor.js:161 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "باز کردن SmokyPost"
+
+#: assets/js/editor.js:179 includes/Admin/Page.php:97
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "هنوز در حال ارسال است. چند دقیقه دیگر زبانه تاریخچه را ببینید."
+
+#: assets/js/editor.js:239 assets/js/editor.js:262 assets/js/editor.js:307 includes/Api.php:113
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "ارتباط با SmokyPost برقرار نشد. لطفاً چند دقیقه دیگر دوباره تلاش کنید."
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "هم‌رسانی همین حالا در:"
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "هم‌رسانی هنگام انتشار در:"
+
+#: assets/js/editor.js:319
+msgid "reconnect needed"
+msgstr "نیاز به اتصال دوباره"
+
+#: assets/js/editor.js:332 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "پیام سفارشی (اختیاری)"
+
+#: assets/js/editor.js:333
+msgid "Leave empty to use your template."
+msgstr "برای استفاده از قالب خود خالی بگذارید."
+
+#: assets/js/editor.js:352
+msgid "Shared to the ticked platforms when you publish."
+msgstr "هنگام انتشار در سکوهای علامت‌خورده هم‌رسانی می‌شود."
+
+#: assets/js/editor.js:355
+msgid "Shared automatically when it was published."
+msgstr "هنگام انتشار به‌صورت خودکار هم‌رسانی شد."
+
+#: assets/js/editor.js:358 includes/Editor.php:232
+msgid "Share now"
+msgstr "هم‌رسانی اکنون"
+
+#: includes/Admin/Page.php:45 includes/Admin/Page.php:143
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: includes/Admin/Page.php:47 includes/Admin/Page.php:153 includes/Admin/Page.php:719
+msgid "Buy Pro"
+msgstr "خرید Pro"
+
+#: includes/Admin/Page.php:94 includes/Status.php:87
+msgid "Sending…"
+msgstr "در حال ارسال…"
+
+#: includes/Admin/Page.php:95 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "در حال پاک کردن…"
+
+#: includes/Admin/Page.php:96 includes/Editor.php:512
+msgid "Choose at least one platform to delete from."
+msgstr "دست‌کم یک سکو را برای پاک کردن انتخاب کنید."
+
+#: includes/Admin/Page.php:134
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "نسخه تازه‌تری از SmokyPost لازم است. لطفاً افزونه را به‌روزرسانی کنید."
+
+#: includes/Admin/Page.php:142
+msgid "Platforms"
+msgstr "سکوها"
+
+#: includes/Admin/Page.php:144
+msgid "History"
+msgstr "تاریخچه"
+
+#: includes/Admin/Page.php:145
+msgid "Notifications"
+msgstr "اعلان‌ها"
+
+#: includes/Admin/Page.php:146 includes/Admin/Page.php:589
+msgid "Account"
+msgstr "حساب کاربری"
+
+#: includes/Admin/Page.php:157
+msgid "Create a free account or sign in first, then buy Pro on the Account tab."
+msgstr "ابتدا یک حساب رایگان بسازید یا وارد شوید، سپس Pro را در زبانه حساب بخرید."
+
+#: includes/Admin/Page.php:182
+msgid "Terms of Service"
+msgstr "شرایط خدمات"
+
+#: includes/Admin/Page.php:183
+msgid "Privacy Policy"
+msgstr "سیاست حریم خصوصی"
+
+#: includes/Admin/Page.php:184
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "نوشته‌ها و برگه‌های خود را خودکار در حساب‌های شبکه اجتماعی خود هم‌رسانی کنید. برای اتصال این سایت یک حساب رایگان بسازید یا وارد شوید."
+
+#: includes/Admin/Page.php:185
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "هنگام اتصال، این سایت نشانی، نسخه‌های وردپرس و PHP، زبان و منطقه زمانی خود را به سرویس SmokyPost (www.smokypost.com) می‌فرستد. محتوای هر موردی که هم‌رسانی می‌کنید هنگام هم‌رسانی فرستاده می‌شود."
+
+#: includes/Admin/Page.php:189
+msgid "Create a free account"
+msgstr "ساخت حساب رایگان"
+
+#: includes/Admin/Page.php:191 includes/Admin/Page.php:200 includes/Admin/Page.php:213
+msgid "E-mail"
+msgstr "ایمیل"
+
+#: includes/Admin/Page.php:192
+msgid "Password (at least 8 characters)"
+msgstr "رمز عبور (دست‌کم ۸ نویسه)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:194
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "%1$s و %2$s را می‌پذیرم."
+
+#: includes/Admin/Page.php:195
+msgid "Create account and connect"
+msgstr "ساخت حساب و اتصال"
+
+#: includes/Admin/Page.php:198
+msgid "I already have an account"
+msgstr "از قبل حساب دارم"
+
+#: includes/Admin/Page.php:201 includes/Admin/Page.php:471
+msgid "Password"
+msgstr "رمز عبور"
+
+#: includes/Admin/Page.php:202
+msgid "Sign in and connect"
+msgstr "ورود و اتصال"
+
+#: includes/Admin/Page.php:205
+msgid "Use a license key instead"
+msgstr "به‌جای آن از کلید مجوز استفاده کنید"
+
+#: includes/Admin/Page.php:208
+msgid "Connect with license key"
+msgstr "اتصال با کلید مجوز"
+
+#: includes/Admin/Page.php:211
+msgid "Forgot your password?"
+msgstr "رمز عبور را فراموش کرده‌اید؟"
+
+#: includes/Admin/Page.php:214
+msgid "Send reset link"
+msgstr "ارسال پیوند بازنشانی"
+
+#: includes/Admin/Page.php:233
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "هر سکو را متصل کنید و برگه یا حسابی را که این سایت در آن هم‌رسانی می‌کند انتخاب کنید."
+
+#: includes/Admin/Page.php:248
+msgid "Not included in your plan."
+msgstr "در طرح شما نیست."
+
+#: includes/Admin/Page.php:252
+msgid "Temporarily unavailable. Please try again later."
+msgstr "موقتاً در دسترس نیست. لطفاً بعداً دوباره تلاش کنید."
+
+#: includes/Admin/Page.php:263
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "اتصال منقضی شده است. برای ادامه هم‌رسانی دوباره متصل شوید."
+
+#: includes/Admin/Page.php:264
+msgid "Connect again"
+msgstr "اتصال دوباره"
+
+#: includes/Admin/Page.php:267
+msgid "Change"
+msgstr "تغییر"
+
+#: includes/Admin/Page.php:269
+msgid "Remove"
+msgstr "حذف"
+
+#: includes/Admin/Page.php:273
+msgid "Not connected."
+msgstr "متصل نیست."
+
+#: includes/Admin/Page.php:275 includes/Admin/Page.php:367
+msgid "Connect"
+msgstr "اتصال"
+
+#: includes/Admin/Page.php:279
+msgid "Choose from your Facebook login"
+msgstr "انتخاب از ورود فیسبوک شما"
+
+#: includes/Admin/Page.php:303
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "متن شما و یک پیوند را در یکی از صفحه‌های فیسبوک شما منتشر می‌کند. با فیسبوک وارد می‌شوید."
+
+#: includes/Admin/Page.php:305
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "به یک حساب حرفه‌ای اینستاگرام متصل به یک صفحه فیسبوک نیاز دارد. با فیسبوک وارد می‌شوید."
+
+#: includes/Admin/Page.php:307
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "متن شما و یک پیوند را در یکی از صفحه‌های شرکت لینکدین شما منتشر می‌کند. با لینکدین وارد می‌شوید."
+
+#: includes/Admin/Page.php:309
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "متن، هشتگ‌ها و یک کارت پیوند با تصویر را در حساب Bluesky شما منتشر می‌کند. با نام کاربری و رمز برنامه متصل می‌شوید."
+
+#: includes/Admin/Page.php:311
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "متن، هشتگ‌ها و یک پیوند را در حساب Mastodon شما روی هر سرور Mastodon منتشر می‌کند. SmokyPost را روی سرور خودتان تأیید می‌کنید."
+
+#: includes/Admin/Page.php:313
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "متن شما و یک کارت پیوند را در نمایه Threads شما منتشر می‌کند. با Threads وارد می‌شوید."
+
+#: includes/Admin/Page.php:315
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "متن، برچسب‌ها و یک کارت پیوند با تصویر را در یکی از وبلاگ‌های Tumblr شما منتشر می‌کند. با Tumblr وارد می‌شوید."
+
+#: includes/Admin/Page.php:330
+msgid "Automatic sharing:"
+msgstr "هم‌رسانی خودکار:"
+
+#: includes/Admin/Page.php:330
+msgid "On"
+msgstr "روشن"
+
+#: includes/Admin/Page.php:330
+msgid "Off"
+msgstr "خاموش"
+
+#: includes/Admin/Page.php:331
+msgid "Turn off"
+msgstr "خاموش کردن"
+
+#: includes/Admin/Page.php:331
+msgid "Turn on"
+msgstr "روشن کردن"
+
+#: includes/Admin/Page.php:332
+msgid "New items are shared here when they are published."
+msgstr "موارد تازه هنگام انتشار اینجا هم‌رسانی می‌شوند."
+
+#: includes/Admin/Page.php:332
+msgid "Only shared when you click \"Share now\"."
+msgstr "فقط وقتی هم‌رسانی می‌شود که روی «هم‌رسانی اکنون» کلیک کنید."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:348
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "وارد شده‌اید، اما فهرست حساب‌های شما دریافت نشد: %s"
+
+#: includes/Admin/Page.php:349
+msgid "Try again"
+msgstr "تلاش دوباره"
+
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:770 includes/Admin/Page.php:826 includes/Editor.php:149 includes/Editor.php:485
+msgid "Cancel"
+msgstr "لغو"
+
+#: includes/Admin/Page.php:354
+msgid "Connect your account first."
+msgstr "ابتدا حساب خود را متصل کنید."
+
+#: includes/Admin/Page.php:354
+msgid "Sign in first to see your pages."
+msgstr "برای دیدن صفحه‌های خود ابتدا وارد شوید."
+
+#: includes/Admin/Page.php:355
+msgid "No page or account with posting rights was found for this login."
+msgstr "برای این ورود، صفحه یا حسابی با اجازه انتشار پیدا نشد."
+
+#: includes/Admin/Page.php:357
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "بررسی کنید که حساب اینستاگرام شما حرفه‌ای و به یکی از صفحه‌های فیسبوک شما متصل باشد."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:381
+#, php-format
+msgid "(via %s)"
+msgstr "(از طریق %s)"
+
+#: includes/Admin/Page.php:386
+msgid "Use this account"
+msgstr "استفاده از این حساب"
+
+#: includes/Admin/Page.php:389
+msgid "Missing a page?"
+msgstr "صفحه‌ای کم است؟"
+
+#: includes/Admin/Page.php:390
+msgid "Sign in with another account"
+msgstr "ورود با حسابی دیگر"
+
+#: includes/Admin/Page.php:403
+msgid "Content types"
+msgstr "انواع محتوا"
+
+#: includes/Admin/Page.php:407
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "فقط این انواع خودکار هم‌رسانی می‌شوند و جعبه SmokyPost را در ویرایشگر دارند."
+
+#: includes/Admin/Page.php:409
+msgid "Automatic sharing"
+msgstr "هم‌رسانی خودکار"
+
+#: includes/Admin/Page.php:410
+msgid "Share new items automatically when they are published to:"
+msgstr "موارد تازه هنگام انتشار خودکار هم‌رسانی شوند در:"
+
+#: includes/Admin/Page.php:412
+msgid "not connected"
+msgstr "متصل نیست"
+
+#: includes/Admin/Page.php:415
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "برای توقف هم‌رسانی خودکار در یک سکو، علامت آن را بردارید. برای خاموش کردن هم‌رسانی خودکار، علامت همه را بردارید. همچنان می‌توانید هر مورد را خودتان با «هم‌رسانی اکنون» در ویرایشگر یا فهرست نوشته‌ها هم‌رسانی کنید و در ویرایشگر علامت یک سکو را برای یک مورد بردارید."
+
+#: includes/Admin/Page.php:417
+msgid "Automatically created items"
+msgstr "موارد ساخته‌شده به‌صورت خودکار"
+
+#: includes/Admin/Page.php:417
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "مواردی که افزونه‌های دیگر، درون‌ریزها، REST API یا WP-CLI منتشر می‌کنند هم هم‌رسانی شوند"
+
+#: includes/Admin/Page.php:418
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "به‌طور پیش‌فرض روشن است. مواردی که با کد ساخته می‌شوند (مانند وبلاگ خودکار یا درون‌ریز خوراک) در سکوهای بالا هم‌رسانی می‌شوند. اگر فقط می‌خواهید آنچه را در ویرایشگر منتشر می‌کنید هم‌رسانی کنید، این را خاموش کنید."
+
+#: includes/Admin/Page.php:419
+msgid "Skip imported items older than"
+msgstr "رد کردن موارد درون‌ریزی‌شده قدیمی‌تر از"
+
+#: includes/Admin/Page.php:419
+msgid "hours"
+msgstr "ساعت"
+
+#: includes/Admin/Page.php:421
+msgid "Deleting items"
+msgstr "پاک کردن موارد"
+
+#: includes/Admin/Page.php:421
+msgid "Delete the shared posts when the item is deleted"
+msgstr "با پاک شدن مورد، پست‌های هم‌رسانی‌شده هم پاک شوند"
+
+#: includes/Admin/Page.php:422
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "به‌طور پیش‌فرض خاموش است. وقتی موردی را به زباله‌دان می‌برید یا پاک می‌کنید، SmokyPost پست‌های آن را از فیسبوک، لینکدین، Bluesky، Mastodon، Threads و Tumblr هم حذف می‌کند. اینستاگرام اجازه پاک کردن پست‌ها را به برنامه‌های دیگر نمی‌دهد، پس باید آن‌ها را در برنامه اینستاگرام پاک کنید. بازگرداندن مورد از زباله‌دان پست‌های اجتماعی را برنمی‌گرداند."
+
+#: includes/Admin/Page.php:424
+msgid "Message template"
+msgstr "قالب پیام"
+
+#: includes/Admin/Page.php:426
+msgid "Placeholders:"
+msgstr "جای‌نگهدارها:"
+
+#: includes/Admin/Page.php:426
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "هر سکو پیوند را به‌صورت کارت پیش‌نمایش می‌افزاید؛ در اینستاگرام به انتهای متن افزوده می‌شود."
+
+#: includes/Admin/Page.php:427
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "تبدیل برچسب‌های نوشته به هشتگ برای {hashtags}"
+
+#: includes/Admin/Page.php:429
+msgid "Default image"
+msgstr "تصویر پیش‌فرض"
+
+#: includes/Admin/Page.php:430
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "وقتی استفاده می‌شود که مورد نه تصویر شاخص دارد و نه تصویری در محتوا. اینستاگرام همیشه به تصویر نیاز دارد."
+
+#: includes/Admin/Page.php:444
+msgid "E-mail me when"
+msgstr "به من ایمیل بفرست وقتی"
+
+#: includes/Admin/Page.php:445
+msgid "a share fails"
+msgstr "یک هم‌رسانی ناموفق شد"
+
+#: includes/Admin/Page.php:446
+msgid "an item was shared"
+msgstr "موردی هم‌رسانی شد"
+
+#: includes/Admin/Page.php:447
+msgid "You get one e-mail per item. A failed share is reported after SmokyPost has tried several times, and the same problem on the same platform is reported once a day. An e-mail that a connection has expired is always sent."
+msgstr "برای هر مورد یک ایمیل می‌گیرید. هم‌رسانی ناموفق پس از چند بار تلاش SmokyPost گزارش می‌شود و یک مشکل یکسان در یک سکو روزی یک بار گزارش می‌شود. ایمیل منقضی شدن اتصال همیشه فرستاده می‌شود."
+
+#: includes/Admin/Page.php:449
+msgid "Send e-mails to"
+msgstr "ارسال ایمیل‌ها به"
+
+#. translators: %s: e-mail address
+#: includes/Admin/Page.php:452
+#, php-format
+msgid "Separate several addresses with commas. Leave empty to use the administrator address of this site (%s)."
+msgstr "چند نشانی را با ویرگول انگلیسی جدا کنید. برای استفاده از نشانی مدیر این سایت (%s) خالی بگذارید."
+
+#: includes/Admin/Page.php:454
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Admin/Page.php:455
+msgid "Send SmokyPost e-mails through an SMTP account"
+msgstr "ارسال ایمیل‌های SmokyPost از طریق یک حساب SMTP"
+
+#: includes/Admin/Page.php:456
+msgid "Use this when e-mails from your site do not arrive. Only the e-mails of SmokyPost use this account, other e-mails of your site stay as they are. You do not need a separate SMTP plugin for SmokyPost."
+msgstr "وقتی ایمیل‌های سایت شما نمی‌رسند از این استفاده کنید. فقط ایمیل‌های SmokyPost از این حساب استفاده می‌کنند و ایمیل‌های دیگر سایت همان‌طور می‌مانند. برای SmokyPost به افزونه SMTP جداگانه نیاز ندارید."
+
+#: includes/Admin/Page.php:458
+msgid "SMTP server"
+msgstr "سرور SMTP"
+
+#: includes/Admin/Page.php:459
+msgid "Port"
+msgstr "درگاه"
+
+#: includes/Admin/Page.php:460
+msgid "Encryption"
+msgstr "رمزنگاری"
+
+#: includes/Admin/Page.php:462
+msgid "TLS (usually port 587)"
+msgstr "TLS (معمولاً پورت 587)"
+
+#: includes/Admin/Page.php:463
+msgid "SSL (usually port 465)"
+msgstr "SSL (معمولاً پورت 465)"
+
+#: includes/Admin/Page.php:464
+msgid "No encryption"
+msgstr "بدون رمزنگاری"
+
+#: includes/Admin/Page.php:469
+msgid "Username"
+msgstr "نام کاربری"
+
+#: includes/Admin/Page.php:473
+msgid "The password is set in wp-config.php."
+msgstr "رمز عبور در wp-config.php تعیین شده است."
+
+#: includes/Admin/Page.php:477
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "یک رمز عبور ذخیره شده است. برای نگه داشتن آن، این قسمت را خالی بگذارید."
+
+#: includes/Admin/Page.php:477
+msgid "Remove the saved password"
+msgstr "حذف رمز عبور ذخیره‌شده"
+
+#: includes/Admin/Page.php:479
+msgid "The password is stored encrypted and never shown again. For Gmail and Outlook use an app password."
+msgstr "رمز عبور به‌صورت رمزنگاری‌شده ذخیره می‌شود و دیگر نمایش داده نمی‌شود. برای Gmail و Outlook از رمز برنامه استفاده کنید."
+
+#: includes/Admin/Page.php:483
+msgid "From e-mail"
+msgstr "ایمیل فرستنده"
+
+#: includes/Admin/Page.php:484
+msgid "Most providers only accept an address that belongs to the account."
+msgstr "بیشتر ارائه‌دهندگان فقط نشانی متعلق به همان حساب را می‌پذیرند."
+
+#: includes/Admin/Page.php:485
+msgid "From name"
+msgstr "نام فرستنده"
+
+#: includes/Admin/Page.php:488
+msgid "Save Changes"
+msgstr "ذخیره تغییرات"
+
+#: includes/Admin/Page.php:489
+msgid "Send a test e-mail"
+msgstr "ارسال ایمیل آزمایشی"
+
+#: includes/Admin/Page.php:490
+msgid "The test e-mail saves the values above first and then uses them."
+msgstr "ایمیل آزمایشی ابتدا مقدارهای بالا را ذخیره و سپس از آن‌ها استفاده می‌کند."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:505
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "هم‌رسانی‌های %d روز گذشته."
+msgstr[1] "هم‌رسانی‌های %d روز گذشته."
+
+#: includes/Admin/Page.php:517
+msgid "Date"
+msgstr "تاریخ"
+
+#: includes/Admin/Page.php:517
+msgid "Item"
+msgstr "مورد"
+
+#: includes/Admin/Page.php:517
+msgid "Result"
+msgstr "نتیجه"
+
+#: includes/Admin/Page.php:538
+msgid "Nothing shared yet."
+msgstr "هنوز چیزی هم‌رسانی نشده است."
+
+#: includes/Admin/Page.php:547
+msgid "Clear history"
+msgstr "پاک کردن تاریخچه"
+
+#: includes/Admin/Page.php:547
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "تاریخچه برای تاریخ‌های انتخابی پاک شود یا همه آن؟ آنچه هم‌رسانی شده در حساب‌های اجتماعی شما می‌ماند. موارد پاک‌شده دیگر در این فهرست دیده نمی‌شوند."
+
+#: includes/Admin/Page.php:549
+msgid "From"
+msgstr "از"
+
+#: includes/Admin/Page.php:551
+msgid "To"
+msgstr "تا"
+
+#: includes/Admin/Page.php:554
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "برای شروع از اولین مورد یا پایان در امروز، تاریخ را خالی بگذارید."
+
+#: includes/Admin/Page.php:555
+msgid "Clear these dates"
+msgstr "پاک کردن این تاریخ‌ها"
+
+#: includes/Admin/Page.php:555
+msgid "Clear all history"
+msgstr "پاک کردن همه تاریخچه"
+
+#: includes/Admin/Page.php:565 includes/Admin/Page.php:565
+msgid "Day"
+msgstr "روز"
+
+#: includes/Admin/Page.php:569 includes/Admin/Page.php:569
+msgid "Month"
+msgstr "ماه"
+
+#: includes/Admin/Page.php:573 includes/Admin/Page.php:573
+msgid "Year"
+msgstr "سال"
+
+#: includes/Admin/Page.php:590 includes/Admin/Page.php:702
+msgid "Plan"
+msgstr "طرح"
+
+#: includes/Admin/Page.php:591
+msgid "License key"
+msgstr "کلید مجوز"
+
+#: includes/Admin/Page.php:592
+msgid "Shared today"
+msgstr "هم‌رسانی‌شده امروز"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:595 includes/Admin/Page.php:598
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%1$d از %2$d مورد"
+
+#: includes/Admin/Page.php:601
+msgid "This site"
+msgstr "این سایت"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site"
+msgstr "قطع اتصال این سایت"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "اتصال این سایت از SmokyPost قطع شود؟ هم‌رسانی تا ورود دوباره شما متوقف می‌شود."
+
+#: includes/Admin/Page.php:608
+msgid "Yes, disconnect"
+msgstr "بله، قطع شود"
+
+#: includes/Admin/Page.php:617
+msgid "How Pro works"
+msgstr "Pro چگونه کار می‌کند"
+
+#: includes/Admin/Page.php:618
+msgid "Pay securely through Paddle."
+msgstr "امن از طریق Paddle پرداخت کنید."
+
+#: includes/Admin/Page.php:619
+msgid "Download SmokyPost Pro with the button below."
+msgstr "SmokyPost Pro را با دکمه زیر بارگیری کنید."
+
+#: includes/Admin/Page.php:619
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "به این صفحه برگردید. دکمه «بارگیری SmokyPost Pro» نمایان می‌شود و همان پیوند را برایتان ایمیل می‌کنیم."
+
+#: includes/Admin/Page.php:620
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "آن را در افزونه‌ها > افزودن > بارگذاری افزونه نصب و فعال کنید. مجوز شما خودکار شناخته می‌شود و نیازی به وارد کردن کلید نیست."
+
+#: includes/Admin/Page.php:621
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro افزونه دومی است که همراه SmokyPost کار می‌کند: هر دو را فعال نگه دارید. حدود یک دقیقه طول می‌کشد. بازپرداخت کامل تا ۱۴ روز پس از نخستین پرداخت."
+
+#: includes/Admin/Page.php:635
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "نمایش پرداخت شما در اینجا بیش از حد معمول طول کشیده است. چند دقیقه دیگر این صفحه را دوباره بارگذاری کنید. اگر پس از یک ساعت طرح شما هنوز رایگان است، به info@smokypost.com بنویسید."
+
+#: includes/Admin/Page.php:639
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "پرداخت دریافت شد. طرح شما تا لحظاتی دیگر فعال می‌شود؛ این صفحه خودش دوباره بررسی می‌کند."
+
+#: includes/Admin/Page.php:651
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:654
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s نصب و فعال است."
+
+#: includes/Admin/Page.php:655
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "تنظیمات آن در SmokyPost > Pro و تقویم در SmokyPost > تقویم است. خودش به‌روزرسانی می‌شود."
+
+#: includes/Admin/Page.php:662
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro نصب شده اما فعال نیست. آن را در صفحه افزونه‌ها فعال کنید."
+
+#: includes/Admin/Page.php:662
+msgid "Open Plugins"
+msgstr "باز کردن افزونه‌ها"
+
+#: includes/Admin/Page.php:667
+msgid "Download SmokyPost Pro"
+msgstr "بارگیری SmokyPost Pro"
+
+#: includes/Admin/Page.php:668
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "این پیوند یک ساعت کار می‌کند. هر زمان می‌توانید به اینجا برگردید و پیوند تازه بگیرید."
+
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1320 includes/Api.php:134
+msgid "Something went wrong. Please try again."
+msgstr "مشکلی پیش آمد. لطفاً دوباره تلاش کنید."
+
+#: includes/Admin/Page.php:697
+msgid "Plans"
+msgstr "طرح‌ها"
+
+#: includes/Admin/Page.php:702
+msgid "Sites"
+msgstr "سایت‌ها"
+
+#: includes/Admin/Page.php:702
+msgid "Items per day"
+msgstr "مورد در روز"
+
+#: includes/Admin/Page.php:702
+msgid "Price"
+msgstr "قیمت"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:714
+#, php-format
+msgid "%s per year"
+msgstr "سالانه %s"
+
+#: includes/Admin/Page.php:716
+msgid "Current plan"
+msgstr "طرح کنونی"
+
+#: includes/Admin/Page.php:719
+msgid "Switch to this plan"
+msgstr "رفتن به این طرح"
+
+#: includes/Admin/Page.php:719
+msgid "Upgrade"
+msgstr "ارتقا"
+
+#: includes/Admin/Page.php:724
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "پرداخت‌ها را Paddle به‌صورت امن انجام می‌دهد. قیمت‌ها به دلار آمریکا هستند و مالیات در صورت شمول هنگام پرداخت افزوده می‌شود."
+
+#: includes/Admin/Page.php:726
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "تغییر طرح بی‌درنگ اعمال می‌شود. پیش از هر برداشتی مبلغ دقیق را می‌بینید و تأیید می‌کنید."
+
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:830
+msgid "Manage subscription"
+msgstr "مدیریت اشتراک"
+
+#: includes/Admin/Page.php:739
+msgid "Queue and calendar"
+msgstr "صف و تقویم"
+
+#: includes/Admin/Page.php:740
+msgid "Automatic re-sharing"
+msgstr "هم‌رسانی دوباره خودکار"
+
+#: includes/Admin/Page.php:741
+msgid "Different text for each platform"
+msgstr "متن متفاوت برای هر سکو"
+
+#: includes/Admin/Page.php:742
+msgid "Connection links for clients"
+msgstr "پیوندهای اتصال برای مشتریان"
+
+#: includes/Admin/Page.php:757
+msgid "Cancel and refund"
+msgstr "لغو و بازپرداخت"
+
+#: includes/Admin/Page.php:759
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "بازپرداخت تا ۱۴ روز پس از نخستین پرداخت ممکن است. هر زمان می‌توانید تمدید را از مدیریت اشتراک متوقف کنید."
+
+#: includes/Admin/Page.php:760 includes/Admin/Page.php:771
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "پرسشی درباره پرداخت دارید؟ به info@smokypost.com بنویسید."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:766
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "تا %s می‌توانید لغو کنید و بازپرداخت کامل بگیرید."
+
+#: includes/Admin/Page.php:768
+msgid "Cancel and get a refund"
+msgstr "لغو و دریافت بازپرداخت"
+
+#: includes/Admin/Page.php:768
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "اشتراک شما لغو و مبلغ کامل بازپرداخت شود؟ همه آنچه پرداخته‌اید به همان کارت برمی‌گردد. برای روزهای استفاده‌شده چیزی کم نمی‌شود. طرح شما بی‌درنگ پایان می‌یابد و این سایت به رایگان برمی‌گردد."
+
+#: includes/Admin/Page.php:770
+msgid "Yes, cancel and refund"
+msgstr "بله، لغو و بازپرداخت شود"
+
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+msgid "Starter"
+msgstr "آغازین"
+
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:786 includes/Admin/Page.php:870
+msgid "Agency"
+msgstr "آژانس"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:795
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "رفتن به طرح %s"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:801
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "امروز %1$s از کارتی که با آن پرداخت کردید (%2$s) برداشت می‌شود."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:804
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "امروز %s از کارتی که با آن پرداخت کردید برداشت می‌شود."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:809
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "تمدید بعدی شما همان %s می‌ماند."
+
+#: includes/Admin/Page.php:812
+msgid "Nothing is charged today."
+msgstr "امروز چیزی برداشت نمی‌شود."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:816
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "تفاوت قیمت در تمدید بعدی در %s به حساب شما منظور می‌شود."
+
+#: includes/Admin/Page.php:818
+msgid "The price difference is credited at your next renewal."
+msgstr "تفاوت قیمت در تمدید بعدی به حساب شما منظور می‌شود."
+
+#: includes/Admin/Page.php:821
+msgid "Shall we continue?"
+msgstr "ادامه دهیم؟"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:824
+#, php-format
+msgid "Yes, charge %s"
+msgstr "بله، %s برداشت شود"
+
+#: includes/Admin/Page.php:824
+msgid "Yes, switch plan"
+msgstr "بله، طرح تغییر کند"
+
+#: includes/Admin/Page.php:828
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "می‌خواهید با کارت دیگری بپردازید؟ مدیریت اشتراک را باز کنید، روش پرداخت را به‌روز کنید و سپس طرح را دوباره تغییر دهید."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:856
+#, php-format
+msgid "ending in %s"
+msgstr "با پایان %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:859
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s با پایان %2$s"
+
+#: includes/Admin/Page.php:867
+msgid "Free"
+msgstr "رایگان"
+
+#: includes/Admin/Page.php:885
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "تا زمانی که نشانی ایمیل خود را تأیید نکنید، هم‌رسانی متوقف است."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:887
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "لطفاً نشانی ایمیل خود را تأیید کنید. در غیر این صورت هم‌رسانی تا %d روز دیگر متوقف می‌شود."
+msgstr[1] "لطفاً نشانی ایمیل خود را تأیید کنید. در غیر این صورت هم‌رسانی تا %d روز دیگر متوقف می‌شود."
+
+#: includes/Admin/Page.php:890
+msgid "Send the link again"
+msgstr "ارسال دوباره پیوند"
+
+#: includes/Admin/Page.php:923
+msgid "Bluesky handle"
+msgstr "نام کاربری Bluesky"
+
+#: includes/Admin/Page.php:924
+msgid "App password"
+msgstr "رمز برنامه"
+
+#: includes/Admin/Page.php:925
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "از رمز برنامه استفاده کنید، نه رمز اصلی Bluesky. فقط برنامه‌هایی مانند این می‌توانند از آن استفاده کنند و هر زمان می‌توانید آن را در Bluesky پاک کنید."
+
+#: includes/Admin/Page.php:926
+msgid "How do I get an app password?"
+msgstr "چگونه رمز برنامه بگیرم؟"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:927
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "%s را باز کنید (یا Settings > Privacy and security > App passwords در Bluesky)."
+
+#: includes/Admin/Page.php:928
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "روی \"Add App Password\" کلیک کنید و نام آن را SmokyPost بگذارید."
+
+#: includes/Admin/Page.php:929
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "رمزی را که Bluesky نشان می‌دهد کپی کنید و اینجا بچسبانید."
+
+#: includes/Admin/Page.php:935
+msgid "Your Mastodon server"
+msgstr "سرور Mastodon شما"
+
+#: includes/Admin/Page.php:936
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "نشانی سروری که حساب شما روی آن است، مانند mastodon.social، یا نام کامل شما مانند @name@mastodon.social. SmokyPost را روی آن سرور تأیید می‌کنید."
+
+#: includes/Admin/Page.php:975
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "وارد شدید. اکنون حسابی را که این سایت در آن هم‌رسانی می‌کند انتخاب کنید."
+
+#: includes/Admin/Page.php:977
+msgid "The sign-in was cancelled."
+msgstr "ورود لغو شد."
+
+#: includes/Admin/Page.php:978
+msgid "The sign-in did not work. Please try again."
+msgstr "ورود انجام نشد. لطفاً دوباره تلاش کنید."
+
+#: includes/Admin/Page.php:994
+msgid "Good to know:"
+msgstr "خوب است بدانید:"
+
+#: includes/Admin/Page.php:994
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost نوشته‌های تازه را هنگام انتشار خودکار هم‌رسانی می‌کند، از جمله نوشته‌هایی که افزونه‌های دیگر، درون‌ریزها یا REST API می‌سازند. هم‌رسانی خودکار هر سکو را می‌توانید در کارت آن در زیر یا در تنظیمات روشن یا خاموش کنید."
+
+#: includes/Admin/Page.php:996
+msgid "Got it"
+msgstr "متوجه شدم"
+
+#: includes/Admin/Page.php:996
+msgid "Open settings"
+msgstr "باز کردن تنظیمات"
+
+#: includes/Admin/Page.php:1008
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost تقریباً آماده است."
+
+#: includes/Admin/Page.php:1008
+msgid "Connect this site"
+msgstr "اتصال این سایت"
+
+#: includes/Admin/Page.php:1021
+msgid "You are not allowed to do this."
+msgstr "شما اجازه این کار را ندارید."
+
+#: includes/Admin/Page.php:1067 includes/Admin/Page.php:1135
+msgid "Please enter a valid e-mail address."
+msgstr "لطفاً یک نشانی ایمیل معتبر وارد کنید."
+
+#: includes/Admin/Page.php:1069
+msgid "Please enter your password."
+msgstr "لطفاً رمز عبور خود را وارد کنید."
+
+#: includes/Admin/Page.php:1071
+msgid "Please use a password with at least 8 characters."
+msgstr "لطفاً رمز عبوری با دست‌کم ۸ نویسه به کار ببرید."
+
+#: includes/Admin/Page.php:1073
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "لطفاً شرایط خدمات و سیاست حریم خصوصی را بپذیرید."
+
+#: includes/Admin/Page.php:1096
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "حساب شما آماده و این سایت متصل است. برای تأیید نشانی، ایمیلی به شما فرستادیم."
+
+#: includes/Admin/Page.php:1112
+msgid "Signed in. This site is connected."
+msgstr "وارد شدید. این سایت متصل است."
+
+#: includes/Admin/Page.php:1118
+msgid "Please enter your license key."
+msgstr "لطفاً کلید مجوز خود را وارد کنید."
+
+#: includes/Admin/Page.php:1129
+msgid "License activated. This site is connected."
+msgstr "مجوز فعال شد. این سایت متصل است."
+
+#: includes/Admin/Page.php:1138
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "اگر حسابی برای این نشانی وجود داشته باشد، پیوندی برای بازنشانی رمز عبور فرستادیم."
+
+#: includes/Admin/Page.php:1146
+msgid "This site is disconnected from SmokyPost."
+msgstr "اتصال این سایت از SmokyPost قطع شد."
+
+#: includes/Admin/Page.php:1171
+msgid "Please choose valid dates."
+msgstr "لطفاً تاریخ‌های معتبر انتخاب کنید."
+
+#: includes/Admin/Page.php:1175
+msgid "The first date must be before the last date."
+msgstr "تاریخ نخست باید پیش از تاریخ آخر باشد."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1189
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "%d مورد از تاریخچه پاک شد."
+msgstr[1] "%d مورد از تاریخچه پاک شد."
+
+#: includes/Admin/Page.php:1189
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "چیزی برای پاک کردن نبود. مواردی که هنوز در حال ارسال‌اند در فهرست می‌مانند."
+
+#: includes/Admin/Page.php:1197
+msgid "We sent the confirmation link again."
+msgstr "پیوند تأیید را دوباره فرستادیم."
+
+#: includes/Admin/Page.php:1247
+msgid "Connected. Now choose the account this site shares to."
+msgstr "متصل شد. اکنون حسابی را که این سایت در آن هم‌رسانی می‌کند انتخاب کنید."
+
+#: includes/Admin/Page.php:1282
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "آن تغییر طرح منقضی شده است. لطفاً طرح را دوباره انتخاب کنید."
+
+#: includes/Admin/Page.php:1294
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "طرح شما در حال تغییر است. نمایش آن در اینجا ممکن است یک دقیقه طول بکشد."
+
+#: includes/Admin/Page.php:1311
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "درخواست بازپرداخت ثبت و اشتراک شما لغو شد. Paddle پول را به همان کارت برمی‌گرداند؛ نمایش آن ممکن است چند روز طول بکشد."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1333
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s اکنون به %2$s متصل است."
+
+#: includes/Admin/Page.php:1349 includes/Admin/Page.php:1359
+msgid "Settings saved."
+msgstr "تنظیمات ذخیره شد."
+
+#: includes/Admin/Page.php:1367
+msgid "SmokyPost test e-mail"
+msgstr "ایمیل آزمایشی SmokyPost"
+
+#: includes/Admin/Page.php:1368
+msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
+msgstr "این یک ایمیل آزمایشی از SmokyPost است. اگر آن را می‌خوانید، ایمیل‌های SmokyPost به دست شما می‌رسند."
+
+#. translators: %s: e-mail addresses
+#: includes/Admin/Page.php:1372
+#, php-format
+msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
+msgstr "ایمیل آزمایشی به %s فرستاده شد. صندوق ورودی و پوشه هرزنامه را ببینید."
+
+#. translators: %s: error from the mail server
+#: includes/Admin/Page.php:1379
+#, php-format
+msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
+msgstr "ایمیل آزمایشی فرستاده نشد: %s سرور، پورت و رمزنگاری را بررسی کنید."
+
+#: includes/Admin/Page.php:1380
+msgid "The test e-mail could not be sent. Check the server, port and encryption."
+msgstr "ایمیل آزمایشی فرستاده نشد. سرور، پورت و رمزنگاری را بررسی کنید."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1395
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "هم‌رسانی خودکار در %s روشن است."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1397
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "هم‌رسانی خودکار در %s خاموش است."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "هم‌رسانی نشده"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "هم‌رسانی با SmokyPost"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d مورد در صف هم‌رسانی قرار گرفت."
+msgstr[1] "%d مورد در صف هم‌رسانی قرار گرفت."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d مورد هم‌رسانی نشد؛ ستون SmokyPost را ببینید."
+msgstr[1] "%d مورد هم‌رسانی نشد؛ ستون SmokyPost را ببینید."
+
+#: includes/Api.php:92
+msgid "This site is not connected to SmokyPost yet."
+msgstr "این سایت هنوز به SmokyPost متصل نیست."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "تصویر برای هم‌رسانی"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "برای هم‌رسانی انتخاب شده"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "انتخاب تصویری دیگر"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "انتخاب تصویر"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "استفاده از انتخاب خودکار"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "تصویرهای این مورد:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "استفاده از این تصویر"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "به‌روزرسانی این مورد آن را دوباره هم‌رسانی نمی‌کند. برای هم‌رسانی روی «هم‌رسانی اکنون» کلیک کنید."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "تصویر شاخص"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "نخستین تصویر محتوا (این مورد تصویر شاخص ندارد)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "تصویر پیش‌فرض از تنظیمات SmokyPost (این مورد تصویری ندارد)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "اینستاگرام به تصویر نیاز دارد و این مورد تصویری ندارد. تصویر شاخص یا تصویری در محتوا بیفزایید، وگرنه در اینستاگرام هم‌رسانی نمی‌شود."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "زمان هم‌رسانی (اختیاری)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "قالب: %1$s، به وقت سایت شما (%2$s). برای هم‌رسانی فوری خالی بگذارید."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "این تاریخ و زمان معتبر نیست. از قالب YYYY-MM-DD HH:MM استفاده کنید، مانند 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "زمان‌بندی"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "لغو هم‌رسانی زمان‌بندی‌شده"
+
+#: includes/Editor.php:147 includes/Editor.php:477
+msgid "Delete shared posts"
+msgstr "پاک کردن پست‌های هم‌رسانی‌شده"
+
+#: includes/Editor.php:148 includes/Editor.php:484
+msgid "Yes, delete"
+msgstr "بله، حذف شود"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "برای اعمال تغییر، مورد را ذخیره کنید."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:542
+msgid "You are not allowed to share this item."
+msgstr "اجازه هم‌رسانی این مورد را ندارید."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "چیزی برای هم‌رسانی نیست: دست‌کم یک سکوی متصل انتخاب کنید."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "در حال ارسال… می‌توانید این صفحه را ترک کنید؛ هم‌رسانی در پس‌زمینه ادامه دارد."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "برای %s زمان‌بندی شد. می‌توانید این صفحه را ترک کنید."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "چیزی برای این مورد زمان‌بندی نشده است."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "هم‌رسانی زمان‌بندی‌شده لغو شد."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "چیزی برای لغو نیست: پیش‌تر فرستاده شده است."
+
+#: includes/Editor.php:455
+msgid "Choose where to delete the shared posts. The item itself stays on your site."
+msgstr "انتخاب کنید پست‌های هم‌رسانی‌شده از کجا پاک شوند. خود مورد در سایت شما می‌ماند."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:458 includes/Editor.php:522
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "پست‌های %s از اینجا پاک نمی‌شوند. خودتان آن‌ها را در برنامه پاک کنید."
+
+#: includes/Editor.php:497
+msgid "You are not allowed to change this item."
+msgstr "اجازه تغییر این مورد را ندارید."
+
+#: includes/Editor.php:503
+msgid "There is nothing to delete for this item."
+msgstr "چیزی برای پاک کردن در این مورد نیست."
+
+#: includes/Editor.php:519
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "در حال پاک کردن… می‌توانید این صفحه را ترک کنید؛ کار در پس‌زمینه ادامه دارد."
+
+#: includes/Editor.php:562
+msgid "Finished, but something failed. See below."
+msgstr "تمام شد، اما بخشی ناموفق بود. پایین را ببینید."
+
+#: includes/Editor.php:562
+msgid "Done."
+msgstr "انجام شد."
+
+#. translators: %s: platform name
+#: includes/Notifier.php:92
+#, php-format
+msgid "Connect %s again"
+msgstr "اتصال دوباره %s"
+
+#. translators: 1: platform name, 2: link
+#: includes/Notifier.php:94
+#, php-format
+msgid "The connection to %1$s has expired, so new items cannot be shared there. Connect it again: %2$s"
+msgstr "اتصال به %1$s منقضی شده است و موارد تازه در آن هم‌رسانی نمی‌شوند. دوباره متصل کنید: %2$s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:107
+#, php-format
+msgid "Could not share: %s"
+msgstr "هم‌رسانی نشد: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:109
+#, php-format
+msgid "\"%s\" could not be shared everywhere:"
+msgstr "«%s» در همه جا هم‌رسانی نشد:"
+
+#. translators: %s: item title
+#: includes/Notifier.php:113
+#, php-format
+msgid "Shared: %s"
+msgstr "هم‌رسانی شد: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:115
+#, php-format
+msgid "\"%s\" was shared:"
+msgstr "«%s» هم‌رسانی شد:"
+
+#: includes/Notifier.php:140
+msgid "SmokyPost: daily limit reached"
+msgstr "SmokyPost: سقف روزانه پر شد"
+
+#: includes/Notifier.php:141
+msgid "The daily limit of your plan is reached. The remaining items are shared after midnight."
+msgstr "سقف روزانه طرح شما پر شده است. موارد باقی‌مانده پس از نیمه‌شب هم‌رسانی می‌شوند."
+
+#. translators: %s: link
+#: includes/Notifier.php:191
+#, php-format
+msgid "Open the item: %s"
+msgstr "باز کردن مورد: %s"
+
+#. translators: %s: link
+#: includes/Notifier.php:193
+#, php-format
+msgid "History: %s"
+msgstr "تاریخچه: %s"
+
+#. translators: 1: site name, 2: link
+#: includes/Notifier.php:240
+#, php-format
+msgid "You get this e-mail because SmokyPost notifications are on for %1$s. Change who gets them, or turn them off, here: %2$s"
+msgstr "این ایمیل را می‌گیرید چون اعلان‌های SmokyPost برای %1$s روشن است. گیرندگان را اینجا تغییر دهید یا اعلان‌ها را خاموش کنید: %2$s"
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "هر ۵ دقیقه (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "در اینستاگرام هم‌رسانی نشد: اینستاگرام به تصویر نیاز دارد و این مورد تصویری ندارد. تصویر شاخص یا تصویری در محتوا بیفزایید."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "هم‌رسانی نشد: به تصویر نیاز دارد"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "هم‌رسانی شد (خودتان در برنامه پاک کنید)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "هم‌رسانی شد"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "ناموفق: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "ناموفق"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "لغو شد"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "در حال حذف…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "حذف شد"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "حذف نشد: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "حذف نشد"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "در انتظار: سقف روزانه پر شده، پس از نیمه‌شب هم‌رسانی می‌شود"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "در انتظار: لطفاً نشانی ایمیل خود را تأیید کنید"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "زمان‌بندی‌شده برای %s"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "به‌زودی دوباره تلاش می‌شود"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "در صف"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "اتصال منقضی شده است. در SmokyPost دوباره متصل شوید."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "صفحه یا حسابی برای این سکو انتخاب نشده است."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "این سایت دیگر به SmokyPost متصل نیست."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "حساب یا مجوز SmokyPost شما فعال نیست."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "این سکو در طرح شما نیست."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "سکو اجازه این پست را نداد. بررسی کنید که هنوز مدیر صفحه هستید و دوباره متصل شوید."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "سکو این پست را مسدود کرد."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "سکو این پست را به‌دلیل تکراری بودن رد کرد."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "اینستاگرام به تصویر نیاز دارد. یک تصویر شاخص بیفزایید."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "سکو نتوانست از تصویر استفاده کند. تصویری JPEG یا PNG با پهنای دست‌کم 600 پیکسل امتحان کنید."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "تصویر خوانده نشد. از تصویر JPEG، PNG یا WebP استفاده کنید."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "تصویر خیلی کوچک است. از تصویری با پهنای دست‌کم 600 پیکسل استفاده کنید."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost نتوانست تصویر را از سایت شما بارگیری کند."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "تصویر آماده نشد."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "سکو در دسترس نبود. SmokyPost چند بار تلاش کرد."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "ارتباط با سکو برقرار نشد. SmokyPost چند بار تلاش کرد."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "اینستاگرام تصویر را به‌موقع نپذیرفت."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "سکو پست را رد کرد."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "حسابی که این پست را منتشر کرده دیگر متصل نیست. خودتان پست را در سکو پاک کنید."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "این پست خودکار پاک نمی‌شود. خودتان آن را در سکو پاک کنید."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share"
+msgstr "SmokyPost – هم‌رسانی خودکار در شبکه‌های اجتماعی"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "نوشته‌ها و برگه‌های تازه و قدیمی را خودکار در حساب‌های شبکه اجتماعی خود هم‌رسانی کنید. بدون نیاز به حساب توسعه‌دهنده یا کلید API."

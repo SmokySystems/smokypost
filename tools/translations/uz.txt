@@ -1,0 +1,337 @@
+3b6e56|Bu elementni ulashish uchun sahifalaringizni ulang.
+c27b34|SmokyPost ni ochish
+bc871d|Hali yuborilmoqda. Bir necha daqiqadan soʻng Tarix boʻlimini tekshiring.
+118c47|SmokyPost bilan bogʻlanib boʻlmadi. Bir necha daqiqadan soʻng qayta urinib koʻring.
+b090f4|Hozir ulashish:
+d5c6d5|Nashr qilinganda ulashish:
+b82400|qayta ulash kerak
+016408|Maxsus xabar (ixtiyoriy)
+06651c|Shabloningizdan foydalanish uchun boʻsh qoldiring.
+1d6da0|Nashr qilganingizda belgilangan platformalarda ulashiladi.
+5b18fc|Nashr qilinganda avtomatik ulashildi.
+04b478|Hozir ulashish
+f4f707|Sozlamalar
+e2f974|Pro sotib olish
+4d01e8|Yuborilmoqda…
+834915|Oʻchirilmoqda…
+450ae4|Oʻchirish uchun kamida bitta platformani tanlang.
+34b1ef|SmokyPost ning yangiroq versiyasi kerak. Plaginni yangilang.
+ed49a3|Platformalar
+16d2b3|Tarix
+a274f4|Bildirishnomalar
+08bd40|Hisob
+52a76a|Avval bepul hisob yarating yoki kiring, soʻng Hisob boʻlimida Pro sotib oling.
+3b6c2b|Foydalanish shartlari
+fa2ead|Maxfiylik siyosati
+777353|Yozuv va sahifalaringizni ijtimoiy tarmoq hisoblaringizda avtomatik ulashing. Bu saytni ulash uchun bepul hisob yarating yoki kiring.
+e05afd|Ulanganingizda bu sayt oʻz manzili, WordPress va PHP versiyalari, tili va vaqt mintaqasini SmokyPost xizmatiga (www.smokypost.com) yuboradi. Ulashadigan har bir elementning mazmuni u ulashilganda yuboriladi.
+8ea211|Bepul hisob yaratish
+1e884e|Elektron pochta
+6c2c15|Parol (kamida 8 ta belgi)
+9ec73e|%1$s va %2$sni qabul qilaman.
+5853d4|Hisob yaratish va ulash
+3b2aee|Mening hisobim bor
+dc647e|Parol
+ac6560|Kirish va ulash
+422172|Buning oʻrniga litsenziya kalitidan foydalanish
+52f88a|Litsenziya kaliti bilan ulash
+01a569|Parolni unutdingizmi?
+733ae3|Tiklash havolasini yuborish
+0efe04|Har bir platformani ulang va bu sayt ulashadigan sahifa yoki hisobni tanlang.
+43b540|Tarifingizga kirmaydi.
+4e7193|Vaqtincha mavjud emas. Keyinroq qayta urinib koʻring.
+b9ba1a|Ulanish muddati tugagan. Ulashishni davom ettirish uchun qayta ulang.
+cf0b67|Qayta ulash
+f4ec5f|Oʻzgartirish
+1063e3|Olib tashlash
+7dcd97|Ulanmagan.
+49ab28|Ulash
+2bf7da|Facebook hisobingizdan tanlash
+6330d1|Matningiz va havolani Facebook sahifalaringizdan birida joylaydi. Facebook orqali kirasiz.
+e33490|Facebook sahifasiga bogʻlangan professional Instagram hisobi kerak. Facebook orqali kirasiz.
+1abbcd|Matningiz va havolani LinkedIn kompaniya sahifalaringizdan birida joylaydi. LinkedIn orqali kirasiz.
+328737|Matningiz, xeshteglar va rasmli havola kartasini Bluesky hisobingizda joylaydi. Foydalanuvchi nomingiz va ilova paroli bilan ulanasiz.
+9d078b|Matningiz, xeshteglar va havolani istalgan Mastodon serveridagi hisobingizda joylaydi. SmokyPost ga oʻz serveringizda ruxsat berasiz.
+b2d2d7|Matningiz va havola kartasini Threads profilingizda joylaydi. Threads orqali kirasiz.
+5f2e71|Matningiz, teglar va rasmli havola kartasini Tumblr bloglaringizdan birida joylaydi. Tumblr orqali kirasiz.
+b4f827|Avtomatik ulashish:
+521c36|Yoqilgan
+d15305|Oʻchirilgan
+8e61d9|Oʻchirish
+d154a5|Yoqish
+647bd1|Yangi elementlar nashr qilinganda bu yerda ulashiladi.
+7f9833|Faqat "Hozir ulashish" ni bosganingizda ulashiladi.
+bb7926|Siz kirdingiz, lekin hisoblaringiz roʻyxatini olib boʻlmadi: %s
+f915a9|Qayta urinish
+ea4788|Bekor qilish
+0bfd8d|Avval hisobingizni ulang.
+f85f84|Sahifalaringizni koʻrish uchun avval kiring.
+f595ba|Bu login uchun joylash huquqiga ega sahifa yoki hisob topilmadi.
+19c3d3|Instagram hisobingiz professional ekanini va Facebook sahifalaringizdan biriga bogʻlanganini tekshiring.
+5e5f56|(%s orqali)
+f64a44|Bu hisobdan foydalanish
+6c803a|Sahifa yetishmayaptimi?
+09a44d|Boshqa hisob bilan kirish
+04d144|Kontent turlari
+725f6c|Faqat shu turlar avtomatik ulashiladi va muharrirda SmokyPost oynasini oladi.
+6b0402|Avtomatik ulashish
+280dc2|Yangi elementlar nashr qilinganda bu yerda avtomatik ulashilsin:
+b3b6ce|ulanmagan
+daf9e6|Platformaga avtomatik ulashishni toʻxtatish uchun uning belgisini olib tashlang. Avtomatik ulashishni oʻchirish uchun barcha belgilarni olib tashlang. Baribir istalgan elementni muharrirda yoki yozuvlar roʻyxatida "Hozir ulashish" bilan oʻzingiz ulashishingiz va muharrirda alohida element uchun platforma belgisini olib tashlashingiz mumkin.
+be518a|Avtomatik yaratilgan elementlar
+766287|Boshqa plaginlar, import vositalari, REST API yoki WP-CLI nashr qilgan elementlarni ham ulashish
+f5c261|Standart holatda yoqilgan. Kod yaratgan elementlar (masalan, avtoblog yoki lenta importi) yuqoridagi platformalarda ulashiladi. Faqat muharrirda nashr qilganlaringizni ulashmoqchi boʻlsangiz, buni oʻchiring.
+1aaf15|Bundan eski import qilingan elementlarni oʻtkazib yuborish
+73cddd|soat
+29327b|Elementlarni oʻchirish
+295b79|Element oʻchirilganda ulashilgan postlarni ham oʻchirish
+0d9342|Standart holatda oʻchirilgan. Elementni savatga tashlaganingizda yoki oʻchirganingizda SmokyPost uning postlarini Facebook, LinkedIn, Bluesky, Mastodon, Threads va Tumblr dan ham olib tashlaydi. Instagram boshqa ilovalarga postlarni oʻchirishga ruxsat bermaydi, shuning uchun ularni Instagram ilovasida oʻchirish kerak. Elementni savatdan tiklash ijtimoiy postlarni qaytarmaydi.
+cb393c|Xabar shabloni
+6c08da|Oʻrinbosarlar:
+ffe7a1|Havolani har bir platforma oldindan koʻrish kartasi sifatida qoʻshadi; Instagram da u matn oxiriga qoʻshiladi.
+caebe1|{hashtags} uchun yozuv teglarini xeshteglarga aylantirish
+f784d5|Standart rasm
+b89f80|Elementda asosiy rasm ham, kontentida rasm ham boʻlmaganda ishlatiladi. Instagram uchun har doim rasm kerak.
+777ca2|Menga xat yuborilsin:
+28c682|ulashish muvaffaqiyatsiz boʻlganda
+ecb9b9|element ulashilganda
+8daff7|Har bir element uchun bitta xat olasiz. Muvaffaqiyatsiz ulashish haqida SmokyPost bir necha marta uringandan keyin xabar beriladi, bir xil platformadagi bir xil muammo haqida kuniga bir marta xabar beriladi. Ulanish muddati tugagani haqidagi xat har doim yuboriladi.
+ec7339|Xatlar yuboriladigan manzillar
+939f28|Bir nechta manzilni vergul bilan ajrating. Bu saytning administrator manzilidan (%s) foydalanish uchun boʻsh qoldiring.
+c2239a|SMTP
+00c7c2|SmokyPost xatlarini SMTP hisobi orqali yuborish
+5efbcc|Saytingizdan xatlar yetib bormasa, bundan foydalaning. Bu hisobdan faqat SmokyPost xatlari foydalanadi, saytingizning boshqa xatlari oʻz holicha qoladi. SmokyPost uchun alohida SMTP plagini kerak emas.
+bdd48f|SMTP server
+60aaf4|Port
+d7f261|Shifrlash
+413acc|TLS (odatda 587-port)
+68b181|SSL (odatda 465-port)
+151adf|Shifrlashsiz
+f6039d|Foydalanuvchi nomi
+c6e6fb|Parol wp-config.php faylida belgilangan.
+0b5899|Parol saqlangan. Oʻzgartirmaslik uchun boʻsh qoldiring.
+d7381f|Saqlangan parolni olib tashlash
+7b710d|Parol shifrlangan holda saqlanadi va boshqa koʻrsatilmaydi. Gmail va Outlook uchun ilova parolidan foydalaning.
+491147|Yuboruvchi pochtasi
+7508f2|Aksariyat provayderlar faqat hisobga tegishli manzilni qabul qiladi.
+c3a7ea|Yuboruvchi nomi
+f5d604|Oʻzgarishlarni saqlash
+f970b9|Sinov xatini yuborish
+81f545|Sinov xati avval yuqoridagi qiymatlarni saqlaydi, soʻng ulardan foydalanadi.
+ef1486|Soʻnggi %d kundagi ulashishlar. ¦ Soʻnggi %d kundagi ulashishlar.
+447497|Sana
+7d74f3|Element
+8eea62|Natija
+902952|Hali hech narsa ulashilmagan.
+5da05b|Tarixni tozalash
+5ca182|Siz tanlagan sanalar tarixi tozalansinmi yoki hammasimi? Allaqachon ulashilganlar ijtimoiy hisoblaringizda qoladi. Tozalangan elementlar bu roʻyxatda boshqa koʻrinmaydi.
+5da618|Dan
+e12167|Gacha
+95b928|Birinchi elementdan boshlash yoki bugun tugatish uchun sanani boʻsh qoldiring.
+17cddf|Bu sanalarni tozalash
+808768|Butun tarixni tozalash
+03727a|Kun
+7cbb88|Oy
+537c66|Yil
+0b6cbd|Tarif
+a77d15|Litsenziya kaliti
+6db829|Bugun ulashilgan
+b362bb|%2$d elementdan %1$d tasi
+494eb5|Bu sayt
+efb548|Bu saytni uzish
+4fdc17|Bu sayt SmokyPost dan uzilsinmi? Qayta kirmaguningizcha ulashish toʻxtaydi.
+e54633|Ha, uzilsin
+e2e646|Pro qanday ishlaydi
+377a68|Paddle orqali xavfsiz toʻlang.
+fbc905|SmokyPost Pro ni quyidagi tugma orqali yuklab oling.
+7f189b|Bu sahifaga qayting. "SmokyPost Pro ni yuklab olish" tugmasi paydo boʻladi va xuddi shu havolani sizga pochta orqali yuboramiz.
+53f719|Uni Plaginlar > Yangi qoʻshish > Plagin yuklash orqali oʻrnating va faollashtiring. Litsenziyangiz avtomatik aniqlanadi, kalit kiritish shart emas.
+eb475d|SmokyPost Pro SmokyPost bilan birga ishlaydigan ikkinchi plagindir: ikkalasini ham faol saqlang. Bu taxminan bir daqiqa oladi. Birinchi toʻlovdan keyin 14 kun ichida toʻliq qaytarish.
+9fa65e|Toʻlovingiz bu yerda koʻrinishi odatdagidan koʻproq vaqt olmoqda. Bir necha daqiqadan soʻng bu sahifani qayta yuklang. Bir soatdan keyin ham tarifingiz Bepul boʻlsa, info@smokypost.com ga yozing.
+bec297|Toʻlov qabul qilindi. Tarifingiz bir zumda faollashadi, bu sahifa oʻzi qayta tekshiradi.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s oʻrnatilgan va faol.
+d25d87|Uning sozlamalari SmokyPost > Pro, kalendari SmokyPost > Kalendar ostida. U oʻzi yangilanadi.
+85e962|SmokyPost Pro oʻrnatilgan, lekin faol emas. Uni Plaginlar sahifasida faollashtiring.
+a3bd33|Plaginlarni ochish
+386940|SmokyPost Pro ni yuklab olish
+500b65|Havola bir soat ishlaydi. Istalgan vaqtda bu yerga qaytib, yangisini olishingiz mumkin.
+e9f36d|Xatolik yuz berdi. Qayta urinib koʻring.
+6956cc|Tariflar
+3faa64|Saytlar
+a97de4|Kuniga elementlar
+360114|Narx
+124864|Yiliga %s
+441f54|Joriy tarif
+690969|Bu tarifga oʻtish
+f68358|Yuksaltirish
+5d6316|Toʻlovlarni Paddle xavfsiz amalga oshiradi. Narxlar AQSH dollarida, soliqlar qoʻllaniladigan joylarda toʻlov paytida qoʻshiladi.
+be0482|Tarif oʻzgarishi darhol kuchga kiradi. Biror summa yechilishidan oldin aniq miqdorni koʻrasiz va tasdiqlaysiz.
+97788c|Obunani boshqarish
+ff6ad9|Navbat va kalendar
+c92778|Avtomatik qayta ulashish
+5c5dba|Har bir platforma uchun boshqa matn
+698b5d|Mijozlar uchun ulash havolalari
+1a7066|Bekor qilish va pulni qaytarish
+b2c3ec|Pulni birinchi toʻlovdan keyin 14 kun ichida qaytarish mumkin. Yangilanishni istalgan vaqtda Obunani boshqarish orqali toʻxtatishingiz mumkin.
+b1c55c|Toʻlov boʻyicha savolingiz bormi? info@smokypost.com ga yozing.
+a0d458|%s gacha bekor qilib, pulni toʻliq qaytarib olishingiz mumkin.
+361f28|Bekor qilish va pulni qaytarish
+9b3448|Obunangiz bekor qilinib, pul toʻliq qaytarilsinmi? Toʻlagan barcha mablagʻingiz toʻlov qilingan kartaga qaytariladi. Foydalangan kunlaringiz uchun hech narsa ushlab qolinmaydi. Tarifingiz darhol tugaydi va bu sayt Bepul tarifga qaytadi.
+1e81d7|Ha, bekor qilinsin va pul qaytarilsin
+ee6085|Boshlangʻich
+abd900|Pro
+75ec3e|Agentlik
+0222db|%s tarifiga oʻtish
+71d986|Bugun toʻlov qilgan kartangizdan (%2$s) %1$s yechiladi.
+a503a7|Bugun toʻlov qilgan kartangizdan %s yechiladi.
+237ece|Keyingi yangilanish sanasi oʻzgarmaydi: %s.
+cb540f|Bugun hech narsa yechilmaydi.
+1d46af|Narx farqi %s dagi keyingi yangilanishda hisobga olinadi.
+937bcf|Narx farqi keyingi yangilanishda hisobga olinadi.
+bd4a14|Davom etamizmi?
+cd1df7|Ha, %s yechilsin
+6abb41|Ha, tarif almashtirilsin
+17129e|Boshqa karta bilan toʻlamoqchimisiz? Obunani boshqarish boʻlimini oching, toʻlov usulini yangilang, soʻng tarifni qayta almashtiring.
+d4192d|oxiri %s
+d4fbfe|%1$s, oxiri %2$s
+b24ce0|Bepul
+9086fc|Elektron pochta manzilingizni tasdiqlamaguningizcha ulashish toʻxtatilgan.
+dbf504|Elektron pochta manzilingizni tasdiqlang. Aks holda %d kundan keyin ulashish toʻxtaydi. ¦ Elektron pochta manzilingizni tasdiqlang. Aks holda %d kundan keyin ulashish toʻxtaydi.
+933999|Havolani qayta yuborish
+feb3a3|Bluesky foydalanuvchi nomi
+65255b|Ilova paroli
+63d12d|Asosiy Bluesky parolingizdan emas, ilova parolidan foydalaning. Undan faqat shu kabi ilovalar foydalana oladi va uni istalgan vaqtda Bluesky da oʻchirishingiz mumkin.
+4adaf4|Ilova parolini qanday olaman?
+5c312e|%s ni oching (yoki Bluesky da Settings > Privacy and security > App passwords).
+9a01be|"Add App Password" ni bosing va unga SmokyPost deb nom bering.
+61e507|Bluesky koʻrsatgan parolni nusxalab, shu yerga joylashtiring.
+bd4bac|Mastodon serveringiz
+9279eb|Hisobingiz joylashgan server manzili, masalan mastodon.social, yoki @nom@mastodon.social kabi toʻliq nomingiz. SmokyPost ga oʻsha serverda ruxsat berasiz.
+f8b4c2|Kirdingiz. Endi bu sayt ulashadigan hisobni tanlang.
+5bb110|Kirish bekor qilindi.
+262cb9|Kirish amalga oshmadi. Qayta urinib koʻring.
+bcbbc8|Bilib qoʻygan yaxshi:
+914602|SmokyPost yangi yozuvlarni nashr qilinganda avtomatik ulashadi, jumladan boshqa plaginlar, import vositalari yoki REST API yaratgan yozuvlarni ham. Har bir platforma uchun avtomatik ulashishni quyidagi kartasida yoki Sozlamalar boʻlimida yoqishingiz yoki oʻchirishingiz mumkin.
+78e981|Tushunarli
+bae082|Sozlamalarni ochish
+8beb61|SmokyPost deyarli tayyor.
+4f4267|Bu saytni ulash
+2835b7|Buni qilishga ruxsatingiz yoʻq.
+811723|Toʻgʻri elektron pochta manzilini kiriting.
+4b52c9|Parolingizni kiriting.
+cacd72|Kamida 8 ta belgidan iborat paroldan foydalaning.
+270228|Foydalanish shartlari va Maxfiylik siyosatini qabul qiling.
+c570e4|Hisobingiz tayyor va bu sayt ulandi. Manzilingizni tasdiqlash uchun sizga xat yubordik.
+e4912d|Kirdingiz. Bu sayt ulandi.
+a41cc2|Iltimos, litsenziya kalitingizni kiriting.
+1448bb|Litsenziya faollashtirildi. Bu sayt ulandi.
+025e69|Bu manzil uchun hisob mavjud boʻlsa, parolni tiklash havolasini yubordik.
+19d2aa|Bu sayt SmokyPost dan uzildi.
+ee3077|Toʻgʻri sanalarni tanlang.
+12381e|Birinchi sana oxirgi sanadan oldin boʻlishi kerak.
+fd4f8f|Tarixdan %d ta element tozalandi. ¦ Tarixdan %d ta element tozalandi.
+26d353|Tozalanadigan narsa yoʻq edi. Hali yuborilayotgan elementlar roʻyxatda qoladi.
+b9a702|Tasdiqlash havolasini qayta yubordik.
+12bb90|Ulandi. Endi bu sayt ulashadigan hisobni tanlang.
+c4effa|Bu tarif oʻzgarishi muddati tugagan. Tarifni qayta tanlang.
+5e77be|Tarifingiz oʻzgartirilmoqda. Bu yerda koʻrinishi bir daqiqa olishi mumkin.
+d8d639|Pulni qaytarish soʻrovi yuborildi va obunangiz bekor qilindi. Paddle pulni toʻlov qilgan kartangizga qaytaradi; koʻrinishi bir necha kun olishi mumkin.
+82bf3a|%1$s endi %2$s bilan ulangan.
+9a7e58|Sozlamalar saqlandi.
+1f2def|SmokyPost sinov xati
+2738c4|Bu SmokyPost dan sinov xati. Uni oʻqiy olsangiz, SmokyPost xatlari sizga yetib bormoqda.
+170c1a|Sinov xati %s ga yuborildi. Kiruvchi va spam jildlarini tekshiring.
+15a320|Sinov xatini yuborib boʻlmadi: %s Server, port va shifrlashni tekshiring.
+11d6a3|Sinov xatini yuborib boʻlmadi. Server, port va shifrlashni tekshiring.
+5677c1|%s uchun avtomatik ulashish yoqilgan.
+fa4524|%s uchun avtomatik ulashish oʻchirilgan.
+0a2f60|Ulashilmagan
+498cc4|SmokyPost orqali ulashish
+90929c|%d ta element ulashish navbatiga qoʻyildi. ¦ %d ta element ulashish navbatiga qoʻyildi.
+81b7e8|%d ta elementni ulashib boʻlmadi; SmokyPost ustuniga qarang. ¦ %d ta elementni ulashib boʻlmadi; SmokyPost ustuniga qarang.
+f75f84|Bu sayt hali SmokyPost ga ulanmagan.
+10112f|Ulashiladigan rasm
+e57b53|Ulashish uchun tanlangan
+85eb5a|Boshqa rasm tanlash
+7cd243|Rasm tanlash
+f6b9f8|Avtomatik tanlovdan foydalanish
+4c8d06|Bu elementdagi rasmlar:
+4f63a3|Bu rasmdan foydalanish
+e6fce5|Bu elementni yangilash uni qayta ulashmaydi. Ulashish uchun "Hozir ulashish" ni bosing.
+52beb6|Asosiy rasm
+860133|Kontentdagi birinchi rasm (bu elementning asosiy rasmi yoʻq)
+662aa1|SmokyPost sozlamalaridagi standart rasm (bu elementda rasm yoʻq)
+c28cf8|Instagram uchun rasm kerak, bu elementda esa yoʻq. Asosiy rasm yoki kontentga rasm qoʻshing, aks holda u Instagram da ulashilmaydi.
+1b1025|Ulashish vaqti (ixtiyoriy)
+d9c5f4|Format: %1$s, saytingiz vaqti bilan (%2$s). Darhol ulashish uchun boʻsh qoldiring.
+03f222|Bu toʻgʻri sana va vaqt emas. YYYY-MM-DD HH:MM formatidan foydalaning, masalan 2026-12-31 18:30.
+25f734|Rejalashtirish
+fe3b13|Rejalashtirilgan ulashishni bekor qilish
+87b913|Ulashilgan postlarni oʻchirish
+b21c60|Ha, oʻchirish
+165825|Oʻzgarishni qoʻllash uchun elementni saqlang.
+9fb721|Bu elementni ulashishga ruxsatingiz yoʻq.
+d0bfeb|Ulashadigan narsa yoʻq: kamida bitta ulangan platformani tanlang.
+9b3811|Yuborilmoqda… Bu sahifadan chiqishingiz mumkin, ulashish fonda davom etadi.
+6a5c54|%s ga rejalashtirilgan. Bu sahifadan chiqishingiz mumkin.
+97c806|Bu element uchun hech narsa rejalashtirilmagan.
+4e96d7|Rejalashtirilgan ulashish bekor qilindi.
+2b0bb4|Bekor qiladigan narsa yoʻq: u allaqachon yuborilgan.
+c96e4d|Ulashilgan postlar qayerdan oʻchirilishini tanlang. Elementning oʻzi saytingizda qoladi.
+fe2165|%s dagi postlarni bu yerdan oʻchirib boʻlmaydi. Ularni ilovada oʻzingiz oʻchiring.
+0f2121|Bu elementni oʻzgartirishga ruxsatingiz yoʻq.
+605da5|Bu element uchun oʻchiradigan narsa yoʻq.
+46dc65|Oʻchirilmoqda… Bu sahifadan chiqishingiz mumkin, jarayon fonda davom etadi.
+a3787e|Tugadi, lekin nimadir muvaffaqiyatsiz boʻldi. Quyida koʻring.
+f59405|Tayyor.
+eb4da2|%s ni qayta ulash
+97ec08|%1$s ulanishi muddati tugagan, shuning uchun yangi elementlarni u yerda ulashib boʻlmaydi. Qayta ulang: %2$s
+e6a17f|Ulashib boʻlmadi: %s
+4bde81|"%s" ni hamma joyda ulashib boʻlmadi:
+f7ca6b|Ulashildi: %s
+1c747d|"%s" ulashildi:
+89ae90|SmokyPost: kunlik chegaraga yetildi
+8b9f2b|Tarifingizning kunlik chegarasiga yetildi. Qolgan elementlar yarim tundan keyin ulashiladi.
+591804|Elementni ochish: %s
+f4f486|Tarix: %s
+2396c6|%1$s uchun SmokyPost bildirishnomalari yoqilgani sababli bu xatni oldingiz. Ularni kim olishini shu yerda oʻzgartiring yoki oʻchiring: %2$s
+50321d|Har 5 daqiqada (SmokyPost)
+67cfe6|Instagram da ulashilmadi: Instagram uchun rasm kerak, bu elementda esa yoʻq. Asosiy rasm yoki kontentga rasm qoʻshing.
+398d9f|Ulashilmadi: rasm kerak
+e44fa2|Ulashilgan (ilovada oʻzingiz oʻchiring)
+a6156e|Ulashilgan
+d98139|Muvaffaqiyatsiz: %s
+d7c8c8|Muvaffaqiyatsiz
+a149e8|Bekor qilingan
+e3f04d|Olib tashlanmoqda…
+93f07b|Olib tashlangan
+1c5338|Olib tashlab boʻlmadi: %s
+d581ce|Olib tashlab boʻlmadi
+6c7650|Kutilmoqda: kunlik chegaraga yetildi, yarim tundan keyin ulashiladi
+ccef9c|Kutilmoqda: elektron pochta manzilingizni tasdiqlang
+a97547|%s ga rejalashtirilgan
+923d48|Tez orada qayta uriniladi
+7b2f31|Navbatda
+bc1f89|Ulanish muddati tugagan. SmokyPost da qayta ulang.
+a608e9|Bu platforma uchun sahifa yoki hisob tanlanmagan.
+347591|Bu sayt endi SmokyPost ga ulanmagan.
+ecd22a|SmokyPost hisobingiz yoki litsenziyangiz faol emas.
+4b472d|Bu platforma tarifingizga kirmaydi.
+852d39|Platforma postga ruxsat bermadi. Hali ham sahifa administratori ekaningizni tekshiring va qayta ulang.
+5e0173|Platforma bu postni blokladi.
+c939dc|Platforma bu postni takroriy deb rad etdi.
+b96b3f|Instagram uchun rasm kerak. Asosiy rasm qoʻshing.
+191240|Platforma rasmdan foydalana olmadi. Kengligi kamida 600 piksel boʻlgan JPEG yoki PNG rasmni sinab koʻring.
+28b253|Rasmni oʻqib boʻlmadi. JPEG, PNG yoki WebP rasmdan foydalaning.
+08c673|Rasm juda kichik. Kengligi kamida 600 piksel boʻlgan rasmdan foydalaning.
+e99a00|SmokyPost rasmni saytingizdan yuklab ololmadi.
+7f8957|Rasmni tayyorlab boʻlmadi.
+7fa12c|Platforma mavjud emas edi. SmokyPost bir necha marta urinib koʻrdi.
+bd9611|Platforma bilan bogʻlanib boʻlmadi. SmokyPost bir necha marta urinib koʻrdi.
+582ab1|Instagram rasmni oʻz vaqtida qabul qilmadi.
+c19c4c|Platforma postni rad etdi.
+8a0741|Bu postni joylagan hisob endi ulanmagan. Postni platformada oʻzingiz oʻchiring.
+ad0394|Bu postni avtomatik oʻchirib boʻlmaydi. Uni platformada oʻzingiz oʻchiring.
+72082c|SmokyPost – Ijtimoiy tarmoqlarda avtomatik ulashish
+6b6724|Yangi va eski yozuv va sahifalarni ijtimoiy tarmoq hisoblaringizda avtomatik ulashing. Dasturchi hisobi yoki API kaliti kerak emas.

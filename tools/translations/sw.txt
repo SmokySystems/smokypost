@@ -1,0 +1,337 @@
+3b6e56|Unganisha kurasa zako ili kushiriki kipengee hiki.
+c27b34|Fungua SmokyPost
+bc871d|Bado inatuma. Angalia kichupo cha Historia baada ya dakika chache.
+118c47|SmokyPost haikuweza kufikiwa. Tafadhali jaribu tena baada ya dakika chache.
+b090f4|Shiriki sasa kwenye:
+d5c6d5|Shiriki inapochapishwa kwenye:
+b82400|inahitaji kuunganishwa tena
+016408|Ujumbe maalum (si lazima)
+06651c|Acha wazi ili kutumia kiolezo chako.
+1d6da0|Hushirikiwa kwenye mifumo iliyotiwa alama unapochapisha.
+5b18fc|Kilishirikiwa kiotomatiki kilipochapishwa.
+04b478|Shiriki sasa
+f4f707|Mipangilio
+e2f974|Nunua Pro
+4d01e8|Inatuma…
+834915|Inafuta…
+450ae4|Chagua angalau mfumo mmoja wa kufuta kutoka kwao.
+34b1ef|Toleo jipya zaidi la SmokyPost linahitajika. Tafadhali sasisha programu-jalizi.
+ed49a3|Mifumo
+16d2b3|Historia
+a274f4|Arifa
+08bd40|Akaunti
+52a76a|Fungua akaunti ya bure au uingie kwanza, kisha ununue Pro kwenye kichupo cha Akaunti.
+3b6c2b|Masharti ya Huduma
+fa2ead|Sera ya Faragha
+777353|Shiriki machapisho na kurasa zako kwenye akaunti zako za mitandao ya kijamii kiotomatiki. Fungua akaunti ya bure au uingie ili kuunganisha tovuti hii.
+e05afd|Unapounganisha, tovuti hii hutuma anwani yake, matoleo ya WordPress na PHP, lugha na saa za eneo kwa huduma ya SmokyPost (www.smokypost.com). Maudhui ya kila kipengee unachoshiriki hutumwa kinaposhirikiwa.
+8ea211|Fungua akaunti ya bure
+1e884e|Barua pepe
+6c2c15|Nenosiri (angalau herufi 8)
+9ec73e|Ninakubali %1$s na %2$s.
+5853d4|Fungua akaunti na uunganishe
+3b2aee|Tayari nina akaunti
+dc647e|Nenosiri
+ac6560|Ingia na uunganishe
+422172|Tumia ufunguo wa leseni badala yake
+52f88a|Unganisha kwa ufunguo wa leseni
+01a569|Umesahau nenosiri lako?
+733ae3|Tuma kiungo cha kuweka upya
+0efe04|Unganisha kila mfumo na uchague ukurasa au akaunti ambayo tovuti hii inashiriki.
+43b540|Haijajumuishwa kwenye mpango wako.
+4e7193|Haipatikani kwa muda. Tafadhali jaribu tena baadaye.
+b9ba1a|Muunganisho umeisha muda. Unganisha tena ili uendelee kushiriki.
+cf0b67|Unganisha tena
+f4ec5f|Badilisha
+1063e3|Ondoa
+7dcd97|Haijaunganishwa.
+49ab28|Unganisha
+2bf7da|Chagua kutoka kwa kuingia kwako kwa Facebook
+6330d1|Huchapisha maandishi yako na kiungo kwenye mojawapo ya Kurasa zako za Facebook. Unaingia kwa Facebook.
+e33490|Inahitaji akaunti ya kitaalamu ya Instagram iliyounganishwa na Ukurasa wa Facebook. Unaingia kwa Facebook.
+1abbcd|Huchapisha maandishi yako na kiungo kwenye mojawapo ya kurasa za kampuni yako za LinkedIn. Unaingia kwa LinkedIn.
+328737|Huchapisha maandishi yako, alama za reli na kadi ya kiungo yenye picha kwenye akaunti yako ya Bluesky. Unaunganisha kwa jina lako la mtumiaji na nenosiri la programu.
+9d078b|Huchapisha maandishi yako, alama za reli na kiungo kwenye akaunti yako ya Mastodon katika seva yoyote ya Mastodon. Unaidhinisha SmokyPost kwenye seva yako mwenyewe.
+b2d2d7|Huchapisha maandishi yako na kadi ya kiungo kwenye wasifu wako wa Threads. Unaingia kwa Threads.
+5f2e71|Huchapisha maandishi yako, lebo na kadi ya kiungo yenye picha kwenye mojawapo ya blogu zako za Tumblr. Unaingia kwa Tumblr.
+b4f827|Kushiriki kiotomatiki:
+521c36|Imewashwa
+d15305|Imezimwa
+8e61d9|Zima
+d154a5|Washa
+647bd1|Vipengee vipya hushirikiwa hapa vinapochapishwa.
+7f9833|Hushirikiwa tu unapobofya "Shiriki sasa".
+bb7926|Umeingia, lakini orodha ya akaunti zako haikupatikana: %s
+f915a9|Jaribu tena
+ea4788|Ghairi
+0bfd8d|Unganisha akaunti yako kwanza.
+f85f84|Ingia kwanza ili kuona kurasa zako.
+f595ba|Hakuna ukurasa au akaunti yenye haki za kuchapisha iliyopatikana kwa kuingia huku.
+19c3d3|Hakikisha kwamba akaunti yako ya Instagram ni ya kitaalamu na imeunganishwa na mojawapo ya Kurasa zako za Facebook.
+5e5f56|(kupitia %s)
+f64a44|Tumia akaunti hii
+6c803a|Kuna ukurasa haupo?
+09a44d|Ingia kwa akaunti nyingine
+04d144|Aina za maudhui
+725f6c|Ni aina hizi tu zinazoshirikiwa kiotomatiki na kupata kisanduku cha SmokyPost kwenye kihariri.
+6b0402|Kushiriki kiotomatiki
+280dc2|Shiriki vipengee vipya kiotomatiki vinapochapishwa kwenye:
+b3b6ce|haijaunganishwa
+daf9e6|Ondoa alama kwenye mfumo ili kusimamisha kushiriki kiotomatiki huko. Ondoa alama zote ili kuzima kushiriki kiotomatiki. Bado unaweza kushiriki kipengee chochote mwenyewe kwa "Shiriki sasa" kwenye kihariri au orodha ya machapisho, na kuondoa alama ya mfumo kwa kipengee kimoja kwenye kihariri.
+be518a|Vipengee vilivyoundwa kiotomatiki
+766287|Shiriki pia vipengee vilivyochapishwa na programu-jalizi nyingine, viagizaji, REST API au WP-CLI
+f5c261|Imewashwa kwa chaguo-msingi. Vipengee vilivyoundwa na msimbo (kwa mfano blogu otomatiki au kiagizaji cha milisho) hushirikiwa kwenye mifumo iliyo hapo juu. Zima hii ikiwa unataka kushiriki tu unachochapisha kwenye kihariri.
+1aaf15|Ruka vipengee vilivyoagizwa vyenye umri unaozidi
+73cddd|saa
+29327b|Kufuta vipengee
+295b79|Futa machapisho yaliyoshirikiwa kipengee kinapofutwa
+0d9342|Imezimwa kwa chaguo-msingi. Unapohamisha kipengee kwenye takataka au kukifuta, SmokyPost pia huondoa machapisho yake kutoka Facebook, LinkedIn, Bluesky, Mastodon, Threads na Tumblr. Instagram hairuhusu programu nyingine kufuta machapisho, kwa hivyo hayo lazima yafutwe kwenye programu ya Instagram. Kurejesha kipengee kutoka kwenye takataka hakurudishi machapisho ya kijamii.
+cb393c|Kiolezo cha ujumbe
+6c08da|Vishika nafasi:
+ffe7a1|Kila mfumo huongeza kiungo kama kadi ya onyesho la kukagua; kwenye Instagram huongezwa mwishoni mwa maandishi.
+caebe1|Geuza lebo za chapisho kuwa alama za reli kwa {hashtags}
+f784d5|Picha chaguo-msingi
+b89f80|Hutumika kipengee kikiwa hakina picha kuu wala picha kwenye maudhui yake. Instagram huhitaji picha kila wakati.
+777ca2|Nitumie barua pepe wakati
+28c682|kushiriki kumeshindwa
+ecb9b9|kipengee kimeshirikiwa
+8daff7|Unapata barua pepe moja kwa kila kipengee. Kushiriki kulikoshindwa huripotiwa baada ya SmokyPost kujaribu mara kadhaa, na tatizo lilelile kwenye mfumo uleule huripotiwa mara moja kwa siku. Barua pepe kwamba muunganisho umeisha muda hutumwa kila wakati.
+ec7339|Tuma barua pepe kwa
+939f28|Tenganisha anwani kadhaa kwa koma. Acha wazi ili kutumia anwani ya msimamizi wa tovuti hii (%s).
+c2239a|SMTP
+00c7c2|Tuma barua pepe za SmokyPost kupitia akaunti ya SMTP
+5efbcc|Tumia hii barua pepe kutoka tovuti yako zisipofika. Ni barua pepe za SmokyPost tu zinazotumia akaunti hii, barua pepe nyingine za tovuti yako hubaki zilivyo. Huhitaji programu-jalizi tofauti ya SMTP kwa SmokyPost.
+bdd48f|Seva ya SMTP
+60aaf4|Mlango
+d7f261|Usimbaji fiche
+413acc|TLS (kwa kawaida mlango 587)
+68b181|SSL (kwa kawaida mlango 465)
+151adf|Bila usimbaji fiche
+f6039d|Jina la mtumiaji
+c6e6fb|Nenosiri limewekwa katika wp-config.php.
+0b5899|Nenosiri limehifadhiwa. Acha tupu ili kulibakiza.
+d7381f|Ondoa nenosiri lililohifadhiwa
+7b710d|Nenosiri huhifadhiwa likiwa limesimbwa na halionyeshwi tena. Kwa Gmail na Outlook tumia nenosiri la programu.
+491147|Barua pepe ya mtumaji
+7508f2|Watoa huduma wengi hukubali tu anwani inayomilikiwa na akaunti hiyo.
+c3a7ea|Jina la mtumaji
+f5d604|Hifadhi Mabadiliko
+f970b9|Tuma barua pepe ya majaribio
+81f545|Barua pepe ya majaribio huhifadhi thamani zilizo hapo juu kwanza kisha huzitumia.
+ef1486|Zilizoshirikiwa katika siku %d iliyopita. ¦ Zilizoshirikiwa katika siku %d zilizopita.
+447497|Tarehe
+7d74f3|Kipengee
+8eea62|Matokeo
+902952|Bado hakuna kilichoshirikiwa.
+5da05b|Futa historia
+5ca182|Ufute historia ya tarehe unazochagua, au yote? Kilichoshirikiwa tayari hubaki kwenye akaunti zako za kijamii. Vipengee vilivyofutwa havionekani tena kwenye orodha hii.
+5da618|Kutoka
+e12167|Hadi
+95b928|Acha tarehe wazi ili kuanza na kipengee cha kwanza au kuishia leo.
+17cddf|Futa tarehe hizi
+808768|Futa historia yote
+03727a|Siku
+7cbb88|Mwezi
+537c66|Mwaka
+0b6cbd|Mpango
+a77d15|Ufunguo wa leseni
+6db829|Zilizoshirikiwa leo
+b362bb|Vipengee %1$d kati ya %2$d
+494eb5|Tovuti hii
+efb548|Tenganisha tovuti hii
+4fdc17|Utenganishe tovuti hii na SmokyPost? Kushiriki kutasimama hadi uingie tena.
+e54633|Ndiyo, tenganisha
+e2e646|Jinsi Pro inavyofanya kazi
+377a68|Lipa kwa usalama kupitia Paddle.
+fbc905|Pakua SmokyPost Pro kwa kitufe kilicho hapa chini.
+7f189b|Rudi kwenye ukurasa huu. Kitufe cha "Pakua SmokyPost Pro" kitaonekana, na tutakutumia kiungo hichohicho kwa barua pepe.
+53f719|Isakinishe chini ya Programu-jalizi > Ongeza Mpya > Pakia Programu-jalizi na uiwashe. Leseni yako hutambuliwa kiotomatiki, hakuna ufunguo wa kuweka.
+eb475d|SmokyPost Pro ni programu-jalizi ya pili inayofanya kazi pamoja na SmokyPost: acha zote mbili zikiwa zimewashwa. Inachukua kama dakika moja. Kurejeshewa pesa zote ndani ya siku 14 baada ya malipo yako ya kwanza.
+9fa65e|Malipo yako yanachukua muda mrefu kuliko kawaida kuonekana hapa. Pakia upya ukurasa huu baada ya dakika chache. Ikiwa mpango wako bado ni Bure baada ya saa moja, andika kwa info@smokypost.com.
+bec297|Malipo yamepokelewa. Mpango wako utawashwa punde, ukurasa huu utaangalia tena wenyewe.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s imesakinishwa na imewashwa.
+d25d87|Mipangilio yake iko chini ya SmokyPost > Pro, na kalenda chini ya SmokyPost > Kalenda. Hujisasisha yenyewe.
+85e962|SmokyPost Pro imesakinishwa lakini haijawashwa. Iwashe kwenye ukurasa wa Programu-jalizi.
+a3bd33|Fungua Programu-jalizi
+386940|Pakua SmokyPost Pro
+500b65|Kiungo hufanya kazi kwa saa moja. Unaweza kurudi hapa na kupata kipya wakati wowote.
+e9f36d|Hitilafu imetokea. Tafadhali jaribu tena.
+6956cc|Mipango
+3faa64|Tovuti
+a97de4|Vipengee kwa siku
+360114|Bei
+124864|%s kwa mwaka
+441f54|Mpango wa sasa
+690969|Badilisha hadi mpango huu
+f68358|Pandisha daraja
+5d6316|Malipo hushughulikiwa kwa usalama na Paddle. Bei ni kwa dola za Marekani, kodi huongezwa wakati wa kulipa inapohusika.
+be0482|Mabadiliko ya mpango huanza mara moja. Utaona kiasi kamili na kukithibitisha kabla ya chochote kutozwa.
+97788c|Dhibiti usajili
+ff6ad9|Foleni na kalenda
+c92778|Kushiriki tena kiotomatiki
+5c5dba|Maandishi tofauti kwa kila mfumo
+698b5d|Viungo vya kuunganisha kwa wateja
+1a7066|Kughairi na kurejeshewa pesa
+b2c3ec|Kurejeshewa pesa kunapatikana ndani ya siku 14 baada ya malipo yako ya kwanza. Unaweza kusimamisha usasishaji wakati wowote kutoka Dhibiti usajili.
+b1c55c|Una maswali kuhusu malipo? Andika kwa info@smokypost.com.
+a0d458|Unaweza kughairi na kurejeshewa pesa zote hadi %s.
+361f28|Ghairi na urejeshewe pesa
+9b3448|Ughairi usajili wako na urejeshewe pesa zote? Kila ulicholipa hurudishwa kwenye kadi uliyolipia. Hakuna kinachokatwa kwa siku ulizotumia. Mpango wako huisha mara moja na tovuti hii hurudi kwenye Bure.
+1e81d7|Ndiyo, ghairi na urejeshe pesa
+ee6085|Mwanzo
+abd900|Pro
+75ec3e|Wakala
+0222db|Badilisha hadi mpango wa %s
+71d986|Utatozwa %1$s leo kwenye kadi uliyolipia (%2$s).
+a503a7|Utatozwa %s leo kwenye kadi uliyolipia.
+237ece|Usasishaji wako ujao unabaki %s.
+cb540f|Hakuna kinachotozwa leo.
+1d46af|Tofauti ya bei itahesabiwa kwenye usasishaji wako ujao tarehe %s.
+937bcf|Tofauti ya bei itahesabiwa kwenye usasishaji wako ujao.
+bd4a14|Tuendelee?
+cd1df7|Ndiyo, toza %s
+6abb41|Ndiyo, badilisha mpango
+17129e|Unataka kulipa kwa kadi nyingine? Fungua Dhibiti usajili, sasisha njia yako ya kulipa, kisha ubadilishe mpango tena.
+d4192d|inayoishia na %s
+d4fbfe|%1$s inayoishia na %2$s
+b24ce0|Bure
+9086fc|Kushiriki kumesitishwa hadi uthibitishe anwani yako ya barua pepe.
+dbf504|Tafadhali thibitisha anwani yako ya barua pepe. Usipofanya hivyo, kushiriki kutasitishwa baada ya siku %d. ¦ Tafadhali thibitisha anwani yako ya barua pepe. Usipofanya hivyo, kushiriki kutasitishwa baada ya siku %d.
+933999|Tuma kiungo tena
+feb3a3|Jina la mtumiaji la Bluesky
+65255b|Nenosiri la programu
+63d12d|Tumia nenosiri la programu, si nenosiri lako kuu la Bluesky. Linaweza kutumiwa tu na programu kama hii na unaweza kulifuta kwenye Bluesky wakati wowote.
+4adaf4|Nitapataje nenosiri la programu?
+5c312e|Fungua %s (au Settings > Privacy and security > App passwords katika Bluesky).
+9a01be|Bofya "Add App Password" na ulipe jina SmokyPost.
+61e507|Nakili nenosiri ambalo Bluesky inaonyesha na ulibandike hapa.
+bd4bac|Seva yako ya Mastodon
+9279eb|Anwani ya seva ambako akaunti yako ipo, kwa mfano mastodon.social, au jina lako kamili kama @jina@mastodon.social. Utaidhinisha SmokyPost kwenye seva hiyo.
+f8b4c2|Umeingia. Sasa chagua akaunti ambayo tovuti hii inashiriki.
+5bb110|Kuingia kumeghairiwa.
+262cb9|Kuingia hakukufaulu. Tafadhali jaribu tena.
+bcbbc8|Vizuri kujua:
+914602|SmokyPost hushiriki machapisho mapya kiotomatiki yanapochapishwa, yakiwemo yaliyoundwa na programu-jalizi nyingine, viagizaji au REST API. Unaweza kuwasha au kuzima kushiriki kiotomatiki kwa kila mfumo kwenye kadi yake hapa chini au chini ya Mipangilio.
+78e981|Nimeelewa
+bae082|Fungua mipangilio
+8beb61|SmokyPost inakaribia kuwa tayari.
+4f4267|Unganisha tovuti hii
+2835b7|Huruhusiwi kufanya hivi.
+811723|Tafadhali weka anwani halali ya barua pepe.
+4b52c9|Tafadhali weka nenosiri lako.
+cacd72|Tafadhali tumia nenosiri lenye angalau herufi 8.
+270228|Tafadhali kubali Masharti ya Huduma na Sera ya Faragha.
+c570e4|Akaunti yako iko tayari na tovuti hii imeunganishwa. Tumekutumia barua pepe ya kuthibitisha anwani yako.
+e4912d|Umeingia. Tovuti hii imeunganishwa.
+a41cc2|Tafadhali weka ufunguo wako wa leseni.
+1448bb|Leseni imewashwa. Tovuti hii imeunganishwa.
+025e69|Ikiwa kuna akaunti ya anwani hii, tumetuma kiungo cha kuweka upya nenosiri.
+19d2aa|Tovuti hii imetenganishwa na SmokyPost.
+ee3077|Tafadhali chagua tarehe halali.
+12381e|Tarehe ya kwanza lazima iwe kabla ya tarehe ya mwisho.
+fd4f8f|Kipengee %d kimefutwa kwenye historia. ¦ Vipengee %d vimefutwa kwenye historia.
+26d353|Hakukuwa na cha kufuta. Vipengee ambavyo bado vinatumwa hubaki kwenye orodha.
+b9a702|Tumetuma tena kiungo cha uthibitisho.
+12bb90|Imeunganishwa. Sasa chagua akaunti ambayo tovuti hii inashiriki.
+c4effa|Mabadiliko hayo ya mpango yameisha muda. Tafadhali chagua mpango tena.
+5e77be|Mpango wako unabadilishwa. Inaweza kuchukua dakika moja kuonekana hapa.
+d8d639|Kurejeshewa pesa kumeombwa na usajili wako umeghairiwa. Paddle hurudisha pesa kwenye kadi uliyolipia; inaweza kuchukua siku chache kuonekana.
+82bf3a|%1$s sasa imeunganishwa na %2$s.
+9a7e58|Mipangilio imehifadhiwa.
+1f2def|Barua pepe ya majaribio ya SmokyPost
+2738c4|Hii ni barua pepe ya majaribio kutoka SmokyPost. Ukiweza kuisoma, barua pepe kutoka SmokyPost zinakufikia.
+170c1a|Barua pepe ya majaribio imetumwa kwa %s. Angalia kikasha chako na folda ya barua taka.
+15a320|Barua pepe ya majaribio haikuweza kutumwa: %s Angalia seva, mlango na usimbaji.
+11d6a3|Barua pepe ya majaribio haikuweza kutumwa. Angalia seva, mlango na usimbaji.
+5677c1|Kushiriki kiotomatiki kwenye %s kumewashwa.
+fa4524|Kushiriki kiotomatiki kwenye %s kumezimwa.
+0a2f60|Hakijashirikiwa
+498cc4|Shiriki kwa SmokyPost
+90929c|Kipengee %d kimewekwa kwenye foleni ya kushirikiwa. ¦ Vipengee %d vimewekwa kwenye foleni ya kushirikiwa.
+81b7e8|Kipengee %d hakikuweza kushirikiwa; angalia safu ya SmokyPost. ¦ Vipengee %d havikuweza kushirikiwa; angalia safu ya SmokyPost.
+f75f84|Tovuti hii bado haijaunganishwa na SmokyPost.
+10112f|Picha ya kushiriki
+e57b53|Imechaguliwa kwa kushiriki
+85eb5a|Chagua picha nyingine
+7cd243|Chagua picha
+f6b9f8|Tumia chaguo la kiotomatiki
+4c8d06|Picha katika kipengee hiki:
+4f63a3|Tumia picha hii
+e6fce5|Kusasisha kipengee hiki hakukishiriki tena. Bofya "Shiriki sasa" ili kukishiriki.
+52beb6|Picha kuu
+860133|Picha ya kwanza kwenye maudhui (kipengee hiki hakina picha kuu)
+662aa1|Picha chaguo-msingi kutoka mipangilio ya SmokyPost (kipengee hiki hakina picha)
+c28cf8|Instagram inahitaji picha, na kipengee hiki hakina. Ongeza picha kuu au picha kwenye maudhui, la sivyo hakitashirikiwa kwenye Instagram.
+1b1025|Shiriki saa (si lazima)
+d9c5f4|Muundo: %1$s, kwa saa za tovuti yako (%2$s). Acha wazi ili kushiriki mara moja.
+03f222|Hii si tarehe na saa halali. Tumia muundo YYYY-MM-DD HH:MM, kwa mfano 2026-12-31 18:30.
+25f734|Ratibu
+fe3b13|Ghairi kushiriki kulikoratibiwa
+87b913|Futa machapisho yaliyoshirikiwa
+b21c60|Ndiyo, futa
+165825|Hifadhi kipengee ili kutumia mabadiliko.
+9fb721|Huruhusiwi kushiriki kipengee hiki.
+d0bfeb|Hakuna cha kushiriki: chagua angalau mfumo mmoja uliounganishwa.
+9b3811|Inatuma… Unaweza kuondoka kwenye ukurasa huu, kushiriki kunaendelea chinichini.
+6a5c54|Imeratibiwa kwa %s. Unaweza kuondoka kwenye ukurasa huu.
+97c806|Hakuna kilichoratibiwa kwa kipengee hiki.
+4e96d7|Kushiriki kulikoratibiwa kumeghairiwa.
+2b0bb4|Hakuna cha kughairi: tayari kimetumwa.
+c96e4d|Chagua mahali pa kufuta machapisho yaliyoshirikiwa. Kipengee chenyewe hubaki kwenye tovuti yako.
+fe2165|Machapisho kwenye %s hayawezi kufutwa kutoka hapa. Yafute mwenyewe kwenye programu.
+0f2121|Huruhusiwi kubadilisha kipengee hiki.
+605da5|Hakuna cha kufuta kwa kipengee hiki.
+46dc65|Inafuta… Unaweza kuondoka kwenye ukurasa huu, kazi inaendelea chinichini.
+a3787e|Imekamilika, lakini kuna kilichoshindwa. Angalia hapa chini.
+f59405|Tayari.
+eb4da2|Unganisha %s tena
+97ec08|Muunganisho na %1$s umeisha muda, kwa hivyo vipengee vipya haviwezi kushirikiwa huko. Uunganishe tena: %2$s
+e6a17f|Haikuweza kushiriki: %s
+4bde81|"%s" haikuweza kushirikiwa kila mahali:
+f7ca6b|Imeshirikiwa: %s
+1c747d|"%s" imeshirikiwa:
+89ae90|SmokyPost: kikomo cha siku kimefikiwa
+8b9f2b|Kikomo cha siku cha mpango wako kimefikiwa. Vipengee vilivyobaki vitashirikiwa baada ya saa sita usiku.
+591804|Fungua kipengee: %s
+f4f486|Historia: %s
+2396c6|Unapata barua pepe hii kwa sababu arifa za SmokyPost zimewashwa kwa %1$s. Badilisha anayezipata, au uzizime, hapa: %2$s
+50321d|Kila dakika 5 (SmokyPost)
+67cfe6|Haijashirikiwa kwenye Instagram: Instagram inahitaji picha, na kipengee hiki hakina. Ongeza picha kuu au picha kwenye maudhui.
+398d9f|Haijashirikiwa: inahitaji picha
+e44fa2|Imeshirikiwa (ifute mwenyewe kwenye programu)
+a6156e|Imeshirikiwa
+d98139|Imeshindwa: %s
+d7c8c8|Imeshindwa
+a149e8|Imeghairiwa
+e3f04d|Inaondoa…
+93f07b|Imeondolewa
+1c5338|Haikuweza kuondolewa: %s
+d581ce|Haikuweza kuondolewa
+6c7650|Inasubiri: kikomo cha siku kimefikiwa, itashirikiwa baada ya saa sita usiku
+ccef9c|Inasubiri: tafadhali thibitisha anwani yako ya barua pepe
+a97547|Imeratibiwa kwa %s
+923d48|Itajaribu tena hivi karibuni
+7b2f31|Kwenye foleni
+bc1f89|Muunganisho umeisha muda. Unganisha tena katika SmokyPost.
+a608e9|Hakuna ukurasa au akaunti iliyochaguliwa kwa mfumo huu.
+347591|Tovuti hii haijaunganishwa tena na SmokyPost.
+ecd22a|Akaunti au leseni yako ya SmokyPost haitumiki.
+4b472d|Mfumo huu haujajumuishwa kwenye mpango wako.
+852d39|Mfumo haukuruhusu chapisho. Hakikisha kwamba bado wewe ni msimamizi wa ukurasa na uunganishe tena.
+5e0173|Mfumo ulizuia chapisho hili.
+c939dc|Mfumo ulikataa chapisho hili kwa kuwa ni nakala.
+b96b3f|Instagram inahitaji picha. Ongeza picha kuu.
+191240|Mfumo haukuweza kutumia picha. Jaribu picha ya JPEG au PNG yenye upana wa angalau pikseli 600.
+28b253|Picha haikuweza kusomwa. Tumia picha ya JPEG, PNG au WebP.
+08c673|Picha ni ndogo mno. Tumia picha yenye upana wa angalau pikseli 600.
+e99a00|SmokyPost haikuweza kupakua picha kutoka tovuti yako.
+7f8957|Picha haikuweza kutayarishwa.
+7fa12c|Mfumo haukupatikana. SmokyPost ilijaribu mara kadhaa.
+bd9611|Mfumo haukuweza kufikiwa. SmokyPost ilijaribu mara kadhaa.
+582ab1|Instagram haikukubali picha kwa wakati.
+c19c4c|Mfumo ulikataa chapisho.
+8a0741|Akaunti iliyochapisha chapisho hili haijaunganishwa tena. Futa chapisho mwenyewe kwenye mfumo.
+ad0394|Chapisho hili haliwezi kufutwa kiotomatiki. Lifute mwenyewe kwenye mfumo.
+72082c|SmokyPost – Kushiriki Kiotomatiki kwenye Mitandao ya Kijamii
+6b6724|Shiriki kiotomatiki machapisho na kurasa mpya na za zamani kwenye akaunti zako za mitandao ya kijamii. Hakuna akaunti za wasanidi au funguo za API zinazohitajika.

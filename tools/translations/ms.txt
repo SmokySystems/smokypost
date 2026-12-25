@@ -1,0 +1,337 @@
+3b6e56|Sambungkan halaman anda untuk berkongsi item ini.
+c27b34|Buka SmokyPost
+bc871d|Masih menghantar. Semak tab Sejarah dalam beberapa minit.
+118c47|SmokyPost tidak dapat dihubungi. Sila cuba lagi dalam beberapa minit.
+b090f4|Kongsi sekarang ke:
+d5c6d5|Kongsi apabila diterbitkan ke:
+b82400|perlu disambung semula
+016408|Mesej tersuai (pilihan)
+06651c|Biarkan kosong untuk menggunakan templat anda.
+1d6da0|Dikongsi ke platform yang ditanda apabila anda menerbitkannya.
+5b18fc|Dikongsi secara automatik semasa diterbitkan.
+04b478|Kongsi sekarang
+f4f707|Tetapan
+e2f974|Beli Pro
+4d01e8|Menghantar…
+834915|Memadam…
+450ae4|Pilih sekurang-kurangnya satu platform untuk dipadamkan.
+34b1ef|Versi SmokyPost yang lebih baharu diperlukan. Sila kemas kini pemalam.
+ed49a3|Platform
+16d2b3|Sejarah
+a274f4|Pemberitahuan
+08bd40|Akaun
+52a76a|Cipta akaun percuma atau log masuk dahulu, kemudian beli Pro di tab Akaun.
+3b6c2b|Terma Perkhidmatan
+fa2ead|Dasar Privasi
+777353|Kongsi kiriman dan halaman anda ke akaun media sosial secara automatik. Cipta akaun percuma atau log masuk untuk menyambungkan laman ini.
+e05afd|Apabila anda menyambung, laman ini menghantar alamatnya, versi WordPress dan PHP, bahasa dan zon masa kepada perkhidmatan SmokyPost (www.smokypost.com). Kandungan setiap item yang anda kongsi dihantar semasa ia dikongsi.
+8ea211|Cipta akaun percuma
+1e884e|E-mel
+6c2c15|Kata laluan (sekurang-kurangnya 8 aksara)
+9ec73e|Saya menerima %1$s dan %2$s.
+5853d4|Cipta akaun dan sambung
+3b2aee|Saya sudah mempunyai akaun
+dc647e|Kata laluan
+ac6560|Log masuk dan sambung
+422172|Gunakan kunci lesen sebagai ganti
+52f88a|Sambung dengan kunci lesen
+01a569|Lupa kata laluan anda?
+733ae3|Hantar pautan set semula
+0efe04|Sambungkan setiap platform dan pilih halaman atau akaun tempat laman ini berkongsi.
+43b540|Tidak termasuk dalam pelan anda.
+4e7193|Tidak tersedia buat sementara waktu. Sila cuba lagi kemudian.
+b9ba1a|Sambungan telah tamat tempoh. Sambung semula untuk terus berkongsi.
+cf0b67|Sambung semula
+f4ec5f|Tukar
+1063e3|Buang
+7dcd97|Tidak disambungkan.
+49ab28|Sambung
+2bf7da|Pilih daripada log masuk Facebook anda
+6330d1|Menyiarkan teks anda dan pautan ke salah satu Halaman Facebook anda. Anda log masuk dengan Facebook.
+e33490|Memerlukan akaun profesional Instagram yang dipautkan ke Halaman Facebook. Anda log masuk dengan Facebook.
+1abbcd|Menyiarkan teks anda dan pautan ke salah satu halaman syarikat LinkedIn anda. Anda log masuk dengan LinkedIn.
+328737|Menyiarkan teks anda, tanda pagar dan kad pautan bergambar ke akaun Bluesky anda. Anda menyambung dengan nama pengguna dan kata laluan aplikasi.
+9d078b|Menyiarkan teks anda, tanda pagar dan pautan ke akaun Mastodon anda di mana-mana pelayan Mastodon. Anda meluluskan SmokyPost di pelayan anda sendiri.
+b2d2d7|Menyiarkan teks anda dan kad pautan ke profil Threads anda. Anda log masuk dengan Threads.
+5f2e71|Menyiarkan teks anda, tag dan kad pautan bergambar ke salah satu blog Tumblr anda. Anda log masuk dengan Tumblr.
+b4f827|Perkongsian automatik:
+521c36|Hidup
+d15305|Mati
+8e61d9|Matikan
+d154a5|Hidupkan
+647bd1|Item baharu dikongsi di sini apabila ia diterbitkan.
+7f9833|Hanya dikongsi apabila anda mengklik "Kongsi sekarang".
+bb7926|Anda telah log masuk, tetapi akaun anda tidak dapat disenaraikan: %s
+f915a9|Cuba lagi
+ea4788|Batal
+0bfd8d|Sambungkan akaun anda dahulu.
+f85f84|Log masuk dahulu untuk melihat halaman anda.
+f595ba|Tiada halaman atau akaun dengan hak menyiarkan ditemui untuk log masuk ini.
+19c3d3|Pastikan akaun Instagram anda ialah akaun profesional dan dipautkan ke salah satu Halaman Facebook anda.
+5e5f56|(melalui %s)
+f64a44|Gunakan akaun ini
+6c803a|Ada halaman yang hilang?
+09a44d|Log masuk dengan akaun lain
+04d144|Jenis kandungan
+725f6c|Hanya jenis ini dikongsi secara automatik dan mendapat kotak SmokyPost dalam editor.
+6b0402|Perkongsian automatik
+280dc2|Kongsi item baharu secara automatik apabila diterbitkan ke:
+b3b6ce|tidak disambungkan
+daf9e6|Nyahtanda platform untuk menghentikan perkongsian automatik ke situ. Nyahtanda semuanya untuk mematikan perkongsian automatik. Anda masih boleh berkongsi mana-mana item sendiri dengan "Kongsi sekarang" dalam editor atau senarai kiriman, dan menyahtanda platform untuk satu item dalam editor.
+be518a|Item yang dicipta secara automatik
+766287|Kongsi juga item yang diterbitkan oleh pemalam lain, pengimport, REST API atau WP-CLI
+f5c261|Hidup secara lalai. Item yang dicipta oleh kod (contohnya autoblog atau pengimport suapan) dikongsi ke platform di atas. Matikan jika anda hanya mahu berkongsi apa yang anda terbitkan dalam editor.
+1aaf15|Langkau item import yang lebih lama daripada
+73cddd|jam
+29327b|Pemadaman item
+295b79|Padam kiriman yang dikongsi apabila item dipadam
+0d9342|Mati secara lalai. Apabila anda memindahkan item ke tong sampah atau memadamnya, SmokyPost juga membuang kirimannya dari Facebook, LinkedIn, Bluesky, Mastodon, Threads dan Tumblr. Instagram tidak membenarkan aplikasi lain memadam kiriman, jadi ia perlu dipadam dalam aplikasi Instagram. Memulihkan item daripada tong sampah tidak mengembalikan kiriman sosial.
+cb393c|Templat mesej
+6c08da|Pemegang tempat:
+ffe7a1|Pautan ditambah oleh setiap platform sebagai kad pratonton; di Instagram ia ditambah di hujung teks.
+caebe1|Tukar tag kiriman menjadi tanda pagar untuk {hashtags}
+f784d5|Imej lalai
+b89f80|Digunakan apabila item tiada imej pilihan dan tiada imej dalam kandungannya. Instagram sentiasa memerlukan imej.
+777ca2|E-mel saya apabila
+28c682|perkongsian gagal
+ecb9b9|item telah dikongsi
+8daff7|Anda mendapat satu e-mel bagi setiap item. Perkongsian yang gagal dilaporkan selepas SmokyPost mencuba beberapa kali, dan masalah yang sama di platform yang sama dilaporkan sekali sehari. E-mel bahawa sambungan telah tamat tempoh sentiasa dihantar.
+ec7339|Hantar e-mel kepada
+939f28|Asingkan beberapa alamat dengan koma. Biarkan kosong untuk menggunakan alamat pentadbir laman ini (%s).
+c2239a|SMTP
+00c7c2|Hantar e-mel SmokyPost melalui akaun SMTP
+5efbcc|Gunakan ini apabila e-mel dari laman anda tidak sampai. Hanya e-mel SmokyPost menggunakan akaun ini, e-mel lain di laman anda kekal seperti sedia ada. Anda tidak memerlukan pemalam SMTP berasingan untuk SmokyPost.
+bdd48f|Pelayan SMTP
+60aaf4|Port
+d7f261|Penyulitan
+413acc|TLS (biasanya port 587)
+68b181|SSL (biasanya port 465)
+151adf|Tiada penyulitan
+f6039d|Nama pengguna
+c6e6fb|Kata laluan ditetapkan dalam wp-config.php.
+0b5899|Kata laluan telah disimpan. Biarkan kosong untuk mengekalkannya.
+d7381f|Buang kata laluan yang disimpan
+7b710d|Kata laluan disimpan secara disulitkan dan tidak akan ditunjukkan lagi. Untuk Gmail dan Outlook gunakan kata laluan aplikasi.
+491147|E-mel pengirim
+7508f2|Kebanyakan penyedia hanya menerima alamat milik akaun tersebut.
+c3a7ea|Nama pengirim
+f5d604|Simpan Perubahan
+f970b9|Hantar e-mel ujian
+81f545|E-mel ujian menyimpan nilai di atas dahulu dan kemudian menggunakannya.
+ef1486|Perkongsian %d hari terakhir.
+447497|Tarikh
+7d74f3|Item
+8eea62|Hasil
+902952|Belum ada yang dikongsi.
+5da05b|Kosongkan sejarah
+5ca182|Kosongkan sejarah untuk tarikh yang anda pilih, atau semuanya? Apa yang telah dikongsi kekal di akaun sosial anda. Item yang dikosongkan tidak lagi muncul dalam senarai ini.
+5da618|Dari
+e12167|Hingga
+95b928|Biarkan tarikh kosong untuk bermula dari item pertama atau berakhir hari ini.
+17cddf|Kosongkan tarikh ini
+808768|Kosongkan semua sejarah
+03727a|Hari
+7cbb88|Bulan
+537c66|Tahun
+0b6cbd|Pelan
+a77d15|Kunci lesen
+6db829|Dikongsi hari ini
+b362bb|%1$d daripada %2$d item
+494eb5|Laman ini
+efb548|Putuskan sambungan laman ini
+4fdc17|Putuskan sambungan laman ini daripada SmokyPost? Perkongsian berhenti sehingga anda log masuk semula.
+e54633|Ya, putuskan
+e2e646|Cara Pro berfungsi
+377a68|Bayar dengan selamat melalui Paddle.
+fbc905|Muat turun SmokyPost Pro dengan butang di bawah.
+7f189b|Kembali ke halaman ini. Butang "Muat turun SmokyPost Pro" akan muncul, dan kami menghantar pautan yang sama kepada anda melalui e-mel.
+53f719|Pasang di Pemalam > Tambah Baharu > Muat Naik Pemalam dan aktifkannya. Lesen anda dikesan secara automatik, tiada kunci perlu dimasukkan.
+eb475d|SmokyPost Pro ialah pemalam kedua yang berfungsi bersama SmokyPost: pastikan kedua-duanya aktif. Ia mengambil masa kira-kira seminit. Bayaran balik penuh dalam masa 14 hari dari bayaran pertama anda.
+9fa65e|Bayaran anda mengambil masa lebih lama daripada biasa untuk muncul di sini. Muat semula halaman ini dalam beberapa minit. Jika pelan anda masih Percuma selepas sejam, tulis kepada info@smokypost.com.
+bec297|Bayaran diterima. Pelan anda akan aktif sebentar lagi, halaman ini menyemak semula dengan sendirinya.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s telah dipasang dan aktif.
+d25d87|Tetapannya berada di SmokyPost > Pro, kalendarnya di SmokyPost > Kalendar. Ia mengemas kini dirinya sendiri.
+85e962|SmokyPost Pro telah dipasang tetapi tidak aktif. Aktifkannya di halaman Pemalam.
+a3bd33|Buka Pemalam
+386940|Muat turun SmokyPost Pro
+500b65|Pautan ini berfungsi selama sejam. Anda boleh kembali ke sini dan mendapatkan yang baharu pada bila-bila masa.
+e9f36d|Ada masalah berlaku. Sila cuba lagi.
+6956cc|Pelan
+3faa64|Laman
+a97de4|Item sehari
+360114|Harga
+124864|%s setahun
+441f54|Pelan semasa
+690969|Tukar ke pelan ini
+f68358|Naik taraf
+5d6316|Bayaran dikendalikan dengan selamat oleh Paddle. Harga dalam dolar AS, cukai ditambah semasa pembayaran di tempat yang berkenaan.
+be0482|Perubahan pelan berkuat kuasa serta-merta. Anda akan melihat jumlah yang tepat dan mengesahkannya sebelum apa-apa dicaj.
+97788c|Urus langganan
+ff6ad9|Baris gilir dan kalendar
+c92778|Perkongsian semula automatik
+5c5dba|Teks berbeza untuk setiap platform
+698b5d|Pautan sambungan untuk pelanggan
+1a7066|Batal dan bayaran balik
+b2c3ec|Bayaran balik tersedia dalam masa 14 hari dari bayaran pertama anda. Anda boleh menghentikan pembaharuan pada bila-bila masa di Urus langganan.
+b1c55c|Ada soalan tentang bayaran? Tulis kepada info@smokypost.com.
+a0d458|Anda boleh membatalkan dan mendapat bayaran balik penuh sehingga %s.
+361f28|Batal dan dapatkan bayaran balik
+9b3448|Batalkan langganan anda dan dapatkan bayaran balik penuh? Semua yang anda bayar dikembalikan ke kad yang anda gunakan. Tiada potongan untuk hari yang telah digunakan. Pelan anda tamat serta-merta dan laman ini kembali kepada Percuma.
+1e81d7|Ya, batalkan dan bayar balik
+ee6085|Permulaan
+abd900|Pro
+75ec3e|Agensi
+0222db|Tukar ke pelan %s
+71d986|Anda akan dicaj %1$s hari ini pada kad yang anda gunakan untuk membayar (%2$s).
+a503a7|Anda akan dicaj %s hari ini pada kad yang anda gunakan untuk membayar.
+237ece|Pembaharuan anda yang seterusnya kekal pada %s.
+cb540f|Tiada caj hari ini.
+1d46af|Perbezaan harga dikreditkan pada pembaharuan seterusnya pada %s.
+937bcf|Perbezaan harga dikreditkan pada pembaharuan seterusnya.
+bd4a14|Teruskan?
+cd1df7|Ya, caj %s
+6abb41|Ya, tukar pelan
+17129e|Mahu membayar dengan kad lain? Buka Urus langganan, kemas kini kaedah bayaran anda, kemudian tukar pelan sekali lagi.
+d4192d|berakhir dengan %s
+d4fbfe|%1$s berakhir dengan %2$s
+b24ce0|Percuma
+9086fc|Perkongsian dijeda sehingga anda mengesahkan alamat e-mel anda.
+dbf504|Sila sahkan alamat e-mel anda. Perkongsian akan dijeda dalam %d hari jika tidak.
+933999|Hantar pautan sekali lagi
+feb3a3|Nama pengguna Bluesky
+65255b|Kata laluan aplikasi
+63d12d|Gunakan kata laluan aplikasi, bukan kata laluan utama Bluesky anda. Ia hanya boleh digunakan oleh aplikasi seperti ini dan anda boleh memadamnya di Bluesky pada bila-bila masa.
+4adaf4|Bagaimana cara mendapatkan kata laluan aplikasi?
+5c312e|Buka %s (atau Settings > Privacy and security > App passwords di Bluesky).
+9a01be|Klik "Add App Password" dan namakannya SmokyPost.
+61e507|Salin kata laluan yang ditunjukkan Bluesky dan tampal di sini.
+bd4bac|Pelayan Mastodon anda
+9279eb|Alamat pelayan tempat akaun anda berada, contohnya mastodon.social, atau nama penuh anda seperti @nama@mastodon.social. Anda akan meluluskan SmokyPost di pelayan itu.
+f8b4c2|Log masuk berjaya. Sekarang pilih akaun tempat laman ini berkongsi.
+5bb110|Log masuk telah dibatalkan.
+262cb9|Log masuk tidak berjaya. Sila cuba lagi.
+bcbbc8|Baik untuk diketahui:
+914602|SmokyPost berkongsi kiriman baharu secara automatik apabila diterbitkan, termasuk kiriman yang dicipta oleh pemalam lain, pengimport atau REST API. Anda boleh menghidupkan atau mematikan perkongsian automatik bagi setiap platform pada kadnya di bawah atau di Tetapan.
+78e981|Faham
+bae082|Buka tetapan
+8beb61|SmokyPost hampir sedia.
+4f4267|Sambungkan laman ini
+2835b7|Anda tidak dibenarkan melakukan ini.
+811723|Sila masukkan alamat e-mel yang sah.
+4b52c9|Sila masukkan kata laluan anda.
+cacd72|Sila gunakan kata laluan dengan sekurang-kurangnya 8 aksara.
+270228|Sila terima Terma Perkhidmatan dan Dasar Privasi.
+c570e4|Akaun anda sedia dan laman ini telah disambungkan. Kami telah menghantar e-mel kepada anda untuk mengesahkan alamat anda.
+e4912d|Log masuk berjaya. Laman ini telah disambungkan.
+a41cc2|Sila masukkan kunci lesen anda.
+1448bb|Lesen diaktifkan. Laman ini telah disambungkan.
+025e69|Jika akaun wujud untuk alamat ini, kami telah menghantar pautan untuk menetapkan semula kata laluan.
+19d2aa|Sambungan laman ini dengan SmokyPost telah diputuskan.
+ee3077|Sila pilih tarikh yang sah.
+12381e|Tarikh pertama mestilah sebelum tarikh terakhir.
+fd4f8f|%d item dikosongkan daripada sejarah.
+26d353|Tiada apa-apa untuk dikosongkan. Item yang masih dihantar kekal dalam senarai.
+b9a702|Kami telah menghantar pautan pengesahan sekali lagi.
+12bb90|Disambungkan. Sekarang pilih akaun tempat laman ini berkongsi.
+c4effa|Perubahan pelan itu telah tamat tempoh. Sila pilih pelan sekali lagi.
+5e77be|Pelan anda sedang ditukar. Ia mungkin mengambil masa seminit untuk muncul di sini.
+d8d639|Bayaran balik anda telah diminta dan langganan anda dibatalkan. Paddle mengembalikan wang ke kad yang anda gunakan; ia mungkin mengambil masa beberapa hari untuk muncul.
+82bf3a|%1$s kini disambungkan ke %2$s.
+9a7e58|Tetapan disimpan.
+1f2def|E-mel ujian SmokyPost
+2738c4|Ini ialah e-mel ujian daripada SmokyPost. Jika anda dapat membacanya, e-mel daripada SmokyPost sampai kepada anda.
+170c1a|E-mel ujian telah dihantar kepada %s. Semak peti masuk dan folder spam anda.
+15a320|E-mel ujian tidak dapat dihantar: %s Semak pelayan, port dan penyulitan.
+11d6a3|E-mel ujian tidak dapat dihantar. Semak pelayan, port dan penyulitan.
+5677c1|Perkongsian automatik ke %s dihidupkan.
+fa4524|Perkongsian automatik ke %s dimatikan.
+0a2f60|Tidak dikongsi
+498cc4|Kongsi dengan SmokyPost
+90929c|%d item dimasukkan ke baris gilir untuk dikongsi.
+81b7e8|%d item tidak dapat dikongsi; lihat lajur SmokyPost.
+f75f84|Laman ini belum disambungkan ke SmokyPost.
+10112f|Imej untuk dikongsi
+e57b53|Dipilih untuk dikongsi
+85eb5a|Pilih imej lain
+7cd243|Pilih imej
+f6b9f8|Gunakan pilihan automatik
+4c8d06|Imej dalam item ini:
+4f63a3|Gunakan imej ini
+e6fce5|Mengemas kini item ini tidak mengongsinya semula. Klik "Kongsi sekarang" untuk mengongsinya.
+52beb6|Imej pilihan
+860133|Imej pertama dalam kandungan (item ini tiada imej pilihan)
+662aa1|Imej lalai daripada tetapan SmokyPost (item ini tiada imej)
+c28cf8|Instagram memerlukan imej, dan item ini tiada. Tambah imej pilihan atau imej dalam kandungan, jika tidak ia tidak dikongsi ke Instagram.
+1b1025|Kongsi pada (pilihan)
+d9c5f4|Format: %1$s, mengikut waktu laman anda (%2$s). Biarkan kosong untuk berkongsi serta-merta.
+03f222|Ini bukan tarikh dan masa yang sah. Gunakan format YYYY-MM-DD HH:MM, contohnya 2026-12-31 18:30.
+25f734|Jadualkan
+fe3b13|Batalkan perkongsian berjadual
+87b913|Padam kiriman yang dikongsi
+b21c60|Ya, padam
+165825|Simpan item untuk menggunakan perubahan.
+9fb721|Anda tidak dibenarkan berkongsi item ini.
+d0bfeb|Tiada apa-apa untuk dikongsi: pilih sekurang-kurangnya satu platform yang disambungkan.
+9b3811|Menghantar… Anda boleh meninggalkan halaman ini, perkongsian diteruskan di latar belakang.
+6a5c54|Dijadualkan untuk %s. Anda boleh meninggalkan halaman ini.
+97c806|Tiada apa-apa dijadualkan untuk item ini.
+4e96d7|Perkongsian berjadual telah dibatalkan.
+2b0bb4|Tiada apa-apa untuk dibatalkan: ia sudah dihantar.
+c96e4d|Pilih tempat untuk memadam kiriman yang dikongsi. Item itu sendiri kekal di laman anda.
+fe2165|Kiriman di %s tidak boleh dipadam dari sini. Padamkannya sendiri dalam aplikasi.
+0f2121|Anda tidak dibenarkan mengubah item ini.
+605da5|Tiada apa-apa untuk dipadam bagi item ini.
+46dc65|Memadam… Anda boleh meninggalkan halaman ini, ia diteruskan di latar belakang.
+a3787e|Selesai, tetapi ada yang gagal. Lihat di bawah.
+f59405|Selesai.
+eb4da2|Sambungkan %s semula
+97ec08|Sambungan ke %1$s telah tamat tempoh, jadi item baharu tidak dapat dikongsi di situ. Sambungkannya semula: %2$s
+e6a17f|Tidak dapat dikongsi: %s
+4bde81|"%s" tidak dapat dikongsi di semua tempat:
+f7ca6b|Dikongsi: %s
+1c747d|"%s" telah dikongsi:
+89ae90|SmokyPost: had harian dicapai
+8b9f2b|Had harian pelan anda telah dicapai. Item selebihnya dikongsi selepas tengah malam.
+591804|Buka item: %s
+f4f486|Sejarah: %s
+2396c6|Anda menerima e-mel ini kerana pemberitahuan SmokyPost dihidupkan untuk %1$s. Tukar penerimanya, atau matikannya, di sini: %2$s
+50321d|Setiap 5 minit (SmokyPost)
+67cfe6|Tidak dikongsi ke Instagram: Instagram memerlukan imej, dan item ini tiada. Tambah imej pilihan atau imej dalam kandungan.
+398d9f|Tidak dikongsi: memerlukan imej
+e44fa2|Dikongsi (padamkannya sendiri dalam aplikasi)
+a6156e|Dikongsi
+d98139|Gagal: %s
+d7c8c8|Gagal
+a149e8|Dibatalkan
+e3f04d|Membuang…
+93f07b|Dibuang
+1c5338|Tidak dapat dibuang: %s
+d581ce|Tidak dapat dibuang
+6c7650|Menunggu: had harian dicapai, dikongsi selepas tengah malam
+ccef9c|Menunggu: sila sahkan alamat e-mel anda
+a97547|Dijadualkan untuk %s
+923d48|Akan mencuba lagi sebentar
+7b2f31|Dalam baris gilir
+bc1f89|Sambungan telah tamat tempoh. Sambung semula di SmokyPost.
+a608e9|Tiada halaman atau akaun dipilih untuk platform ini.
+347591|Laman ini tidak lagi disambungkan ke SmokyPost.
+ecd22a|Akaun atau lesen SmokyPost anda tidak aktif.
+4b472d|Platform ini tidak termasuk dalam pelan anda.
+852d39|Platform tidak membenarkan kiriman ini. Pastikan anda masih pentadbir halaman dan sambung semula.
+5e0173|Platform menyekat kiriman ini.
+c939dc|Platform menolak kiriman ini sebagai pendua.
+b96b3f|Instagram memerlukan imej. Tambah imej pilihan.
+191240|Platform tidak dapat menggunakan imej ini. Cuba imej JPEG atau PNG yang sekurang-kurangnya 600 piksel lebar.
+28b253|Imej tidak dapat dibaca. Gunakan imej JPEG, PNG atau WebP.
+08c673|Imej terlalu kecil. Gunakan imej yang sekurang-kurangnya 600 piksel lebar.
+e99a00|SmokyPost tidak dapat memuat turun imej dari laman anda.
+7f8957|Imej tidak dapat disediakan.
+7fa12c|Platform tidak tersedia. SmokyPost mencuba beberapa kali.
+bd9611|Platform tidak dapat dihubungi. SmokyPost mencuba beberapa kali.
+582ab1|Instagram tidak menerima imej tepat pada masanya.
+c19c4c|Platform menolak kiriman ini.
+8a0741|Akaun yang menerbitkan kiriman ini tidak lagi disambungkan. Padam kiriman itu sendiri di platform.
+ad0394|Kiriman ini tidak boleh dipadam secara automatik. Padamkannya sendiri di platform.
+72082c|SmokyPost – Perkongsian Sosial Automatik
+6b6724|Kongsi kiriman dan halaman baharu dan lama ke akaun media sosial anda secara automatik. Tidak perlu akaun pembangun atau kunci API.

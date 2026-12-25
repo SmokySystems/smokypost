@@ -1,0 +1,337 @@
+3b6e56|Lidhni faqet tuaja që ta ndani këtë element.
+c27b34|Hap SmokyPost-in
+bc871d|Ende po dërgohet. Shihni skedën Historik pas pak minutash.
+118c47|S’u lidh dot me SmokyPost-in. Ju lutemi, riprovoni pas pak minutash.
+b090f4|Ndaje tani te:
+d5c6d5|Ndaje kur botohet te:
+b82400|duhet rilidhje
+016408|Mesazh vetjak (opsional)
+06651c|Lëreni të zbrazët që të përdoret gjedhja juaj.
+1d6da0|Ndahet te platformat me shenjë kur e botoni.
+5b18fc|U nda automatikisht kur u botua.
+04b478|Ndaje tani
+f4f707|Cilësimet
+e2f974|Blini Pro
+4d01e8|Po dërgohet…
+834915|Po fshihet…
+450ae4|Zgjidhni të paktën një platformë prej ku të fshihet.
+34b1ef|Duhet version më i ri i SmokyPost-it. Ju lutemi, përditësoni shtojcën.
+ed49a3|Platforma
+16d2b3|Historik
+a274f4|Njoftime
+08bd40|Llogaria
+52a76a|Së pari krijoni një llogari falas ose hyni, pastaj blini Pro te skeda Llogari.
+3b6c2b|Kushtet e shërbimit
+fa2ead|Rregullat e privatësisë
+777353|Ndajini postimet dhe faqet tuaja automatikisht te llogaritë tuaja në media shoqërore. Krijoni një llogari falas ose hyni që ta lidhni këtë sajt.
+e05afd|Kur lidheni, ky sajt i dërgon shërbimit SmokyPost (www.smokypost.com) adresën e tij, versionet e WordPress-it dhe PHP-së, gjuhën dhe zonën kohore. Lënda e çdo elementi që ndani dërgohet kur ndahet.
+8ea211|Krijoni një llogari falas
+1e884e|Email
+6c2c15|Fjalëkalim (të paktën 8 shenja)
+9ec73e|I pranoj %1$s dhe %2$s.
+5853d4|Krijo llogari dhe lidhe
+3b2aee|Kam tashmë një llogari
+dc647e|Fjalëkalimi
+ac6560|Hyr dhe lidhe
+422172|Përdor më mirë një kyç licence
+52f88a|Lidhe me kyç licence
+01a569|Harruat fjalëkalimin?
+733ae3|Dërgo lidhje ricaktimi
+0efe04|Lidhni secilën platformë dhe zgjidhni faqen ose llogarinë ku ndan ky sajt.
+43b540|S’përfshihet në planin tuaj.
+4e7193|Përkohësisht jashtë pune. Ju lutemi, riprovoni më vonë.
+b9ba1a|Lidhja ka skaduar. Rilidhuni që të vazhdojë ndarja.
+cf0b67|Rilidhu
+f4ec5f|Ndryshoje
+1063e3|Hiqe
+7dcd97|Jo e lidhur.
+49ab28|Lidhu
+2bf7da|Zgjidhni nga hyrja juaj në Facebook
+6330d1|Poston tekstin tuaj dhe një lidhje te një nga Faqet tuaja në Facebook. Hyni me Facebook.
+e33490|Duhet llogari profesionale Instagram e lidhur me një Faqe Facebook. Hyni me Facebook.
+1abbcd|Poston tekstin tuaj dhe një lidhje te një nga faqet tuaja të shoqërisë në LinkedIn. Hyni me LinkedIn.
+328737|Poston tekstin tuaj, hashtag-ë dhe një kartë lidhjeje me figurën te llogaria juaj Bluesky. Lidheni me emrin tuaj dhe një fjalëkalim aplikacioni.
+9d078b|Poston tekstin tuaj, hashtag-ë dhe një lidhje te llogaria juaj Mastodon në çfarëdo shërbyesi Mastodon. E miratoni SmokyPost-in te shërbyesi juaj.
+b2d2d7|Poston tekstin tuaj dhe një kartë lidhjeje te profili juaj Threads. Hyni me Threads.
+5f2e71|Poston tekstin tuaj, etiketa dhe një kartë lidhjeje me figurën te një nga blogjet tuaja Tumblr. Hyni me Tumblr.
+b4f827|Ndarje automatike:
+521c36|Aktive
+d15305|Joaktive
+8e61d9|Çaktivizoje
+d154a5|Aktivizoje
+647bd1|Elementet e reja ndahen këtu kur botohen.
+7f9833|Ndahet vetëm kur klikoni "Ndaje tani".
+bb7926|Keni hyrë, por llogaritë tuaja s’u shfaqën dot: %s
+f915a9|Riprovoni
+ea4788|Anulo
+0bfd8d|Së pari lidhni llogarinë tuaj.
+f85f84|Së pari hyni që të shihni faqet tuaja.
+f595ba|Për këtë hyrje s’u gjet faqe ose llogari me të drejta postimi.
+19c3d3|Shihni që llogaria juaj Instagram të jetë profesionale dhe e lidhur me një nga Faqet tuaja në Facebook.
+5e5f56|(përmes %s)
+f64a44|Përdore këtë llogari
+6c803a|Mungon një faqe?
+09a44d|Hyni me llogari tjetër
+04d144|Lloje lënde
+725f6c|Vetëm këto lloje ndahen automatikisht dhe kanë kutinë SmokyPost te redaktori.
+6b0402|Ndarje automatike
+280dc2|Ndaji elementet e reja automatikisht kur botohen te:
+b3b6ce|jo e lidhur
+daf9e6|Hiqni shenjën e një platforme që të ndalet ndarja automatike te ajo. Hiquni shenjën të gjithave që ta çaktivizoni ndarjen automatike. Prapë mund ta ndani vetë çdo element me "Ndaje tani" te redaktori ose lista e postimeve, dhe t’i hiqni shenjën një platforme për një element të vetëm te redaktori.
+be518a|Elemente të krijuara automatikisht
+766287|Ndaj edhe elemente të botuara nga shtojca të tjera, importues, REST API ose WP-CLI
+f5c261|Aktive si parazgjedhje. Elementet e krijuara nga kodi (p.sh., një blog automatik ose importues prurjesh) ndahen te platformat më sipër. Çaktivizojeni, nëse doni të ndani vetëm ato që botoni te redaktori.
+1aaf15|Anashkalo elemente të importuara më të vjetra se
+73cddd|orë
+29327b|Fshirja e elementeve
+295b79|Fshiji postimet e ndara kur fshihet elementi
+0d9342|Joaktive si parazgjedhje. Kur e shpini një element te hedhurinat ose e fshini, SmokyPost i heq postimet e tij edhe nga Facebook, LinkedIn, Bluesky, Mastodon, Threads dhe Tumblr. Instagram-i s’lejon që aplikacione të tjera të fshijnë postime, ndaj ato duhen fshirë te aplikacioni Instagram. Rikthimi i një elementi nga hedhurinat s’i sjell mbrapsht postimet shoqërore.
+cb393c|Gjedhe mesazhi
+6c08da|Vendmbajtëse:
+ffe7a1|Lidhja shtohet nga secila platformë si kartë paraparjeje; në Instagram shtohet në fund të tekstit.
+caebe1|Shndërro etiketat e postimit në hashtag-ë për {hashtags}
+f784d5|Figura parazgjedhje
+b89f80|Përdoret kur një element s’ka figurë të zgjedhur dhe as figurë në lëndën e tij. Instagram-i ka përherë nevojë për një figurë.
+777ca2|Më dërgo email kur
+28c682|dështon një ndarje
+ecb9b9|u nda një element
+8daff7|Merrni një email për element. Një ndarje e dështuar njoftohet pasi SmokyPost ka provuar disa herë, dhe i njëjti problem në të njëjtën platformë njoftohet një herë në ditë. Email-i që tregon se një lidhje ka skaduar dërgohet përherë.
+ec7339|Dërgo email-e te
+939f28|Ndajini adresat me presje. Lëreni të zbrazët që të përdoret adresa e përgjegjësit të këtij sajti (%s).
+c2239a|SMTP
+00c7c2|Dërgo email-et e SmokyPost-it përmes një llogarie SMTP
+5efbcc|Përdoreni kur email-et nga sajti juaj s’mbërrijnë. Këtë llogari e përdorin vetëm email-et e SmokyPost-it, email-et e tjerë të sajtit mbeten siç janë. Për SmokyPost-in s’ju duhet shtojcë SMTP më vete.
+bdd48f|Serveri SMTP
+60aaf4|Porta
+d7f261|Enkriptimi
+413acc|TLS (zakonisht porta 587)
+68b181|SSL (zakonisht porta 465)
+151adf|Pa enkriptim
+f6039d|Emri i përdoruesit
+c6e6fb|Fjalëkalimi është vendosur në wp-config.php.
+0b5899|Një fjalëkalim është ruajtur. Lëreni bosh për ta mbajtur.
+d7381f|Hiq fjalëkalimin e ruajtur
+7b710d|Fjalëkalimi ruhet i fshehtëzuar dhe s’shfaqet më kurrë. Për Gmail dhe Outlook përdorni një fjalëkalim aplikacioni.
+491147|Email-i i dërguesit
+7508f2|Shumica e shërbimeve pranojnë vetëm një adresë që i përket llogarisë.
+c3a7ea|Emri i dërguesit
+f5d604|Ruaji ndryshimet
+f970b9|Dërgo një email provë
+81f545|Email-i provë së pari i ruan vlerat më sipër dhe pastaj i përdor.
+ef1486|Ndarjet e %d dite të fundit. ¦ Ndarjet e %d ditëve të fundit.
+447497|Data
+7d74f3|Elementi
+8eea62|Rezultati
+902952|Ende s’është ndarë gjë.
+5da05b|Spastro historikun
+5ca182|Të spastrohet historiku për datat që zgjidhni, apo krejt? Ç’është ndarë tashmë mbetet te llogaritë tuaja shoqërore. Elementet e spastruara s’shfaqen më në këtë listë.
+5da618|Nga
+e12167|Deri
+95b928|Lëreni datën të zbrazët që të fillojë me elementin e parë ose të përfundojë sot.
+17cddf|Spastroji këto data
+808768|Spastro krejt historikun
+03727a|Dita
+7cbb88|Muaji
+537c66|Viti
+0b6cbd|Plani
+a77d15|Kyç licence
+6db829|Ndarë sot
+b362bb|%1$d nga %2$d elemente
+494eb5|Ky sajt
+efb548|Shkëpute këtë sajt
+4fdc17|Të shkëputet ky sajt nga SmokyPost-i? Ndarja ndalet derisa të hyni sërish.
+e54633|Po, shkëpute
+e2e646|Si funksionon Pro
+377a68|Paguani në mënyrë të sigurt përmes Paddle.
+fbc905|Shkarkoni SmokyPost Pro me butonin më poshtë.
+7f189b|Kthehuni te kjo faqe. Shfaqet një buton "Shkarkoni SmokyPost Pro" dhe ju dërgojmë të njëjtën lidhje me email.
+53f719|Instalojeni te Shtojca > Shto të re > Ngarko shtojcë dhe aktivizojeni. Licenca juaj njihet automatikisht, s’ka kyç për të dhënë.
+eb475d|SmokyPost Pro është një shtojcë e dytë që punon bashkë me SmokyPost-in: mbajini të dyja aktive. Zgjat rreth një minutë. Rimbursim i plotë brenda 14 ditësh nga pagesa juaj e parë.
+9fa65e|Pagesës suaj po i duhet më shumë se zakonisht që të shfaqet këtu. Ringarkojeni këtë faqe pas pak minutash. Nëse plani juaj është ende Falas pas një ore, shkruani te info@smokypost.com.
+bec297|Pagesa u mor. Plani juaj do të jetë aktiv pas pak, kjo faqe kontrollon sërish vetë.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s është i instaluar dhe aktiv.
+d25d87|Rregullimet i ka te SmokyPost > Pro, kalendarin te SmokyPost > Kalendar. Përditësohet vetë.
+85e962|SmokyPost Pro është i instaluar, por jo aktiv. Aktivizojeni te faqja Shtojca.
+a3bd33|Hap Shtojcat
+386940|Shkarkoni SmokyPost Pro
+500b65|Lidhja funksionon për një orë. Mund të ktheheni këtu e të merrni një të re kurdo.
+e9f36d|Diç shkoi keq. Ju lutemi, riprovoni.
+6956cc|Plane
+3faa64|Sajte
+a97de4|Elemente në ditë
+360114|Çmimi
+124864|%s në vit
+441f54|Plani i tanishëm
+690969|Kalo në këtë plan
+f68358|Përmirësoje
+5d6316|Pagesat trajtohen në mënyrë të sigurt nga Paddle. Çmimet janë në dollarë amerikanë, taksat shtohen gjatë pagesës atje ku zbatohen.
+be0482|Ndryshimi i planit hyn në fuqi menjëherë. Do ta shihni shumën e saktë dhe do ta ripohoni para se të tarifohet gjë.
+97788c|Administro pajtimin
+ff6ad9|Radha dhe kalendari
+c92778|Rindarje automatike
+5c5dba|Tekst tjetër për secilën platformë
+698b5d|Lidhje për klientët
+1a7066|Anulim dhe rimbursim
+b2c3ec|Rimbursimi është i mundur brenda 14 ditësh nga pagesa juaj e parë. Mund ta ndalni rinovimin kurdo që nga Administro pajtimin.
+b1c55c|Pyetje rreth një pagese? Shkruani te info@smokypost.com.
+a0d458|Mund ta anuloni e të merrni rimbursim të plotë deri më %s.
+361f28|Anulo dhe merr rimbursim
+9b3448|Të anulohet pajtimi juaj dhe të rimbursohet plotësisht? Gjithë ç’keni paguar kthehet te karta me të cilën paguat. S’zbritet gjë për ditët që e përdorët. Plani juaj përfundon menjëherë dhe ky sajt kthehet te Falas.
+1e81d7|Po, anuloje dhe rimburso
+ee6085|Fillestar
+abd900|Pro
+75ec3e|Agjenci
+0222db|Kalo te plani %s
+71d986|Do t’ju tarifohen %1$s sot te karta me të cilën paguat (%2$s).
+a503a7|Do t’ju tarifohen %s sot te karta me të cilën paguat.
+237ece|Rinovimi juaj i ardhshëm mbetet më %s.
+cb540f|Sot s’tarifohet gjë.
+1d46af|Diferenca e çmimit kreditohet te rinovimi juaj i ardhshëm më %s.
+937bcf|Diferenca e çmimit kreditohet te rinovimi juaj i ardhshëm.
+bd4a14|Të vazhdojmë?
+cd1df7|Po, tarifo %s
+6abb41|Po, ndrysho planin
+17129e|Doni të paguani me tjetër kartë? Hapni Administro pajtimin, përditësoni mënyrën e pagesës, pastaj ndryshoni planin sërish.
+d4192d|që mbaron me %s
+d4fbfe|%1$s që mbaron me %2$s
+b24ce0|Falas
+9086fc|Ndarja është pezulluar derisa të ripohoni adresën tuaj email.
+dbf504|Ju lutemi, ripohoni adresën tuaj email. Përndryshe ndarja pezullohet pas %d dite. ¦ Ju lutemi, ripohoni adresën tuaj email. Përndryshe ndarja pezullohet pas %d ditësh.
+933999|Dërgoje lidhjen sërish
+feb3a3|Emri në Bluesky
+65255b|Fjalëkalim aplikacioni
+63d12d|Përdorni një fjalëkalim aplikacioni, jo fjalëkalimin tuaj kryesor të Bluesky-t. Mund të përdoret vetëm nga aplikacione si ky dhe mund ta fshini në Bluesky kurdo.
+4adaf4|Si të marr një fjalëkalim aplikacioni?
+5c312e|Hapni %s (ose Settings > Privacy and security > App passwords në Bluesky).
+9a01be|Klikoni "Add App Password" dhe emërtojeni SmokyPost.
+61e507|Kopjoni fjalëkalimin që shfaq Bluesky dhe ngjiteni këtu.
+bd4bac|Shërbyesi juaj Mastodon
+9279eb|Adresa e shërbyesit ku gjendet llogaria juaj, p.sh. mastodon.social, ose emri juaj i plotë, si @emri@mastodon.social. SmokyPost-in do ta miratoni te ai shërbyes.
+f8b4c2|Hytë. Tani zgjidhni llogarinë ku ndan ky sajt.
+5bb110|Hyrja u anulua.
+262cb9|Hyrja s’funksionoi. Ju lutemi, riprovoni.
+bcbbc8|Mirë të dihet:
+914602|SmokyPost i ndan postimet e reja automatikisht kur botohen, përfshi postime të krijuara nga shtojca të tjera, importues ose REST API. Ndarjen automatike mund ta aktivizoni ose çaktivizoni për secilën platformë te karta e saj më poshtë ose te Rregullimet.
+78e981|E mora vesh
+bae082|Hap rregullimet
+8beb61|SmokyPost është pothuajse gati.
+4f4267|Lidhe këtë sajt
+2835b7|Nuk ju lejohet ta bëni këtë.
+811723|Ju lutemi, jepni një adresë email të vlefshme.
+4b52c9|Ju lutemi, jepni fjalëkalimin tuaj.
+cacd72|Ju lutemi, përdorni një fjalëkalim me të paktën 8 shenja.
+270228|Ju lutemi, pranoni Kushtet e shërbimit dhe Rregullat e privatësisë.
+c570e4|Llogaria juaj është gati dhe ky sajt është lidhur. Ju dërguam një email për të ripohuar adresën tuaj.
+e4912d|Hytë. Ky sajt është lidhur.
+a41cc2|Ju lutemi jepni çelësin e licencës.
+1448bb|Licenca u aktivizua. Ky sajt është lidhur.
+025e69|Nëse ka llogari për këtë adresë, dërguam një lidhje për ricaktimin e fjalëkalimit.
+19d2aa|Ky sajt u shkëput nga SmokyPost-i.
+ee3077|Ju lutemi, zgjidhni data të vlefshme.
+12381e|Data e parë duhet të jetë para datës së fundit.
+fd4f8f|U spastrua %d element nga historiku. ¦ U spastruan %d elemente nga historiku.
+26d353|S’kishte gjë për të spastruar. Elementet që po dërgohen ende mbeten në listë.
+b9a702|E dërguam sërish lidhjen e ripohimit.
+12bb90|U lidh. Tani zgjidhni llogarinë ku ndan ky sajt.
+c4effa|Ai ndryshim plani ka skaduar. Ju lutemi, zgjidheni planin sërish.
+5e77be|Plani juaj po ndryshohet. Mund të duhet një minutë që të shfaqet këtu.
+d8d639|Rimbursimi juaj u kërkua dhe pajtimi juaj u anulua. Paddle i kthen paratë te karta me të cilën paguat; mund të duhen disa ditë që të shfaqen.
+82bf3a|%1$s tani është lidhur me %2$s.
+9a7e58|Cilësimet u ruajtën.
+1f2def|Email provë i SmokyPost-it
+2738c4|Ky është një email provë nga SmokyPost. Nëse mund ta lexoni, email-et nga SmokyPost ju mbërrijnë.
+170c1a|Email-i provë u dërgua te %s. Shihni te të marrët dhe dosja e mesazheve të padëshiruar.
+15a320|Email-i provë s’u dërgua dot: %s Kontrolloni shërbyesin, portën dhe fshehtëzimin.
+11d6a3|Email-i provë s’u dërgua dot. Kontrolloni shërbyesin, portën dhe fshehtëzimin.
+5677c1|Ndarja automatike te %s është aktive.
+fa4524|Ndarja automatike te %s është joaktive.
+0a2f60|Jo e ndarë
+498cc4|Ndaje me SmokyPost
+90929c|%d element u vu në radhë për ndarje. ¦ %d elemente u vunë në radhë për ndarje.
+81b7e8|%d element s’u nda dot; shihni shtyllën SmokyPost. ¦ %d elemente s’u ndanë dot; shihni shtyllën SmokyPost.
+f75f84|Ky sajt s’është lidhur ende me SmokyPost-in.
+10112f|Figura për ndarje
+e57b53|Zgjedhur për ndarje
+85eb5a|Zgjidhni figurë tjetër
+7cd243|Zgjidhni një figurë
+f6b9f8|Përdor zgjedhjen automatike
+4c8d06|Figura në këtë element:
+4f63a3|Përdore këtë figurë
+e6fce5|Përditësimi i këtij elementi s’e ndan sërish. Klikoni "Ndaje tani" që ta ndani.
+52beb6|Figura e zgjedhur
+860133|Figura e parë në lëndë (ky element s’ka figurë të zgjedhur)
+662aa1|Figura parazgjedhje nga rregullimet e SmokyPost-it (ky element s’ka figurë)
+c28cf8|Instagram-i ka nevojë për një figurë dhe ky element s’ka. Shtoni një figurë të zgjedhur ose një figurë te lënda, përndryshe s’ndahet në Instagram.
+1b1025|Ndaje më (opsionale)
+d9c5f4|Formati: %1$s, sipas orës së sajtit tuaj (%2$s). Lëreni të zbrazët që të ndahet menjëherë.
+03f222|Kjo s’është datë dhe orë e vlefshme. Përdorni formatin YYYY-MM-DD HH:MM, p.sh. 2026-12-31 18:30.
+25f734|Planifikoje
+fe3b13|Anuloje ndarjen e planifikuar
+87b913|Fshi postimet e ndara
+b21c60|Po, fshije
+165825|Ruajeni elementin që të zbatohet ndryshimi.
+9fb721|S’keni leje ta ndani këtë element.
+d0bfeb|S’ka gjë për të ndarë: zgjidhni të paktën një platformë të lidhur.
+9b3811|Po dërgohet… Mund të dilni nga kjo faqe, ndarja vazhdon në prapaskenë.
+6a5c54|Planifikuar për më %s. Mund të dilni nga kjo faqe.
+97c806|Për këtë element s’është planifikuar gjë.
+4e96d7|Ndarja e planifikuar u anulua.
+2b0bb4|S’ka gjë për të anuluar: është dërguar tashmë.
+c96e4d|Zgjidhni ku të fshihen postimet e ndara. Vetë elementi mbetet te sajti juaj.
+fe2165|Postimet në %s s’mund të fshihen që këtu. Fshijini vetë te aplikacioni.
+0f2121|S’keni leje ta ndryshoni këtë element.
+605da5|Për këtë element s’ka gjë për të fshirë.
+46dc65|Po fshihet… Mund të dilni nga kjo faqe, vazhdon në prapaskenë.
+a3787e|Përfundoi, por diç dështoi. Shihni më poshtë.
+f59405|U bë.
+eb4da2|Rilidh %s
+97ec08|Lidhja me %1$s ka skaduar, ndaj elementet e reja s’mund të ndahen atje. Rilidheni: %2$s
+e6a17f|S’u nda dot: %s
+4bde81|"%s" s’u nda dot kudo:
+f7ca6b|U nda: %s
+1c747d|"%s" u nda:
+89ae90|SmokyPost: u arrit kufiri ditor
+8b9f2b|U arrit kufiri ditor i planit tuaj. Elementet e mbetura ndahen pas mesnate.
+591804|Hapni elementin: %s
+f4f486|Historik: %s
+2396c6|Këtë email e merrni ngaqë njoftimet e SmokyPost-it janë aktive për %1$s. Ndryshoni kush i merr, ose çaktivizojini, këtu: %2$s
+50321d|Çdo 5 minuta (SmokyPost)
+67cfe6|S’u nda në Instagram: Instagram-i ka nevojë për një figurë dhe ky element s’ka. Shtoni një figurë të zgjedhur ose një figurë te lënda.
+398d9f|S’u nda: duhet një figurë
+e44fa2|U nda (fshijeni vetë te aplikacioni)
+a6156e|U nda
+d98139|Dështoi: %s
+d7c8c8|Dështoi
+a149e8|U anulua
+e3f04d|Po hiqet…
+93f07b|U hoq
+1c5338|S’u hoq dot: %s
+d581ce|S’u hoq dot
+6c7650|Në pritje: u arrit kufiri ditor, ndahet pas mesnate
+ccef9c|Në pritje: ju lutemi, ripohoni adresën tuaj email
+a97547|Planifikuar për më %s
+923d48|Riprovohet së shpejti
+7b2f31|Në radhë
+bc1f89|Lidhja ka skaduar. Rilidhuni te SmokyPost.
+a608e9|Për këtë platformë s’është përzgjedhur faqe ose llogari.
+347591|Ky sajt s’është më i lidhur me SmokyPost-in.
+ecd22a|Llogaria ose licenca juaj SmokyPost s’është aktive.
+4b472d|Kjo platformë s’përfshihet në planin tuaj.
+852d39|Platforma s’e lejoi postimin. Shihni që të jeni ende përgjegjës i faqes dhe rilidhuni.
+5e0173|Platforma e bllokoi këtë postim.
+c939dc|Platforma e hodhi poshtë këtë postim si të përsëritur.
+b96b3f|Instagram-i ka nevojë për një figurë. Shtoni një figurë të zgjedhur.
+191240|Platforma s’e përdori dot figurën. Provoni një figurë JPEG ose PNG me gjerësi të paktën 600 piksel.
+28b253|Figura s’u lexua dot. Përdorni një figurë JPEG, PNG ose WebP.
+08c673|Figura është shumë e vogël. Përdorni një figurë me gjerësi të paktën 600 piksel.
+e99a00|SmokyPost s’e shkarkoi dot figurën nga sajti juaj.
+7f8957|Figura s’u përgatit dot.
+7fa12c|Platforma ishte jashtë pune. SmokyPost provoi disa herë.
+bd9611|S’u lidh dot me platformën. SmokyPost provoi disa herë.
+582ab1|Instagram-i s’e pranoi figurën në kohë.
+c19c4c|Platforma e hodhi poshtë postimin.
+8a0741|Llogaria që e botoi këtë postim s’është më e lidhur. Fshijeni vetë postimin te platforma.
+ad0394|Ky postim s’mund të fshihet automatikisht. Fshijeni vetë te platforma.
+72082c|SmokyPost – Ndarje automatike në rrjete shoqërore
+6b6724|Ndani automatikisht postime dhe faqe të reja e të vjetra te llogaritë tuaja në media shoqërore. S’duhen llogari zhvilluesi ose kyçe API.

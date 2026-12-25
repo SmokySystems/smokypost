@@ -1,0 +1,337 @@
+3b6e56|Povežite svoje stranice da biste podijelili ovu stavku.
+c27b34|Otvori SmokyPost
+bc871d|Još se šalje. Pogledajte karticu Historija za nekoliko minuta.
+118c47|SmokyPost nije dostupan. Pokušajte ponovo za nekoliko minuta.
+b090f4|Podijeli odmah na:
+d5c6d5|Podijeli pri objavi na:
+b82400|potrebno je ponovno povezivanje
+016408|Prilagođena poruka (neobavezno)
+06651c|Ostavite prazno da se koristi vaš predložak.
+1d6da0|Dijeli se na označene platforme kad objavite.
+5b18fc|Automatski podijeljeno pri objavi.
+04b478|Podijeli odmah
+f4f707|Postavke
+e2f974|Kupi Pro
+4d01e8|Slanje…
+834915|Brisanje…
+450ae4|Izaberite najmanje jednu platformu s koje se briše.
+34b1ef|Potrebna je novija verzija SmokyPosta. Ažurirajte dodatak.
+ed49a3|Platforme
+16d2b3|Historija
+a274f4|Obavještenja
+08bd40|Račun
+52a76a|Prvo napravite besplatan račun ili se prijavite, a zatim kupite Pro na kartici Račun.
+3b6c2b|Uslovi korištenja
+fa2ead|Politika privatnosti
+777353|Automatski dijelite svoje objave i stranice na svoje račune na društvenim mrežama. Napravite besplatan račun ili se prijavite da povežete ovu stranicu.
+e05afd|Kad se povežete, ova stranica šalje svoju adresu, verzije WordPressa i PHP-a, jezik i vremensku zonu servisu SmokyPost (www.smokypost.com). Sadržaj svake stavke koju dijelite šalje se pri dijeljenju.
+8ea211|Napravite besplatan račun
+1e884e|E-pošta
+6c2c15|Lozinka (najmanje 8 znakova)
+9ec73e|Prihvatam %1$s i %2$s.
+5853d4|Napravi račun i poveži
+3b2aee|Već imam račun
+dc647e|Lozinka
+ac6560|Prijavi se i poveži
+422172|Koristi licencni ključ umjesto toga
+52f88a|Poveži licencnim ključem
+01a569|Zaboravili ste lozinku?
+733ae3|Pošalji link za novu lozinku
+0efe04|Povežite svaku platformu i izaberite stranicu ili račun na kojem ova stranica dijeli.
+43b540|Nije uključeno u vaš plan.
+4e7193|Privremeno nedostupno. Pokušajte ponovo kasnije.
+b9ba1a|Veza je istekla. Povežite se ponovo da nastavite dijeliti.
+cf0b67|Poveži ponovo
+f4ec5f|Promijeni
+1063e3|Ukloni
+7dcd97|Nije povezano.
+49ab28|Poveži
+2bf7da|Izaberi iz svoje Facebook prijave
+6330d1|Objavljuje vaš tekst i link na jednoj od vaših Facebook stranica. Prijavljujete se preko Facebooka.
+e33490|Potreban je profesionalni Instagram račun povezan s Facebook stranicom. Prijavljujete se preko Facebooka.
+1abbcd|Objavljuje vaš tekst i link na jednoj od vaših LinkedIn stranica kompanije. Prijavljujete se preko LinkedIna.
+328737|Objavljuje vaš tekst, hashtagove i karticu linka sa slikom na vašem Bluesky računu. Povezujete se korisničkim imenom i lozinkom za aplikacije.
+9d078b|Objavljuje vaš tekst, hashtagove i link na vašem Mastodon računu na bilo kojem Mastodon serveru. SmokyPost odobravate na svom serveru.
+b2d2d7|Objavljuje vaš tekst i karticu linka na vašem Threads profilu. Prijavljujete se preko Threadsa.
+5f2e71|Objavljuje vaš tekst, oznake i karticu linka sa slikom na jednom od vaših Tumblr blogova. Prijavljujete se preko Tumblra.
+b4f827|Automatsko dijeljenje:
+521c36|Uključeno
+d15305|Isključeno
+8e61d9|Isključi
+d154a5|Uključi
+647bd1|Nove stavke se ovdje dijele kad se objave.
+7f9833|Dijeli se samo kad kliknete "Podijeli odmah".
+bb7926|Prijavljeni ste, ali vaši računi se nisu mogli prikazati: %s
+f915a9|Pokušaj ponovo
+ea4788|Otkaži
+0bfd8d|Prvo povežite svoj račun.
+f85f84|Prvo se prijavite da vidite svoje stranice.
+f595ba|Za ovu prijavu nije pronađena stranica ni račun s pravom objavljivanja.
+19c3d3|Provjerite da je vaš Instagram račun profesionalan i povezan s jednom od vaših Facebook stranica.
+5e5f56|(preko %s)
+f64a44|Koristi ovaj račun
+6c803a|Nedostaje stranica?
+09a44d|Prijavi se drugim računom
+04d144|Vrste sadržaja
+725f6c|Samo ove vrste se dijele automatski i dobijaju okvir SmokyPost u uređivaču.
+6b0402|Automatsko dijeljenje
+280dc2|Automatski dijeli nove stavke kad se objave na:
+b3b6ce|nije povezano
+daf9e6|Uklonite oznaku s platforme da zaustavite automatsko dijeljenje na njoj. Uklonite sve oznake da isključite automatsko dijeljenje. I dalje možete sami podijeliti svaku stavku pomoću "Podijeli odmah" u uređivaču ili na listi objava, te u uređivaču ukloniti oznaku s platforme za pojedinačnu stavku.
+be518a|Automatski napravljene stavke
+766287|Dijeli i stavke koje objave drugi dodaci, alati za uvoz, REST API ili WP-CLI
+f5c261|Uključeno prema zadanim postavkama. Stavke koje napravi kôd (na primjer autoblog ili uvoz feeda) dijele se na gornje platforme. Isključite ovo ako želite dijeliti samo ono što objavite u uređivaču.
+1aaf15|Preskoči uvezene stavke starije od
+73cddd|sati
+29327b|Brisanje stavki
+295b79|Izbriši podijeljene objave kad se stavka izbriše
+0d9342|Isključeno prema zadanim postavkama. Kad stavku premjestite u smeće ili je izbrišete, SmokyPost uklanja i njene objave s Facebooka, LinkedIna, Blueskyja, Mastodona, Threadsa i Tumblra. Instagram ne dozvoljava drugim aplikacijama brisanje objava, pa se one moraju izbrisati u aplikaciji Instagram. Vraćanje stavke iz smeća ne vraća objave na društvenim mrežama.
+cb393c|Predložak poruke
+6c08da|Oznake:
+ffe7a1|Svaka platforma dodaje link kao karticu s pregledom; na Instagramu se dodaje na kraj teksta.
+caebe1|Pretvori oznake objave u hashtagove za {hashtags}
+f784d5|Zadana slika
+b89f80|Koristi se kad stavka nema istaknutu sliku ni sliku u sadržaju. Instagramu je uvijek potrebna slika.
+777ca2|Pošalji mi e-poštu kad
+28c682|dijeljenje ne uspije
+ecb9b9|je stavka podijeljena
+8daff7|Dobijate jednu e-poruku po stavci. Neuspjelo dijeljenje se javlja nakon što SmokyPost pokuša nekoliko puta, a isti problem na istoj platformi javlja se jednom dnevno. E-poruka da je veza istekla uvijek se šalje.
+ec7339|Šalji e-poštu na
+939f28|Više adresa odvojite zarezima. Ostavite prazno da se koristi adresa administratora ove stranice (%s).
+c2239a|SMTP
+00c7c2|Šalji e-poštu SmokyPosta preko SMTP računa
+5efbcc|Koristite ovo kad e-pošta s vaše stranice ne stiže. Ovaj račun koristi samo e-pošta SmokyPosta, ostala e-pošta vaše stranice ostaje kakva jeste. Za SmokyPost vam ne treba poseban SMTP dodatak.
+bdd48f|SMTP server
+60aaf4|Port
+d7f261|Šifriranje
+413acc|TLS (obično port 587)
+68b181|SSL (obično port 465)
+151adf|Bez šifriranja
+f6039d|Korisničko ime
+c6e6fb|Lozinka je postavljena u wp-config.php.
+0b5899|Lozinka je sačuvana. Ostavite prazno da je zadržite.
+d7381f|Ukloni sačuvanu lozinku
+7b710d|Lozinka se čuva šifrirana i više se ne prikazuje. Za Gmail i Outlook koristite lozinku za aplikacije.
+491147|E-pošta pošiljaoca
+7508f2|Većina provajdera prihvata samo adresu koja pripada računu.
+c3a7ea|Ime pošiljaoca
+f5d604|Sačuvaj promjene
+f970b9|Pošalji probnu e-poruku
+81f545|Probna e-poruka prvo sačuva gornje vrijednosti, a zatim ih koristi.
+ef1486|Dijeljenja u posljednjih %d dan. ¦ Dijeljenja u posljednja %d dana. ¦ Dijeljenja u posljednjih %d dana.
+447497|Datum
+7d74f3|Stavka
+8eea62|Rezultat
+902952|Još ništa nije podijeljeno.
+5da05b|Očisti historiju
+5ca182|Očistiti historiju za datume koje izaberete ili svu? Ono što je već podijeljeno ostaje na vašim društvenim računima. Očišćene stavke se više ne prikazuju na ovoj listi.
+5da618|Od
+e12167|Do
+95b928|Ostavite datum prazan da počnete od prve stavke ili završite danas.
+17cddf|Očisti ove datume
+808768|Očisti svu historiju
+03727a|Dan
+7cbb88|Mjesec
+537c66|Godina
+0b6cbd|Plan
+a77d15|Licencni ključ
+6db829|Podijeljeno danas
+b362bb|%1$d od %2$d stavki
+494eb5|Ova stranica
+efb548|Prekini vezu ove stranice
+4fdc17|Prekinuti vezu ove stranice sa SmokyPostom? Dijeljenje staje dok se ponovo ne prijavite.
+e54633|Da, prekini vezu
+e2e646|Kako funkcioniše Pro
+377a68|Platite sigurno preko Paddlea.
+fbc905|Preuzmite SmokyPost Pro dugmetom ispod.
+7f189b|Vratite se na ovu stranicu. Pojavljuje se dugme "Preuzmi SmokyPost Pro", a isti link vam šaljemo i e-poštom.
+53f719|Instalirajte ga pod Dodaci > Dodaj novi > Otpremi dodatak i aktivirajte ga. Vaša licenca se prepoznaje automatski, ne treba unositi ključ.
+eb475d|SmokyPost Pro je drugi dodatak koji radi zajedno sa SmokyPostom: neka oba ostanu aktivna. Traje oko jednu minutu. Puni povrat novca u roku od 14 dana od prvog plaćanja.
+9fa65e|Vaša uplata se ovdje prikazuje duže nego obično. Ponovo učitajte ovu stranicu za nekoliko minuta. Ako je vaš plan i nakon sat vremena Besplatno, pišite na info@smokypost.com.
+bec297|Uplata je primljena. Vaš plan će uskoro biti aktivan, ova stranica sama ponovo provjerava.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s je instaliran i aktivan.
+d25d87|Njegove postavke su pod SmokyPost > Pro, a kalendar pod SmokyPost > Kalendar. Sam se ažurira.
+85e962|SmokyPost Pro je instaliran, ali nije aktivan. Aktivirajte ga na stranici Dodaci.
+a3bd33|Otvori Dodatke
+386940|Preuzmi SmokyPost Pro
+500b65|Link važi jedan sat. Možete se vratiti ovdje i dobiti novi kad god želite.
+e9f36d|Nešto nije u redu. Pokušajte ponovo.
+6956cc|Planovi
+3faa64|Stranice
+a97de4|Stavki dnevno
+360114|Cijena
+124864|%s godišnje
+441f54|Trenutni plan
+690969|Pređi na ovaj plan
+f68358|Nadogradi
+5d6316|Plaćanja sigurno obrađuje Paddle. Cijene su u američkim dolarima, porezi se dodaju pri plaćanju gdje se primjenjuju.
+be0482|Promjena plana važi odmah. Vidjet ćete tačan iznos i potvrditi ga prije bilo kakve naplate.
+97788c|Upravljaj pretplatom
+ff6ad9|Red čekanja i kalendar
+c92778|Automatsko ponovno dijeljenje
+5c5dba|Različit tekst za svaku platformu
+698b5d|Linkovi za povezivanje klijenata
+1a7066|Otkazivanje i povrat novca
+b2c3ec|Povrat novca je moguć u roku od 14 dana od prvog plaćanja. Obnavljanje možete zaustaviti u bilo kojem trenutku pod Upravljaj pretplatom.
+b1c55c|Pitanja o plaćanju? Pišite na info@smokypost.com.
+a0d458|Možete otkazati i dobiti puni povrat novca do %s.
+361f28|Otkaži i vrati novac
+9b3448|Otkazati pretplatu i dobiti puni povrat novca? Sve što ste platili vraća se na karticu kojom ste platili. Za dane koje ste koristili ništa se ne odbija. Vaš plan odmah prestaje i ova stranica se vraća na Besplatno.
+1e81d7|Da, otkaži i vrati novac
+ee6085|Početni
+abd900|Pro
+75ec3e|Agencija
+0222db|Pređi na plan %s
+71d986|Danas će vam biti naplaćeno %1$s s kartice kojom ste platili (%2$s).
+a503a7|Danas će vam biti naplaćeno %s s kartice kojom ste platili.
+237ece|Vaše sljedeće obnavljanje ostaje %s.
+cb540f|Danas se ništa ne naplaćuje.
+1d46af|Razlika u cijeni obračunava se pri sljedećem obnavljanju %s.
+937bcf|Razlika u cijeni obračunava se pri sljedećem obnavljanju.
+bd4a14|Da nastavimo?
+cd1df7|Da, naplati %s
+6abb41|Da, promijeni plan
+17129e|Želite platiti drugom karticom? Otvorite Upravljaj pretplatom, ažurirajte način plaćanja, pa ponovo promijenite plan.
+d4192d|koja završava na %s
+d4fbfe|%1$s koja završava na %2$s
+b24ce0|Besplatno
+9086fc|Dijeljenje je pauzirano dok ne potvrdite svoju adresu e-pošte.
+dbf504|Potvrdite svoju adresu e-pošte. U suprotnom se dijeljenje pauzira za %d dan. ¦ Potvrdite svoju adresu e-pošte. U suprotnom se dijeljenje pauzira za %d dana. ¦ Potvrdite svoju adresu e-pošte. U suprotnom se dijeljenje pauzira za %d dana.
+933999|Pošalji link ponovo
+feb3a3|Bluesky korisničko ime
+65255b|Lozinka za aplikacije
+63d12d|Koristite lozinku za aplikacije, a ne svoju glavnu Bluesky lozinku. Mogu je koristiti samo aplikacije poput ove i možete je izbrisati na Blueskyju u bilo kojem trenutku.
+4adaf4|Kako da dobijem lozinku za aplikacije?
+5c312e|Otvorite %s (ili Settings > Privacy and security > App passwords na Blueskyju).
+9a01be|Kliknite "Add App Password" i nazovite je SmokyPost.
+61e507|Kopirajte lozinku koju Bluesky prikaže i zalijepite je ovdje.
+bd4bac|Vaš Mastodon server
+9279eb|Adresa servera na kojem je vaš račun, na primjer mastodon.social, ili vaše puno ime poput @ime@mastodon.social. SmokyPost ćete odobriti na tom serveru.
+f8b4c2|Prijavljeni ste. Sada izaberite račun na kojem ova stranica dijeli.
+5bb110|Prijava je otkazana.
+262cb9|Prijava nije uspjela. Pokušajte ponovo.
+bcbbc8|Dobro je znati:
+914602|SmokyPost automatski dijeli nove objave kad se objave, uključujući i one koje naprave drugi dodaci, alati za uvoz ili REST API. Automatsko dijeljenje možete uključiti ili isključiti za svaku platformu na njenoj kartici ispod ili u Postavkama.
+78e981|Razumijem
+bae082|Otvori postavke
+8beb61|SmokyPost je skoro spreman.
+4f4267|Poveži ovu stranicu
+2835b7|Nije vam dozvoljeno da ovo uradite.
+811723|Unesite važeću adresu e-pošte.
+4b52c9|Unesite svoju lozinku.
+cacd72|Koristite lozinku od najmanje 8 znakova.
+270228|Prihvatite Uslove korištenja i Politiku privatnosti.
+c570e4|Vaš račun je spreman i ova stranica je povezana. Poslali smo vam e-poruku da potvrdite svoju adresu.
+e4912d|Prijavljeni ste. Ova stranica je povezana.
+a41cc2|Unesite svoj licencni ključ.
+1448bb|Licenca je aktivirana. Ova stranica je povezana.
+025e69|Ako za ovu adresu postoji račun, poslali smo link za novu lozinku.
+19d2aa|Veza ove stranice sa SmokyPostom je prekinuta.
+ee3077|Izaberite važeće datume.
+12381e|Prvi datum mora biti prije posljednjeg datuma.
+fd4f8f|Iz historije je očišćena %d stavka. ¦ Iz historije su očišćene %d stavke. ¦ Iz historije je očišćeno %d stavki.
+26d353|Nije bilo ničega za čišćenje. Stavke koje se još šalju ostaju na listi.
+b9a702|Ponovo smo poslali link za potvrdu.
+12bb90|Povezano. Sada izaberite račun na kojem ova stranica dijeli.
+c4effa|Ta promjena plana je istekla. Ponovo izaberite plan.
+5e77be|Vaš plan se mijenja. Može potrajati minutu dok se ovdje prikaže.
+d8d639|Povrat novca je zatražen i vaša pretplata je otkazana. Paddle vraća novac na karticu kojom ste platili; može potrajati nekoliko dana dok se prikaže.
+82bf3a|%1$s je sada povezan s računom %2$s.
+9a7e58|Postavke su sačuvane.
+1f2def|Probna e-poruka SmokyPosta
+2738c4|Ovo je probna e-poruka od SmokyPosta. Ako je možete pročitati, e-pošta od SmokyPosta stiže do vas.
+170c1a|Probna e-poruka je poslana na %s. Provjerite prijemno sanduče i folder s neželjenom poštom.
+15a320|Probna e-poruka nije mogla biti poslana: %s Provjerite server, port i šifriranje.
+11d6a3|Probna e-poruka nije mogla biti poslana. Provjerite server, port i šifriranje.
+5677c1|Automatsko dijeljenje na %s je uključeno.
+fa4524|Automatsko dijeljenje na %s je isključeno.
+0a2f60|Nije podijeljeno
+498cc4|Podijeli putem SmokyPosta
+90929c|%d stavka je stavljena u red za dijeljenje. ¦ %d stavke su stavljene u red za dijeljenje. ¦ %d stavki je stavljeno u red za dijeljenje.
+81b7e8|%d stavka nije mogla biti podijeljena; pogledajte kolonu SmokyPost. ¦ %d stavke nisu mogle biti podijeljene; pogledajte kolonu SmokyPost. ¦ %d stavki nije moglo biti podijeljeno; pogledajte kolonu SmokyPost.
+f75f84|Ova stranica još nije povezana sa SmokyPostom.
+10112f|Slika za dijeljenje
+e57b53|Izabrano za dijeljenje
+85eb5a|Izaberi drugu sliku
+7cd243|Izaberi sliku
+f6b9f8|Koristi automatski izbor
+4c8d06|Slike u ovoj stavci:
+4f63a3|Koristi ovu sliku
+e6fce5|Ažuriranje ove stavke ne dijeli je ponovo. Kliknite "Podijeli odmah" da je podijelite.
+52beb6|Istaknuta slika
+860133|Prva slika u sadržaju (ova stavka nema istaknutu sliku)
+662aa1|Zadana slika iz postavki SmokyPosta (ova stavka nema sliku)
+c28cf8|Instagramu je potrebna slika, a ova stavka je nema. Dodajte istaknutu sliku ili sliku u sadržaj, inače se ne dijeli na Instagramu.
+1b1025|Podijeli u (neobavezno)
+d9c5f4|Format: %1$s, prema vremenu vaše stranice (%2$s). Ostavite prazno da se podijeli odmah.
+03f222|Ovo nije važeći datum i vrijeme. Koristite format YYYY-MM-DD HH:MM, na primjer 2026-12-31 18:30.
+25f734|Zakaži
+fe3b13|Otkaži zakazano dijeljenje
+87b913|Izbriši podijeljene objave
+b21c60|Da, obriši
+165825|Sačuvajte stavku da se promjena primijeni.
+9fb721|Nemate dozvolu da dijelite ovu stavku.
+d0bfeb|Nema ničega za dijeljenje: izaberite najmanje jednu povezanu platformu.
+9b3811|Slanje… Možete napustiti ovu stranicu, dijeljenje se nastavlja u pozadini.
+6a5c54|Zakazano za %s. Možete napustiti ovu stranicu.
+97c806|Za ovu stavku ništa nije zakazano.
+4e96d7|Zakazano dijeljenje je otkazano.
+2b0bb4|Nema ničega za otkazivanje: već je poslano.
+c96e4d|Izaberite gdje da se izbrišu podijeljene objave. Sama stavka ostaje na vašoj stranici.
+fe2165|Objave na %s ne mogu se izbrisati odavde. Izbrišite ih sami u aplikaciji.
+0f2121|Nemate dozvolu da mijenjate ovu stavku.
+605da5|Za ovu stavku nema ničega za brisanje.
+46dc65|Brisanje… Možete napustiti ovu stranicu, nastavlja se u pozadini.
+a3787e|Završeno, ali nešto nije uspjelo. Pogledajte ispod.
+f59405|Gotovo.
+eb4da2|Ponovo poveži %s
+97ec08|Veza s platformom %1$s je istekla, pa se nove stavke ne mogu dijeliti na njoj. Povežite je ponovo: %2$s
+e6a17f|Nije moguće podijeliti: %s
+4bde81|"%s" nije moglo biti podijeljeno svuda:
+f7ca6b|Podijeljeno: %s
+1c747d|"%s" je podijeljeno:
+89ae90|SmokyPost: dostignut je dnevni limit
+8b9f2b|Dnevni limit vašeg plana je dostignut. Preostale stavke se dijele nakon ponoći.
+591804|Otvori stavku: %s
+f4f486|Historija: %s
+2396c6|Ovu e-poruku dobijate jer su obavještenja SmokyPosta uključena za %1$s. Ovdje promijenite ko ih dobija ili ih isključite: %2$s
+50321d|Svakih 5 minuta (SmokyPost)
+67cfe6|Nije podijeljeno na Instagramu: Instagramu je potrebna slika, a ova stavka je nema. Dodajte istaknutu sliku ili sliku u sadržaj.
+398d9f|Nije podijeljeno: potrebna je slika
+e44fa2|Podijeljeno (izbrišite sami u aplikaciji)
+a6156e|Podijeljeno
+d98139|Neuspjelo: %s
+d7c8c8|Neuspjelo
+a149e8|Otkazano
+e3f04d|Uklanjanje…
+93f07b|Uklonjeno
+1c5338|Nije moguće ukloniti: %s
+d581ce|Nije moguće ukloniti
+6c7650|Čeka: dnevni limit je dostignut, dijeli se nakon ponoći
+ccef9c|Čeka: potvrdite svoju adresu e-pošte
+a97547|Zakazano za %s
+923d48|Uskoro novi pokušaj
+7b2f31|U redu čekanja
+bc1f89|Veza je istekla. Povežite se ponovo u SmokyPostu.
+a608e9|Za ovu platformu nije izabrana stranica ni račun.
+347591|Ova stranica više nije povezana sa SmokyPostom.
+ecd22a|Vaš SmokyPost račun ili licenca nije aktivna.
+4b472d|Ova platforma nije uključena u vaš plan.
+852d39|Platforma nije dozvolila objavu. Provjerite da ste još administrator stranice i povežite se ponovo.
+5e0173|Platforma je blokirala ovu objavu.
+c939dc|Platforma je odbila ovu objavu kao duplikat.
+b96b3f|Instagramu je potrebna slika. Dodajte istaknutu sliku.
+191240|Platforma nije mogla koristiti sliku. Pokušajte s JPEG ili PNG slikom širokom najmanje 600 piksela.
+28b253|Slika se nije mogla pročitati. Koristite JPEG, PNG ili WebP sliku.
+08c673|Slika je premala. Koristite sliku široku najmanje 600 piksela.
+e99a00|SmokyPost nije mogao preuzeti sliku s vaše stranice.
+7f8957|Slika se nije mogla pripremiti.
+7fa12c|Platforma nije bila dostupna. SmokyPost je pokušao nekoliko puta.
+bd9611|Nije bilo moguće doći do platforme. SmokyPost je pokušao nekoliko puta.
+582ab1|Instagram nije prihvatio sliku na vrijeme.
+c19c4c|Platforma je odbila objavu.
+8a0741|Račun koji je objavio ovu objavu više nije povezan. Sami izbrišite objavu na platformi.
+ad0394|Ova objava se ne može izbrisati automatski. Izbrišite je sami na platformi.
+72082c|SmokyPost – Automatsko dijeljenje na društvenim mrežama
+6b6724|Automatski dijelite nove i stare objave i stranice na svoje račune na društvenim mrežama. Nisu potrebni razvojni računi ni API ključevi.

@@ -1,0 +1,337 @@
+3b6e56|Bu elementi paylaşmaq üçün səhifələrinizi qoşun.
+c27b34|SmokyPost-u aç
+bc871d|Hələ göndərilir. Bir neçə dəqiqədən sonra Tarixçə tabına baxın.
+118c47|SmokyPost ilə əlaqə qurulmadı. Bir neçə dəqiqədən sonra yenidən cəhd edin.
+b090f4|İndi burada paylaş:
+d5c6d5|Dərc olunanda burada paylaş:
+b82400|yenidən qoşulma lazımdır
+016408|Fərdi mesaj (istəyə bağlı)
+06651c|Şablonunuzdan istifadə etmək üçün boş saxlayın.
+1d6da0|Dərc etdiyiniz zaman işarələnmiş platformalarda paylaşılır.
+5b18fc|Dərc olunanda avtomatik paylaşıldı.
+04b478|İndi paylaş
+f4f707|Ayarlar
+e2f974|Pro al
+4d01e8|Göndərilir…
+834915|Silinir…
+450ae4|Silmək üçün ən azı bir platforma seçin.
+34b1ef|SmokyPost-un daha yeni versiyası lazımdır. Plagini yeniləyin.
+ed49a3|Platformalar
+16d2b3|Tarixçə
+a274f4|Bildirişlər
+08bd40|Hesab
+52a76a|Əvvəlcə pulsuz hesab yaradın və ya daxil olun, sonra Hesab tabında Pro alın.
+3b6c2b|İstifadə şərtləri
+fa2ead|Məxfilik siyasəti
+777353|Yazı və səhifələrinizi sosial media hesablarınızda avtomatik paylaşın. Bu saytı qoşmaq üçün pulsuz hesab yaradın və ya daxil olun.
+e05afd|Qoşulduqda bu sayt öz ünvanını, WordPress və PHP versiyalarını, dilini və saat qurşağını SmokyPost xidmətinə (www.smokypost.com) göndərir. Paylaşdığınız hər elementin məzmunu paylaşılan zaman göndərilir.
+8ea211|Pulsuz hesab yarat
+1e884e|E-poçt
+6c2c15|Parol (ən azı 8 simvol)
+9ec73e|%1$s və %2$s sənədlərini qəbul edirəm.
+5853d4|Hesab yarat və qoş
+3b2aee|Artıq hesabım var
+dc647e|Parol
+ac6560|Daxil ol və qoş
+422172|Bunun əvəzinə lisenziya açarından istifadə et
+52f88a|Lisenziya açarı ilə qoş
+01a569|Parolunuzu unutmusunuz?
+733ae3|Sıfırlama keçidini göndər
+0efe04|Hər platformanı qoşun və bu saytın paylaşacağı səhifəni və ya hesabı seçin.
+43b540|Planınıza daxil deyil.
+4e7193|Müvəqqəti əlçatan deyil. Daha sonra yenidən cəhd edin.
+b9ba1a|Qoşulmanın vaxtı bitib. Paylaşmağa davam etmək üçün yenidən qoşun.
+cf0b67|Yenidən qoş
+f4ec5f|Dəyiş
+1063e3|Sil
+7dcd97|Qoşulmayıb.
+49ab28|Qoş
+2bf7da|Facebook girişinizdən seçin
+6330d1|Mətninizi və keçidi Facebook səhifələrinizdən birində dərc edir. Facebook ilə daxil olursunuz.
+e33490|Facebook səhifəsinə bağlı peşəkar Instagram hesabı lazımdır. Facebook ilə daxil olursunuz.
+1abbcd|Mətninizi və keçidi LinkedIn şirkət səhifələrinizdən birində dərc edir. LinkedIn ilə daxil olursunuz.
+328737|Mətninizi, heşteqləri və şəkilli keçid kartını Bluesky hesabınızda dərc edir. İstifadəçi adınız və tətbiq parolu ilə qoşulursunuz.
+9d078b|Mətninizi, heşteqləri və keçidi istənilən Mastodon serverindəki hesabınızda dərc edir. SmokyPost-a öz serverinizdə icazə verirsiniz.
+b2d2d7|Mətninizi və keçid kartını Threads profilinizdə dərc edir. Threads ilə daxil olursunuz.
+5f2e71|Mətninizi, teqləri və şəkilli keçid kartını Tumblr bloqlarınızdan birində dərc edir. Tumblr ilə daxil olursunuz.
+b4f827|Avtomatik paylaşma:
+521c36|Açıq
+d15305|Bağlı
+8e61d9|Söndür
+d154a5|Yandır
+647bd1|Yeni elementlər dərc olunanda burada paylaşılır.
+7f9833|Yalnız "İndi paylaş" düyməsini kliklədikdə paylaşılır.
+bb7926|Daxil olmusunuz, amma hesablarınızın siyahısı alınmadı: %s
+f915a9|Yenidən cəhd et
+ea4788|Ləğv et
+0bfd8d|Əvvəlcə hesabınızı qoşun.
+f85f84|Səhifələrinizi görmək üçün əvvəlcə daxil olun.
+f595ba|Bu giriş üçün paylaşma hüququ olan səhifə və ya hesab tapılmadı.
+19c3d3|Instagram hesabınızın peşəkar hesab olduğunu və Facebook səhifələrinizdən birinə bağlı olduğunu yoxlayın.
+5e5f56|(%s vasitəsilə)
+f64a44|Bu hesabdan istifadə et
+6c803a|Səhifə çatışmır?
+09a44d|Başqa hesabla daxil ol
+04d144|Məzmun növləri
+725f6c|Yalnız bu növlər avtomatik paylaşılır və redaktorda SmokyPost qutusunu alır.
+6b0402|Avtomatik paylaşma
+280dc2|Yeni elementlər dərc olunanda burada avtomatik paylaş:
+b3b6ce|qoşulmayıb
+daf9e6|Platformada avtomatik paylaşmanı dayandırmaq üçün onun işarəsini götürün. Avtomatik paylaşmanı söndürmək üçün hamısının işarəsini götürün. Yenə də redaktorda və ya yazı siyahısında "İndi paylaş" ilə istənilən elementi özünüz paylaşa, redaktorda ayrıca element üçün platformanın işarəsini götürə bilərsiniz.
+be518a|Avtomatik yaradılan elementlər
+766287|Digər plaginlərin, idxal alətlərinin, REST API və ya WP-CLI-nin dərc etdiyi elementləri də paylaş
+f5c261|Standart olaraq açıqdır. Kodla yaradılan elementlər (məsələn, avtobloq və ya lent idxalı) yuxarıdakı platformalarda paylaşılır. Yalnız redaktorda dərc etdiklərinizi paylaşmaq istəyirsinizsə, bunu söndürün.
+1aaf15|Bundan köhnə idxal elementlərini ötür
+73cddd|saat
+29327b|Elementlərin silinməsi
+295b79|Element silinəndə paylaşılmış yazıları da sil
+0d9342|Standart olaraq bağlıdır. Elementi zibil qutusuna atdıqda və ya sildikdə SmokyPost onun yazılarını Facebook, LinkedIn, Bluesky, Mastodon, Threads və Tumblr-dan da silir. Instagram digər tətbiqlərin yazı silməsinə icazə vermir, ona görə onları Instagram tətbiqində silmək lazımdır. Elementi zibil qutusundan bərpa etmək sosial yazıları geri qaytarmır.
+cb393c|Mesaj şablonu
+6c08da|Əvəzedicilər:
+ffe7a1|Keçidi hər platforma önizləmə kartı kimi əlavə edir; Instagram-da o, mətnin sonuna əlavə olunur.
+caebe1|{hashtags} üçün yazı etiketlərini heşteqlərə çevir
+f784d5|Standart şəkil
+b89f80|Elementin seçilmiş şəkli və məzmununda şəkil olmadıqda istifadə olunur. Instagram üçün həmişə şəkil lazımdır.
+777ca2|Mənə e-poçt göndər:
+28c682|paylaşma uğursuz olanda
+ecb9b9|element paylaşılanda
+8daff7|Hər element üçün bir e-məktub alırsınız. Uğursuz paylaşma SmokyPost bir neçə dəfə cəhd etdikdən sonra bildirilir, eyni platformadakı eyni problem gündə bir dəfə bildirilir. Qoşulmanın vaxtının bitməsi barədə e-məktub həmişə göndərilir.
+ec7339|E-məktubların göndəriləcəyi ünvanlar
+939f28|Bir neçə ünvanı vergüllə ayırın. Bu saytın administrator ünvanından (%s) istifadə etmək üçün boş saxlayın.
+c2239a|SMTP
+00c7c2|SmokyPost e-məktublarını SMTP hesabı ilə göndər
+5efbcc|Saytınızın e-məktubları çatmadıqda bundan istifadə edin. Bu hesabdan yalnız SmokyPost-un e-məktubları istifadə edir, saytınızın digər e-məktubları olduğu kimi qalır. SmokyPost üçün ayrıca SMTP plagini lazım deyil.
+bdd48f|SMTP serveri
+60aaf4|Port
+d7f261|Şifrələmə
+413acc|TLS (adətən port 587)
+68b181|SSL (adətən port 465)
+151adf|Şifrələmə yoxdur
+f6039d|İstifadəçi adı
+c6e6fb|Parol wp-config.php faylında təyin edilib.
+0b5899|Parol saxlanılıb. Dəyişməmək üçün boş saxlayın.
+d7381f|Saxlanmış parolu sil
+7b710d|Parol şifrələnmiş şəkildə saxlanılır və bir daha göstərilmir. Gmail və Outlook üçün tətbiq parolundan istifadə edin.
+491147|Göndərən e-poçtu
+7508f2|Provayderlərin çoxu yalnız hesaba aid ünvanı qəbul edir.
+c3a7ea|Göndərən adı
+f5d604|Dəyişiklikləri saxla
+f970b9|Test e-məktubu göndər
+81f545|Test e-məktubu əvvəlcə yuxarıdakı dəyərləri saxlayır, sonra onlardan istifadə edir.
+ef1486|Son %d günün paylaşmaları. ¦ Son %d günün paylaşmaları.
+447497|Tarix
+7d74f3|Element
+8eea62|Nəticə
+902952|Hələ heç nə paylaşılmayıb.
+5da05b|Tarixçəni təmizlə
+5ca182|Seçdiyiniz tarixlərin, yoxsa bütün tarixçə təmizlənsin? Artıq paylaşılanlar sosial hesablarınızda qalır. Təmizlənmiş elementlər bu siyahıda daha görünmür.
+5da618|Başlanğıc
+e12167|Son
+95b928|İlk elementdən başlamaq və ya bu gün bitirmək üçün tarixi boş saxlayın.
+17cddf|Bu tarixləri təmizlə
+808768|Bütün tarixçəni təmizlə
+03727a|Gün
+7cbb88|Ay
+537c66|İl
+0b6cbd|Plan
+a77d15|Lisenziya açarı
+6db829|Bu gün paylaşılıb
+b362bb|%2$d elementdən %1$d
+494eb5|Bu sayt
+efb548|Bu saytı ayır
+4fdc17|Bu sayt SmokyPost-dan ayrılsın? Yenidən daxil olana qədər paylaşma dayanır.
+e54633|Bəli, ayır
+e2e646|Pro necə işləyir
+377a68|Paddle vasitəsilə təhlükəsiz ödəyin.
+fbc905|Aşağıdakı düymə ilə SmokyPost Pro-nu endirin.
+7f189b|Bu səhifəyə qayıdın. "SmokyPost Pro-nu endir" düyməsi görünür və eyni keçidi sizə e-poçtla da göndəririk.
+53f719|Onu Plaginlər > Yeni əlavə et > Plagin yüklə bölməsində quraşdırın və aktivləşdirin. Lisenziyanız avtomatik tanınır, açar daxil etmək lazım deyil.
+eb475d|SmokyPost Pro SmokyPost ilə birlikdə işləyən ikinci plagindir: hər ikisini aktiv saxlayın. Bu, təxminən bir dəqiqə çəkir. İlk ödənişdən sonra 14 gün ərzində tam geri ödəmə.
+9fa65e|Ödənişinizin burada görünməsi adi haldan uzun çəkir. Bir neçə dəqiqədən sonra bu səhifəni yeniləyin. Bir saatdan sonra planınız hələ də Pulsuz olarsa, info@smokypost.com ünvanına yazın.
+bec297|Ödəniş alındı. Planınız bir azdan aktiv olacaq, bu səhifə özü yenidən yoxlayır.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s quraşdırılıb və aktivdir.
+d25d87|Ayarları SmokyPost > Pro, təqvimi SmokyPost > Təqvim altındadır. Özü yenilənir.
+85e962|SmokyPost Pro quraşdırılıb, amma aktiv deyil. Onu Plaginlər səhifəsində aktivləşdirin.
+a3bd33|Plaginləri aç
+386940|SmokyPost Pro-nu endir
+500b65|Keçid bir saat işləyir. İstənilən vaxt buraya qayıdıb yenisini ala bilərsiniz.
+e9f36d|Nəsə səhv getdi. Yenidən cəhd edin.
+6956cc|Planlar
+3faa64|Saytlar
+a97de4|Gündəlik element sayı
+360114|Qiymət
+124864|İldə %s
+441f54|Cari plan
+690969|Bu plana keç
+f68358|Yüksəlt
+5d6316|Ödənişlər Paddle tərəfindən təhlükəsiz aparılır. Qiymətlər ABŞ dolları ilədir, tətbiq olunan yerlərdə vergilər ödəniş zamanı əlavə olunur.
+be0482|Plan dəyişikliyi dərhal tətbiq olunur. Hər hansı məbləğ tutulmazdan əvvəl dəqiq məbləği görüb təsdiqləyəcəksiniz.
+97788c|Abunəliyi idarə et
+ff6ad9|Növbə və təqvim
+c92778|Avtomatik təkrar paylaşma
+5c5dba|Hər platforma üçün fərqli mətn
+698b5d|Müştərilər üçün qoşulma keçidləri
+1a7066|Ləğv və geri ödəmə
+b2c3ec|Geri ödəmə ilk ödənişdən sonra 14 gün ərzində mümkündür. Yenilənməni istənilən vaxt Abunəliyi idarə et bölməsindən dayandıra bilərsiniz.
+b1c55c|Ödənişlə bağlı sualınız var? info@smokypost.com ünvanına yazın.
+a0d458|%s tarixinə qədər ləğv edib tam geri ödəmə ala bilərsiniz.
+361f28|Ləğv et və pulu geri al
+9b3448|Abunəliyiniz ləğv edilsin və pul tam qaytarılsın? Ödədiyiniz bütün məbləğ ödəniş etdiyiniz karta qaytarılır. İstifadə etdiyiniz günlər üçün heç nə tutulmur. Planınız dərhal bitir və bu sayt Pulsuz plana qayıdır.
+1e81d7|Bəli, ləğv et və pulu qaytar
+ee6085|Başlanğıc
+abd900|Pro
+75ec3e|Agentlik
+0222db|%s planına keç
+71d986|Bu gün ödəniş etdiyiniz kartdan (%2$s) %1$s tutulacaq.
+a503a7|Bu gün ödəniş etdiyiniz kartdan %s tutulacaq.
+237ece|Növbəti yenilənmə tarixi dəyişmir: %s.
+cb540f|Bu gün heç nə tutulmur.
+1d46af|Qiymət fərqi növbəti yenilənmədə (%s) nəzərə alınır.
+937bcf|Qiymət fərqi növbəti yenilənmədə nəzərə alınır.
+bd4a14|Davam edək?
+cd1df7|Bəli, %s tutulsun
+6abb41|Bəli, planı dəyiş
+17129e|Başqa kartla ödəmək istəyirsiniz? Abunəliyi idarə et bölməsini açın, ödəniş üsulunuzu yeniləyin, sonra planı yenidən dəyişin.
+d4192d|sonu %s
+d4fbfe|%1$s, sonu %2$s
+b24ce0|Pulsuz
+9086fc|E-poçt ünvanınızı təsdiqləyənə qədər paylaşma dayandırılıb.
+dbf504|E-poçt ünvanınızı təsdiqləyin. Təsdiqləməsəniz, %d gün sonra paylaşma dayanacaq. ¦ E-poçt ünvanınızı təsdiqləyin. Təsdiqləməsəniz, %d gün sonra paylaşma dayanacaq.
+933999|Keçidi yenidən göndər
+feb3a3|Bluesky istifadəçi adı
+65255b|Tətbiq parolu
+63d12d|Əsas Bluesky parolunuzdan deyil, tətbiq parolundan istifadə edin. Ondan yalnız bu kimi tətbiqlər istifadə edə bilər və onu istənilən vaxt Bluesky-da silə bilərsiniz.
+4adaf4|Tətbiq parolunu necə ala bilərəm?
+5c312e|%s ünvanını açın (və ya Bluesky-da Settings > Privacy and security > App passwords).
+9a01be|"Add App Password" düyməsini klikləyin və adını SmokyPost qoyun.
+61e507|Bluesky-ın göstərdiyi parolu kopyalayıb buraya yapışdırın.
+bd4bac|Mastodon serveriniz
+9279eb|Hesabınızın olduğu serverin ünvanı, məsələn mastodon.social, və ya @ad@mastodon.social kimi tam adınız. SmokyPost-a həmin serverdə icazə verəcəksiniz.
+f8b4c2|Daxil oldunuz. İndi bu saytın paylaşacağı hesabı seçin.
+5bb110|Giriş ləğv edildi.
+262cb9|Giriş alınmadı. Yenidən cəhd edin.
+bcbbc8|Bilmək yaxşıdır:
+914602|SmokyPost yeni yazıları dərc olunanda avtomatik paylaşır, digər plaginlərin, idxal alətlərinin və ya REST API-nin yaratdığı yazılar da daxil olmaqla. Hər platforma üçün avtomatik paylaşmanı aşağıdakı kartında və ya Ayarlar bölməsində yandırıb söndürə bilərsiniz.
+78e981|Aydındır
+bae082|Ayarları aç
+8beb61|SmokyPost demək olar ki, hazırdır.
+4f4267|Bu saytı qoş
+2835b7|Bunu etməyə icazəniz yoxdur.
+811723|Düzgün e-poçt ünvanı daxil edin.
+4b52c9|Parolunuzu daxil edin.
+cacd72|Ən azı 8 simvoldan ibarət paroldan istifadə edin.
+270228|İstifadə şərtlərini və Məxfilik siyasətini qəbul edin.
+c570e4|Hesabınız hazırdır və bu sayt qoşulub. Ünvanınızı təsdiqləmək üçün sizə e-məktub göndərdik.
+e4912d|Daxil oldunuz. Bu sayt qoşulub.
+a41cc2|Zəhmət olmasa lisenziya açarınızı daxil edin.
+1448bb|Lisenziya aktivləşdirildi. Bu sayt qoşulub.
+025e69|Bu ünvan üçün hesab varsa, parolu sıfırlamaq üçün keçid göndərdik.
+19d2aa|Bu sayt SmokyPost-dan ayrıldı.
+ee3077|Düzgün tarixlər seçin.
+12381e|Birinci tarix sonuncu tarixdən əvvəl olmalıdır.
+fd4f8f|Tarixçədən %d element təmizləndi. ¦ Tarixçədən %d element təmizləndi.
+26d353|Təmizləniləcək heç nə yox idi. Hələ göndərilən elementlər siyahıda qalır.
+b9a702|Təsdiq keçidini yenidən göndərdik.
+12bb90|Qoşuldu. İndi bu saytın paylaşacağı hesabı seçin.
+c4effa|Bu plan dəyişikliyinin vaxtı bitib. Planı yenidən seçin.
+5e77be|Planınız dəyişdirilir. Burada görünməsi bir dəqiqə çəkə bilər.
+d8d639|Geri ödəmə tələb edildi və abunəliyiniz ləğv olundu. Paddle pulu ödəniş etdiyiniz karta qaytarır; görünməsi bir neçə gün çəkə bilər.
+82bf3a|%1$s indi %2$s ilə qoşulub.
+9a7e58|Ayarlar saxlanıldı.
+1f2def|SmokyPost test e-məktubu
+2738c4|Bu, SmokyPost-un test e-məktubudur. Bunu oxuya bilirsinizsə, SmokyPost-un e-məktubları sizə çatır.
+170c1a|Test e-məktubu %s ünvanına göndərildi. Gələnlər və spam qovluqlarını yoxlayın.
+15a320|Test e-məktubu göndərilmədi: %s Serveri, portu və şifrələməni yoxlayın.
+11d6a3|Test e-məktubu göndərilmədi. Serveri, portu və şifrələməni yoxlayın.
+5677c1|%s üçün avtomatik paylaşma açıqdır.
+fa4524|%s üçün avtomatik paylaşma bağlıdır.
+0a2f60|Paylaşılmayıb
+498cc4|SmokyPost ilə paylaş
+90929c|%d element paylaşma növbəsinə qoyuldu. ¦ %d element paylaşma növbəsinə qoyuldu.
+81b7e8|%d element paylaşıla bilmədi; SmokyPost sütununa baxın. ¦ %d element paylaşıla bilmədi; SmokyPost sütununa baxın.
+f75f84|Bu sayt hələ SmokyPost-a qoşulmayıb.
+10112f|Paylaşılacaq şəkil
+e57b53|Paylaşma üçün seçilib
+85eb5a|Başqa şəkil seçin
+7cd243|Şəkil seçin
+f6b9f8|Avtomatik seçimdən istifadə et
+4c8d06|Bu elementdəki şəkillər:
+4f63a3|Bu şəkildən istifadə et
+e6fce5|Bu elementi yeniləmək onu yenidən paylaşmır. Paylaşmaq üçün "İndi paylaş" düyməsini klikləyin.
+52beb6|Seçilmiş şəkil
+860133|Məzmundakı ilk şəkil (bu elementin seçilmiş şəkli yoxdur)
+662aa1|SmokyPost ayarlarındakı standart şəkil (bu elementin şəkli yoxdur)
+c28cf8|Instagram üçün şəkil lazımdır, bu elementdə isə yoxdur. Seçilmiş şəkil və ya məzmuna şəkil əlavə edin, əks halda o, Instagram-da paylaşılmır.
+1b1025|Paylaşma vaxtı (istəyə bağlı)
+d9c5f4|Format: %1$s, saytınızın vaxtı ilə (%2$s). Dərhal paylaşmaq üçün boş saxlayın.
+03f222|Bu, düzgün tarix və vaxt deyil. YYYY-MM-DD HH:MM formatından istifadə edin, məsələn 2026-12-31 18:30.
+25f734|Planla
+fe3b13|Planlanmış paylaşmanı ləğv et
+87b913|Paylaşılmış yazıları sil
+b21c60|Bəli, sil
+165825|Dəyişikliyi tətbiq etmək üçün elementi saxlayın.
+9fb721|Bu elementi paylaşmağa icazəniz yoxdur.
+d0bfeb|Paylaşılacaq heç nə yoxdur: ən azı bir qoşulmuş platforma seçin.
+9b3811|Göndərilir… Bu səhifədən çıxa bilərsiniz, paylaşma arxa planda davam edir.
+6a5c54|%s üçün planlanıb. Bu səhifədən çıxa bilərsiniz.
+97c806|Bu element üçün heç nə planlanmayıb.
+4e96d7|Planlanmış paylaşma ləğv edildi.
+2b0bb4|Ləğv ediləcək heç nə yoxdur: artıq göndərilib.
+c96e4d|Paylaşılmış yazıların harada silinəcəyini seçin. Elementin özü saytınızda qalır.
+fe2165|%s yazıları buradan silinə bilməz. Onları tətbiqdə özünüz silin.
+0f2121|Bu elementi dəyişməyə icazəniz yoxdur.
+605da5|Bu element üçün silinəcək heç nə yoxdur.
+46dc65|Silinir… Bu səhifədən çıxa bilərsiniz, proses arxa planda davam edir.
+a3787e|Bitdi, amma nəsə uğursuz oldu. Aşağıya baxın.
+f59405|Hazırdır.
+eb4da2|%s platformasını yenidən qoş
+97ec08|%1$s qoşulmasının vaxtı bitib, ona görə yeni elementlər orada paylaşıla bilmir. Yenidən qoşun: %2$s
+e6a17f|Paylaşıla bilmədi: %s
+4bde81|"%s" hər yerdə paylaşıla bilmədi:
+f7ca6b|Paylaşıldı: %s
+1c747d|"%s" paylaşıldı:
+89ae90|SmokyPost: gündəlik limit doldu
+8b9f2b|Planınızın gündəlik limiti dolub. Qalan elementlər gecə yarısından sonra paylaşılır.
+591804|Elementi aç: %s
+f4f486|Tarixçə: %s
+2396c6|Bu e-məktubu %1$s üçün SmokyPost bildirişləri açıq olduğuna görə alırsınız. Onları kimin alacağını burada dəyişin və ya söndürün: %2$s
+50321d|Hər 5 dəqiqədən bir (SmokyPost)
+67cfe6|Instagram-da paylaşılmadı: Instagram üçün şəkil lazımdır, bu elementdə isə yoxdur. Seçilmiş şəkil və ya məzmuna şəkil əlavə edin.
+398d9f|Paylaşılmadı: şəkil lazımdır
+e44fa2|Paylaşıldı (tətbiqdə özünüz silin)
+a6156e|Paylaşıldı
+d98139|Uğursuz: %s
+d7c8c8|Uğursuz
+a149e8|Ləğv edildi
+e3f04d|Silinir…
+93f07b|Silindi
+1c5338|Silinə bilmədi: %s
+d581ce|Silinə bilmədi
+6c7650|Gözləyir: gündəlik limit dolub, gecə yarısından sonra paylaşılır
+ccef9c|Gözləyir: e-poçt ünvanınızı təsdiqləyin
+a97547|%s üçün planlanıb
+923d48|Tezliklə yenidən cəhd ediləcək
+7b2f31|Növbədədir
+bc1f89|Qoşulmanın vaxtı bitib. SmokyPost-da yenidən qoşun.
+a608e9|Bu platforma üçün səhifə və ya hesab seçilməyib.
+347591|Bu sayt artıq SmokyPost-a qoşulu deyil.
+ecd22a|SmokyPost hesabınız və ya lisenziyanız aktiv deyil.
+4b472d|Bu platforma planınıza daxil deyil.
+852d39|Platforma yazıya icazə vermədi. Hələ də səhifənin administratoru olduğunuzu yoxlayın və yenidən qoşun.
+5e0173|Platforma bu yazını blokladı.
+c939dc|Platforma bu yazını təkrar olduğu üçün rədd etdi.
+b96b3f|Instagram üçün şəkil lazımdır. Seçilmiş şəkil əlavə edin.
+191240|Platforma şəkildən istifadə edə bilmədi. Ən azı 600 piksel enində JPEG və ya PNG şəkli sınayın.
+28b253|Şəkil oxuna bilmədi. JPEG, PNG və ya WebP şəklindən istifadə edin.
+08c673|Şəkil çox kiçikdir. Ən azı 600 piksel enində şəkildən istifadə edin.
+e99a00|SmokyPost şəkli saytınızdan endirə bilmədi.
+7f8957|Şəkil hazırlana bilmədi.
+7fa12c|Platforma əlçatan deyildi. SmokyPost bir neçə dəfə cəhd etdi.
+bd9611|Platforma ilə əlaqə qurulmadı. SmokyPost bir neçə dəfə cəhd etdi.
+582ab1|Instagram şəkli vaxtında qəbul etmədi.
+c19c4c|Platforma yazını rədd etdi.
+8a0741|Bu yazını dərc edən hesab artıq qoşulu deyil. Yazını platformada özünüz silin.
+ad0394|Bu yazı avtomatik silinə bilməz. Onu platformada özünüz silin.
+72082c|SmokyPost – Sosial avtomatik paylaşma
+6b6724|Yeni və köhnə yazı və səhifələri sosial media hesablarınızda avtomatik paylaşın. Tərtibatçı hesabı və ya API açarı lazım deyil.

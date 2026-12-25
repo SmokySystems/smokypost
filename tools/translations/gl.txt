@@ -1,0 +1,337 @@
+3b6e56|Conecta as túas páxinas para compartir este elemento.
+c27b34|Abrir SmokyPost
+bc871d|Aínda se está enviando. Consulta a pestana Historial dentro duns minutos.
+118c47|Non se puido conectar con SmokyPost. Téntao de novo dentro duns minutos.
+b090f4|Compartir agora en:
+d5c6d5|Compartir ao publicar en:
+b82400|cómpre reconectar
+016408|Mensaxe personalizada (opcional)
+06651c|Déixao baleiro para usar o teu modelo.
+1d6da0|Compártese nas plataformas marcadas ao publicar.
+5b18fc|Compartiuse automaticamente ao publicarse.
+04b478|Compartir agora
+f4f707|Axustes
+e2f974|Mercar Pro
+4d01e8|Enviando…
+834915|Eliminando…
+450ae4|Escolle polo menos unha plataforma da que eliminar.
+34b1ef|Cómpre unha versión máis nova de SmokyPost. Actualiza o plugin.
+ed49a3|Plataformas
+16d2b3|Historial
+a274f4|Notificacións
+08bd40|Conta
+52a76a|Primeiro crea unha conta gratuíta ou inicia sesión e despois merca Pro na pestana Conta.
+3b6c2b|Condicións do servizo
+fa2ead|Política de privacidade
+777353|Comparte as túas entradas e páxinas nas túas contas de redes sociais automaticamente. Crea unha conta gratuíta ou inicia sesión para conectar este sitio.
+e05afd|Ao conectar, este sitio envía o seu enderezo, as versións de WordPress e PHP, o idioma e o fuso horario ao servizo SmokyPost (www.smokypost.com). O contido de cada elemento que compartes envíase ao compartilo.
+8ea211|Crear unha conta gratuíta
+1e884e|Correo electrónico
+6c2c15|Contrasinal (polo menos 8 caracteres)
+9ec73e|Acepto as %1$s e a %2$s.
+5853d4|Crear conta e conectar
+3b2aee|Xa teño unha conta
+dc647e|Contrasinal
+ac6560|Iniciar sesión e conectar
+422172|Usar unha clave de licenza
+52f88a|Conectar coa clave de licenza
+01a569|Esqueciches o contrasinal?
+733ae3|Enviar ligazón de restablecemento
+0efe04|Conecta cada plataforma e escolle a páxina ou conta na que comparte este sitio.
+43b540|Non incluído no teu plan.
+4e7193|Non dispoñible temporalmente. Téntao de novo máis tarde.
+b9ba1a|A conexión caducou. Conecta de novo para seguir compartindo.
+cf0b67|Conectar de novo
+f4ec5f|Cambiar
+1063e3|Quitar
+7dcd97|Non conectado.
+49ab28|Conectar
+2bf7da|Escoller desde o teu acceso de Facebook
+6330d1|Publica o teu texto e unha ligazón nunha das túas páxinas de Facebook. Inicias sesión con Facebook.
+e33490|Necesita unha conta profesional de Instagram vinculada a unha páxina de Facebook. Inicias sesión con Facebook.
+1abbcd|Publica o teu texto e unha ligazón nunha das túas páxinas de empresa de LinkedIn. Inicias sesión con LinkedIn.
+328737|Publica o teu texto, os cancelos e unha tarxeta de ligazón coa imaxe na túa conta de Bluesky. Conéctaste co teu alcume e un contrasinal de aplicación.
+9d078b|Publica o teu texto, os cancelos e unha ligazón na túa conta de Mastodon en calquera servidor Mastodon. Autorizas SmokyPost no teu propio servidor.
+b2d2d7|Publica o teu texto e unha tarxeta de ligazón no teu perfil de Threads. Inicias sesión con Threads.
+5f2e71|Publica o teu texto, as etiquetas e unha tarxeta de ligazón coa imaxe nun dos teus blogs de Tumblr. Inicias sesión con Tumblr.
+b4f827|Compartición automática:
+521c36|Activada
+d15305|Desactivada
+8e61d9|Desactivar
+d154a5|Activar
+647bd1|Os elementos novos compártense aquí ao publicarse.
+7f9833|Só se comparte cando premes en "Compartir agora".
+bb7926|Iniciaches sesión, pero non se puideron listar as túas contas: %s
+f915a9|Tentar de novo
+ea4788|Cancelar
+0bfd8d|Conecta primeiro a túa conta.
+f85f84|Inicia sesión primeiro para ver as túas páxinas.
+f595ba|Non se atopou ningunha páxina nin conta con permisos de publicación para este acceso.
+19c3d3|Comproba que a túa conta de Instagram é profesional e está vinculada a unha das túas páxinas de Facebook.
+5e5f56|(a través de %s)
+f64a44|Usar esta conta
+6c803a|Falta algunha páxina?
+09a44d|Iniciar sesión con outra conta
+04d144|Tipos de contido
+725f6c|Só estes tipos se comparten automaticamente e teñen a caixa de SmokyPost no editor.
+6b0402|Compartición automática
+280dc2|Compartir os elementos novos automaticamente ao publicarse en:
+b3b6ce|non conectado
+daf9e6|Desmarca unha plataforma para deter a compartición automática nela. Desmárcaas todas para desactivar a compartición automática. Poderás seguir compartindo calquera elemento con "Compartir agora" no editor ou na lista de entradas, e desmarcar unha plataforma para un só elemento no editor.
+be518a|Elementos creados automaticamente
+766287|Compartir tamén os elementos publicados por outros plugins, importadores, a REST API ou WP-CLI
+f5c261|Activado por defecto. Os elementos creados por código (por exemplo un autoblog ou un importador de fontes) compártense nas plataformas de arriba. Desactívao se só queres compartir o que publicas no editor.
+1aaf15|Omitir os elementos importados con máis de
+73cddd|horas
+29327b|Eliminación de elementos
+295b79|Eliminar as publicacións compartidas cando se elimine o elemento
+0d9342|Desactivado por defecto. Cando moves un elemento ao lixo ou o eliminas, SmokyPost tamén quita as súas publicacións de Facebook, LinkedIn, Bluesky, Mastodon, Threads e Tumblr. Instagram non permite que outras aplicacións eliminen publicacións, así que hai que eliminalas na aplicación de Instagram. Restaurar un elemento do lixo non recupera as publicacións sociais.
+cb393c|Modelo de mensaxe
+6c08da|Marcadores:
+ffe7a1|Cada plataforma engade a ligazón como tarxeta de vista previa; en Instagram engádese ao final do texto.
+caebe1|Converter as etiquetas da entrada en cancelos para {hashtags}
+f784d5|Imaxe por defecto
+b89f80|Úsase cando un elemento non ten imaxe destacada nin imaxes no contido. Instagram sempre necesita unha imaxe.
+777ca2|Enviarme un correo cando
+28c682|falle unha compartición
+ecb9b9|se comparta un elemento
+8daff7|Recibes un correo por elemento. Un fallo notifícase despois de que SmokyPost o tentase varias veces, e o mesmo problema na mesma plataforma notifícase unha vez ao día. O correo de que unha conexión caducou envíase sempre.
+ec7339|Enviar os correos a
+939f28|Separa varios enderezos con comas. Déixao baleiro para usar o enderezo do administrador deste sitio (%s).
+c2239a|SMTP
+00c7c2|Enviar os correos de SmokyPost mediante unha conta SMTP
+5efbcc|Úsao cando os correos do teu sitio non cheguen. Só os correos de SmokyPost usan esta conta, os demais correos do sitio quedan como están. Non precisas un plugin SMTP á parte para SmokyPost.
+bdd48f|Servidor SMTP
+60aaf4|Porto
+d7f261|Cifrado
+413acc|TLS (normalmente porto 587)
+68b181|SSL (normalmente porto 465)
+151adf|Sen cifrado
+f6039d|Nome de usuario
+c6e6fb|O contrasinal está definido en wp-config.php.
+0b5899|Hai un contrasinal gardado. Déixao baleiro para conservalo.
+d7381f|Eliminar o contrasinal gardado
+7b710d|O contrasinal gárdase cifrado e non se volve mostrar. Para Gmail e Outlook usa un contrasinal de aplicación.
+491147|Correo do remitente
+7508f2|A maioría dos provedores só aceptan un enderezo que pertenza á conta.
+c3a7ea|Nome do remitente
+f5d604|Gardar os cambios
+f970b9|Enviar un correo de proba
+81f545|O correo de proba garda primeiro os valores de arriba e despois úsaos.
+ef1486|Comparticións do último %d día. ¦ Comparticións dos últimos %d días.
+447497|Data
+7d74f3|Elemento
+8eea62|Resultado
+902952|Aínda non se compartiu nada.
+5da05b|Limpar o historial
+5ca182|Limpar o historial das datas que escollas ou todo? O que xa se compartiu queda nas túas contas sociais. Os elementos limpados deixan de aparecer nesta lista.
+5da618|Desde
+e12167|Ata
+95b928|Deixa a data baleira para comezar no primeiro elemento ou rematar hoxe.
+17cddf|Limpar estas datas
+808768|Limpar todo o historial
+03727a|Día
+7cbb88|Mes
+537c66|Ano
+0b6cbd|Plan
+a77d15|Clave de licenza
+6db829|Compartido hoxe
+b362bb|%1$d de %2$d elementos
+494eb5|Este sitio
+efb548|Desconectar este sitio
+4fdc17|Desconectar este sitio de SmokyPost? A compartición detense ata que inicies sesión de novo.
+e54633|Si, desconectar
+e2e646|Como funciona Pro
+377a68|Paga de forma segura a través de Paddle.
+fbc905|Descarga SmokyPost Pro co botón de abaixo.
+7f189b|Volve a esta páxina. Aparece un botón "Descargar SmokyPost Pro" e enviámosche a mesma ligazón por correo.
+53f719|Instálao en Plugins > Engadir novo > Subir plugin e actívao. A túa licenza recoñécese automaticamente, non hai que introducir ningunha clave.
+eb475d|SmokyPost Pro é un segundo plugin que funciona xunto con SmokyPost: mantén os dous activos. Leva un minuto aproximadamente. Reembolso completo nos 14 días seguintes ao primeiro pagamento.
+9fa65e|O teu pagamento tarda máis do habitual en aparecer aquí. Recarga esta páxina dentro duns minutos. Se despois dunha hora o teu plan segue sendo Gratuíto, escribe a info@smokypost.com.
+bec297|Pagamento recibido. O teu plan estará activo nun momento, esta páxina volve comprobalo por si soa.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s está instalado e activo.
+d25d87|Os seus axustes están en SmokyPost > Pro e o calendario en SmokyPost > Calendario. Actualízase por si só.
+85e962|SmokyPost Pro está instalado pero non activo. Actívao na páxina Plugins.
+a3bd33|Abrir Plugins
+386940|Descargar SmokyPost Pro
+500b65|A ligazón funciona durante unha hora. Podes volver aquí e obter unha nova cando queiras.
+e9f36d|Algo saíu mal. Téntao de novo.
+6956cc|Plans
+3faa64|Sitios
+a97de4|Elementos por día
+360114|Prezo
+124864|%s ao ano
+441f54|Plan actual
+690969|Cambiar a este plan
+f68358|Mellorar
+5d6316|Paddle xestiona os pagamentos de forma segura. Os prezos están en dólares estadounidenses; os impostos engádense ao pagar onde corresponda.
+be0482|O cambio de plan aplícase de inmediato. Verás o importe exacto e confirmaralo antes de que se cobre nada.
+97788c|Xestionar a subscrición
+ff6ad9|Cola e calendario
+c92778|Volver compartir automaticamente
+5c5dba|Texto diferente para cada plataforma
+698b5d|Ligazóns de conexión para clientes
+1a7066|Cancelación e reembolso
+b2c3ec|Os reembolsos están dispoñibles nos 14 días seguintes ao primeiro pagamento. Podes deter a renovación en calquera momento desde Xestionar a subscrición.
+b1c55c|Preguntas sobre un pagamento? Escribe a info@smokypost.com.
+a0d458|Podes cancelar e obter un reembolso completo ata o %s.
+361f28|Cancelar e obter o reembolso
+9b3448|Cancelar a subscrición e obter un reembolso completo? Todo o que pagaches devólvese á tarxeta coa que pagaches. Non se desconta nada polos días que a usaches. O teu plan remata de inmediato e este sitio volve ao plan Gratuíto.
+1e81d7|Si, cancelar e reembolsar
+ee6085|Inicial
+abd900|Pro
+75ec3e|Axencia
+0222db|Cambiar ao plan %s
+71d986|Hoxe cobraránseche %1$s na tarxeta coa que pagaches (%2$s).
+a503a7|Hoxe cobraránseche %s na tarxeta coa que pagaches.
+237ece|A túa próxima renovación segue sendo o %s.
+cb540f|Hoxe non se cobra nada.
+1d46af|A diferenza de prezo abónase na próxima renovación, o %s.
+937bcf|A diferenza de prezo abónase na próxima renovación.
+bd4a14|Continuamos?
+cd1df7|Si, cobrar %s
+6abb41|Si, cambiar de plan
+17129e|Queres pagar con outra tarxeta? Abre Xestionar a subscrición, actualiza o método de pagamento e cambia de plan de novo.
+d4192d|rematada en %s
+d4fbfe|%1$s rematada en %2$s
+b24ce0|Gratuíto
+9086fc|A compartición está en pausa ata que confirmes o teu enderezo de correo.
+dbf504|Confirma o teu enderezo de correo. Se non, a compartición detense en %d día. ¦ Confirma o teu enderezo de correo. Se non, a compartición detense en %d días.
+933999|Enviar a ligazón de novo
+feb3a3|Alcume de Bluesky
+65255b|Contrasinal de aplicación
+63d12d|Usa un contrasinal de aplicación, non o teu contrasinal principal de Bluesky. Só o poden usar aplicacións coma esta e podes eliminalo en Bluesky en calquera momento.
+4adaf4|Como consigo un contrasinal de aplicación?
+5c312e|Abre %s (ou Settings > Privacy and security > App passwords en Bluesky).
+9a01be|Preme en "Add App Password" e chámalle SmokyPost.
+61e507|Copia o contrasinal que mostra Bluesky e pégao aquí.
+bd4bac|O teu servidor de Mastodon
+9279eb|O enderezo do servidor no que está a túa conta, por exemplo mastodon.social, ou o teu nome completo como @nome@mastodon.social. Autorizarás SmokyPost nese servidor.
+f8b4c2|Sesión iniciada. Agora escolle a conta na que comparte este sitio.
+5bb110|Cancelouse o inicio de sesión.
+262cb9|O inicio de sesión non funcionou. Téntao de novo.
+bcbbc8|Bo de saber:
+914602|SmokyPost comparte as entradas novas automaticamente ao publicarse, incluídas as creadas por outros plugins, importadores ou a REST API. Podes activar ou desactivar a compartición automática de cada plataforma na súa tarxeta de abaixo ou en Axustes.
+78e981|Entendido
+bae082|Abrir os axustes
+8beb61|SmokyPost está case listo.
+4f4267|Conectar este sitio
+2835b7|Non tes permiso para facer isto.
+811723|Introduce un enderezo de correo válido.
+4b52c9|Introduce o teu contrasinal.
+cacd72|Usa un contrasinal de polo menos 8 caracteres.
+270228|Acepta as Condicións do servizo e a Política de privacidade.
+c570e4|A túa conta está lista e este sitio está conectado. Enviámosche un correo para confirmar o teu enderezo.
+e4912d|Sesión iniciada. Este sitio está conectado.
+a41cc2|Introduce a túa clave de licenza.
+1448bb|Licenza activada. Este sitio está conectado.
+025e69|Se existe unha conta para este enderezo, enviamos unha ligazón para restablecer o contrasinal.
+19d2aa|Este sitio está desconectado de SmokyPost.
+ee3077|Escolle datas válidas.
+12381e|A primeira data debe ser anterior á última.
+fd4f8f|Limpouse %d elemento do historial. ¦ Limpáronse %d elementos do historial.
+26d353|Non había nada que limpar. Os elementos que aínda se están enviando quedan na lista.
+b9a702|Enviamos de novo a ligazón de confirmación.
+12bb90|Conectado. Agora escolle a conta na que comparte este sitio.
+c4effa|Ese cambio de plan caducou. Escolle o plan de novo.
+5e77be|O teu plan estase cambiando. Pode tardar un minuto en verse aquí.
+d8d639|Solicitouse o reembolso e cancelouse a túa subscrición. Paddle devolve o diñeiro á tarxeta coa que pagaches; pode tardar uns días en verse.
+82bf3a|%1$s está conectado agora con %2$s.
+9a7e58|Axustes gardados.
+1f2def|Correo de proba de SmokyPost
+2738c4|Este é un correo de proba de SmokyPost. Se podes lelo, os correos de SmokyPost cheganche.
+170c1a|Enviouse o correo de proba a %s. Mira na caixa de entrada e no cartafol de spam.
+15a320|Non se puido enviar o correo de proba: %s Comproba o servidor, o porto e o cifrado.
+11d6a3|Non se puido enviar o correo de proba. Comproba o servidor, o porto e o cifrado.
+5677c1|A compartición automática en %s está activada.
+fa4524|A compartición automática en %s está desactivada.
+0a2f60|Sen compartir
+498cc4|Compartir con SmokyPost
+90929c|%d elemento na cola para compartir. ¦ %d elementos na cola para compartir.
+81b7e8|Non se puido compartir %d elemento; mira a columna SmokyPost. ¦ Non se puideron compartir %d elementos; mira a columna SmokyPost.
+f75f84|Este sitio aínda non está conectado a SmokyPost.
+10112f|Imaxe para compartir
+e57b53|Escollida para compartir
+85eb5a|Escoller outra imaxe
+7cd243|Escoller unha imaxe
+f6b9f8|Usar a elección automática
+4c8d06|Imaxes deste elemento:
+4f63a3|Usar esta imaxe
+e6fce5|Actualizar este elemento non o comparte de novo. Preme en "Compartir agora" para compartilo.
+52beb6|Imaxe destacada
+860133|Primeira imaxe do contido (este elemento non ten imaxe destacada)
+662aa1|Imaxe por defecto dos axustes de SmokyPost (este elemento non ten imaxe)
+c28cf8|Instagram necesita unha imaxe e este elemento non ten ningunha. Engade unha imaxe destacada ou unha imaxe no contido; se non, non se comparte en Instagram.
+1b1025|Compartir o (opcional)
+d9c5f4|Formato: %1$s, na hora do teu sitio (%2$s). Déixao baleiro para compartir de inmediato.
+03f222|Esta non é unha data e hora válida. Usa o formato YYYY-MM-DD HH:MM, por exemplo 2026-12-31 18:30.
+25f734|Programar
+fe3b13|Cancelar a compartición programada
+87b913|Eliminar as publicacións compartidas
+b21c60|Si, eliminar
+165825|Garda o elemento para aplicar o cambio.
+9fb721|Non tes permiso para compartir este elemento.
+d0bfeb|Non hai nada que compartir: escolle polo menos unha plataforma conectada.
+9b3811|Enviando… Podes saír desta páxina, a compartición continúa en segundo plano.
+6a5c54|Programado para o %s. Podes saír desta páxina.
+97c806|Non hai nada programado para este elemento.
+4e96d7|Cancelouse a compartición programada.
+2b0bb4|Nada que cancelar: xa se enviou.
+c96e4d|Escolle onde eliminar as publicacións compartidas. O elemento en si queda no teu sitio.
+fe2165|As publicacións en %s non se poden eliminar desde aquí. Elimínaas ti na aplicación.
+0f2121|Non tes permiso para cambiar este elemento.
+605da5|Non hai nada que eliminar neste elemento.
+46dc65|Eliminando… Podes saír desta páxina, continúa en segundo plano.
+a3787e|Rematou, pero algo fallou. Mira abaixo.
+f59405|Feito.
+eb4da2|Conectar %s de novo
+97ec08|A conexión con %1$s caducou, polo que non se poden compartir alí elementos novos. Conéctaa de novo: %2$s
+e6a17f|Non se puido compartir: %s
+4bde81|"%s" non se puido compartir en todos os sitios:
+f7ca6b|Compartido: %s
+1c747d|"%s" compartiuse:
+89ae90|SmokyPost: acadouse o límite diario
+8b9f2b|Acadouse o límite diario do teu plan. Os elementos restantes compártense despois da medianoite.
+591804|Abrir o elemento: %s
+f4f486|Historial: %s
+2396c6|Recibes este correo porque as notificacións de SmokyPost están activadas para %1$s. Cambia quen as recibe, ou desactívaas, aquí: %2$s
+50321d|Cada 5 minutos (SmokyPost)
+67cfe6|Non se compartiu en Instagram: Instagram necesita unha imaxe e este elemento non ten ningunha. Engade unha imaxe destacada ou unha imaxe no contido.
+398d9f|Non se compartiu: necesita unha imaxe
+e44fa2|Compartido (elimínao ti na aplicación)
+a6156e|Compartido
+d98139|Fallou: %s
+d7c8c8|Fallou
+a149e8|Cancelado
+e3f04d|Quitando…
+93f07b|Quitado
+1c5338|Non se puido quitar: %s
+d581ce|Non se puido quitar
+6c7650|En espera: límite diario acadado, compártese despois da medianoite
+ccef9c|En espera: confirma o teu enderezo de correo
+a97547|Programado para o %s
+923d48|Tentarase de novo en breve
+7b2f31|Na cola
+bc1f89|A conexión caducou. Conecta de novo en SmokyPost.
+a608e9|Non hai ningunha páxina nin conta seleccionada para esta plataforma.
+347591|Este sitio xa non está conectado a SmokyPost.
+ecd22a|A túa conta ou licenza de SmokyPost non está activa.
+4b472d|Esta plataforma non está incluída no teu plan.
+852d39|A plataforma non permitiu a publicación. Comproba que segues sendo administrador da páxina e conecta de novo.
+5e0173|A plataforma bloqueou esta publicación.
+c939dc|A plataforma rexeitou esta publicación por estar duplicada.
+b96b3f|Instagram necesita unha imaxe. Engade unha imaxe destacada.
+191240|A plataforma non puido usar a imaxe. Proba cunha imaxe JPEG ou PNG de polo menos 600 píxeles de largura.
+28b253|Non se puido ler a imaxe. Usa unha imaxe JPEG, PNG ou WebP.
+08c673|A imaxe é demasiado pequena. Usa unha imaxe de polo menos 600 píxeles de largura.
+e99a00|SmokyPost non puido descargar a imaxe do teu sitio.
+7f8957|Non se puido preparar a imaxe.
+7fa12c|A plataforma non estaba dispoñible. SmokyPost tentouno varias veces.
+bd9611|Non se puido conectar coa plataforma. SmokyPost tentouno varias veces.
+582ab1|Instagram non aceptou a imaxe a tempo.
+c19c4c|A plataforma rexeitou a publicación.
+8a0741|A conta que fixo esta publicación xa non está conectada. Elimina ti a publicación na plataforma.
+ad0394|Esta publicación non se pode eliminar automaticamente. Elimínaa ti na plataforma.
+72082c|SmokyPost – Compartición social automática
+6b6724|Comparte automaticamente entradas e páxinas novas e antigas nas túas contas de redes sociais. Sen contas de programador nin claves API.

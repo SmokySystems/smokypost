@@ -1,0 +1,337 @@
+3b6e56|Konektatu zure orriak elementu hau partekatzeko.
+c27b34|Ireki SmokyPost
+bc871d|Oraindik bidaltzen. Begiratu Historia fitxa minutu batzuk barru.
+118c47|Ezin izan da SmokyPost-ekin konektatu. Saiatu berriro minutu batzuk barru.
+b090f4|Partekatu orain hemen:
+d5c6d5|Partekatu argitaratzean hemen:
+b82400|berriro konektatu behar da
+016408|Mezu pertsonalizatua (aukerakoa)
+06651c|Utzi hutsik zure txantiloia erabiltzeko.
+1d6da0|Markatutako plataformetan partekatzen da argitaratzean.
+5b18fc|Automatikoki partekatu da argitaratzean.
+04b478|Partekatu orain
+f4f707|Ezarpenak
+e2f974|Erosi Pro
+4d01e8|Bidaltzen…
+834915|Ezabatzen…
+450ae4|Aukeratu gutxienez plataforma bat bertatik ezabatzeko.
+34b1ef|SmokyPost-en bertsio berriago bat behar da. Eguneratu plugina.
+ed49a3|Plataformak
+16d2b3|Historia
+a274f4|Jakinarazpenak
+08bd40|Kontua
+52a76a|Sortu doako kontu bat edo hasi saioa lehenik, eta gero erosi Pro Kontua fitxan.
+3b6c2b|Zerbitzu-baldintzak
+fa2ead|Pribatutasun-politika
+777353|Partekatu zure bidalketak eta orriak zure sare sozialetako kontuetan automatikoki. Sortu doako kontu bat edo hasi saioa gune hau konektatzeko.
+e05afd|Konektatzean, gune honek bere helbidea, WordPress eta PHP bertsioak, hizkuntza eta ordu-eremua bidaltzen dizkio SmokyPost zerbitzuari (www.smokypost.com). Partekatzen duzun elementu bakoitzaren edukia partekatzean bidaltzen da.
+8ea211|Sortu doako kontua
+1e884e|Posta elektronikoa
+6c2c15|Pasahitza (gutxienez 8 karaktere)
+9ec73e|%1$s eta %2$s onartzen ditut.
+5853d4|Sortu kontua eta konektatu
+3b2aee|Badut kontu bat
+dc647e|Pasahitza
+ac6560|Hasi saioa eta konektatu
+422172|Erabili lizentzia-gako bat horren ordez
+52f88a|Konektatu lizentzia-gakoarekin
+01a569|Pasahitza ahaztu duzu?
+733ae3|Bidali berrezartzeko esteka
+0efe04|Konektatu plataforma bakoitza eta aukeratu gune honek zein orri edo kontutan partekatuko duen.
+43b540|Ez dago zure planean.
+4e7193|Aldi baterako ez dago erabilgarri. Saiatu berriro geroago.
+b9ba1a|Konexioa iraungi da. Konektatu berriro partekatzen jarraitzeko.
+cf0b67|Konektatu berriro
+f4ec5f|Aldatu
+1063e3|Kendu
+7dcd97|Konektatu gabe.
+49ab28|Konektatu
+2bf7da|Aukeratu zure Facebook saiotik
+6330d1|Zure testua eta esteka bat zure Facebook orrietako batean argitaratzen ditu. Facebook-ekin hasten duzu saioa.
+e33490|Facebook orri bati lotutako Instagram kontu profesionala behar du. Facebook-ekin hasten duzu saioa.
+1abbcd|Zure testua eta esteka bat zure LinkedIn enpresa-orrietako batean argitaratzen ditu. LinkedIn-ekin hasten duzu saioa.
+328737|Zure testua, traolak eta irudidun esteka-txartela zure Bluesky kontuan argitaratzen ditu. Zure erabiltzaile-izenarekin eta aplikazio-pasahitz batekin konektatzen zara.
+9d078b|Zure testua, traolak eta esteka bat edozein Mastodon zerbitzaritako zure kontuan argitaratzen ditu. SmokyPost zure zerbitzarian onartzen duzu.
+b2d2d7|Zure testua eta esteka-txartel bat zure Threads profilean argitaratzen ditu. Threads-ekin hasten duzu saioa.
+5f2e71|Zure testua, etiketak eta irudidun esteka-txartela zure Tumblr blogetako batean argitaratzen ditu. Tumblr-ekin hasten duzu saioa.
+b4f827|Partekatze automatikoa:
+521c36|Aktibatuta
+d15305|Desaktibatuta
+8e61d9|Desaktibatu
+d154a5|Aktibatu
+647bd1|Elementu berriak hemen partekatzen dira argitaratzean.
+7f9833|"Partekatu orain" sakatzean bakarrik partekatzen da.
+bb7926|Saioa hasi duzu, baina ezin izan dira zure kontuak zerrendatu: %s
+f915a9|Saiatu berriro
+ea4788|Utzi
+0bfd8d|Konektatu zure kontua lehenik.
+f85f84|Hasi saioa lehenik zure orriak ikusteko.
+f595ba|Ez da argitaratzeko baimena duen orri edo konturik aurkitu saio honetarako.
+19c3d3|Egiaztatu zure Instagram kontua profesionala dela eta zure Facebook orrietako bati lotuta dagoela.
+5e5f56|(%s bidez)
+f64a44|Erabili kontu hau
+6c803a|Orriren bat falta da?
+09a44d|Hasi saioa beste kontu batekin
+04d144|Eduki motak
+725f6c|Mota hauek bakarrik partekatzen dira automatikoki eta dute SmokyPost kutxa editorean.
+6b0402|Partekatze automatikoa
+280dc2|Partekatu elementu berriak automatikoki argitaratzean hemen:
+b3b6ce|konektatu gabe
+daf9e6|Kendu plataforma baten marka bertan automatikoki partekatzeari uzteko. Kendu marka guztiak partekatze automatikoa desaktibatzeko. Edozein elementu zuk zeuk parteka dezakezu "Partekatu orain" erabilita editorean edo bidalketen zerrendan, eta plataforma baten marka kendu elementu bakar baterako editorean.
+be518a|Automatikoki sortutako elementuak
+766287|Partekatu beste plugin batzuek, inportatzaileek, REST APIk edo WP-CLIk argitaratutako elementuak ere
+f5c261|Lehenespenez aktibatuta. Kodeak sortutako elementuak (adibidez, autoblog bat edo jario-inportatzaile bat) goiko plataformetan partekatzen dira. Desaktibatu editorean argitaratzen duzuna bakarrik partekatu nahi baduzu.
+1aaf15|Baztertu inportatutako elementuak hau baino zaharragoak badira:
+73cddd|ordu
+29327b|Elementuak ezabatzea
+295b79|Ezabatu partekatutako bidalketak elementua ezabatzean
+0d9342|Lehenespenez desaktibatuta. Elementu bat zakarrontzira eramatean edo ezabatzean, SmokyPost-ek haren bidalketak ere kentzen ditu Facebook, LinkedIn, Bluesky, Mastodon, Threads eta Tumblr-etik. Instagram-ek ez die beste aplikazioei bidalketak ezabatzen uzten, eta Instagram aplikazioan ezabatu behar dira. Elementu bat zakarrontzitik berreskuratzeak ez ditu sareetako bidalketak itzultzen.
+cb393c|Mezu-txantiloia
+6c08da|Leku-markak:
+ffe7a1|Plataforma bakoitzak aurrebista-txartel gisa gehitzen du esteka; Instagram-en testuaren amaieran gehitzen da.
+caebe1|Bihurtu bidalketaren etiketak traola {hashtags} erabiltzeko
+f784d5|Irudi lehenetsia
+b89f80|Elementu batek irudi nabarmendurik eta edukian irudirik ez duenean erabiltzen da. Instagram-ek beti behar du irudi bat.
+777ca2|Bidali mezu elektronikoa
+28c682|partekatze batek huts egitean
+ecb9b9|elementu bat partekatzean
+8daff7|Mezu bat jasotzen duzu elementu bakoitzeko. Huts egindako partekatzea SmokyPost hainbat aldiz saiatu ondoren jakinarazten da, eta plataforma bereko arazo bera egunean behin. Konexio bat iraungi delako mezua beti bidaltzen da.
+ec7339|Bidali mezuak hona
+939f28|Bereizi helbideak komaz. Utzi hutsik gune honetako administratzailearen helbidea (%s) erabiltzeko.
+c2239a|SMTP
+00c7c2|Bidali SmokyPost-en mezuak SMTP kontu baten bidez
+5efbcc|Erabili hau zure guneko mezuak iristen ez direnean. SmokyPost-en mezuek bakarrik erabiltzen dute kontu hau; guneko beste mezuak dauden bezala geratzen dira. Ez duzu SMTP plugin bereizirik behar SmokyPost-entzat.
+bdd48f|SMTP zerbitzaria
+60aaf4|Ataka
+d7f261|Zifratzea
+413acc|TLS (normalean 587 ataka)
+68b181|SSL (normalean 465 ataka)
+151adf|Zifratzerik gabe
+f6039d|Erabiltzaile-izena
+c6e6fb|Pasahitza wp-config.php fitxategian ezarrita dago.
+0b5899|Pasahitz bat gordeta dago. Utzi hutsik mantentzeko.
+d7381f|Kendu gordetako pasahitza
+7b710d|Pasahitza enkriptatuta gordetzen da eta ez da berriro erakusten. Gmail eta Outlook-erako erabili aplikazio-pasahitz bat.
+491147|Bidaltzailearen helbidea
+7508f2|Hornitzaile gehienek kontuarena den helbidea bakarrik onartzen dute.
+c3a7ea|Bidaltzailearen izena
+f5d604|Gorde aldaketak
+f970b9|Bidali probako mezua
+81f545|Probako mezuak goiko balioak gordetzen ditu lehenik eta gero erabiltzen ditu.
+ef1486|Azken eguneko partekatzeak (%d). ¦ Azken %d egunetako partekatzeak.
+447497|Data
+7d74f3|Elementua
+8eea62|Emaitza
+902952|Oraindik ez da ezer partekatu.
+5da05b|Garbitu historia
+5ca182|Aukeratutako daten historia garbitu, ala dena? Partekatutakoa zure sareetako kontuetan geratzen da. Garbitutako elementuak ez dira gehiago agertzen zerrenda honetan.
+5da618|Noiztik
+e12167|Noiz arte
+95b928|Utzi data hutsik lehen elementutik hasteko edo gaur amaitzeko.
+17cddf|Garbitu data hauek
+808768|Garbitu historia osoa
+03727a|Eguna
+7cbb88|Hilabetea
+537c66|Urtea
+0b6cbd|Plana
+a77d15|Lizentzia-gakoa
+6db829|Gaur partekatuta
+b362bb|%2$d elementutik %1$d
+494eb5|Gune hau
+efb548|Deskonektatu gune hau
+4fdc17|Gune hau SmokyPost-etik deskonektatu? Partekatzea gelditzen da berriro saioa hasi arte.
+e54633|Bai, deskonektatu
+e2e646|Nola dabilen Pro
+377a68|Ordaindu modu seguruan Paddle bidez.
+fbc905|Deskargatu SmokyPost Pro beheko botoiarekin.
+7f189b|Itzuli orri honetara. "Deskargatu SmokyPost Pro" botoia agertzen da, eta esteka bera posta elektronikoz bidaltzen dizugu.
+53f719|Instalatu Pluginak > Gehitu berria > Igo plugina atalean eta aktibatu. Zure lizentzia automatikoki hartzen da, ez dago gakorik sartu beharrik.
+eb475d|SmokyPost Pro SmokyPost-ekin batera dabilen bigarren plugina da: eduki biak aktibo. Minutu bat inguru behar da. Itzulketa osoa lehen ordainketatik 14 eguneko epean.
+9fa65e|Zure ordainketak ohi baino gehiago behar du hemen agertzeko. Kargatu berriro orri hau minutu batzuk barru. Ordubete ondoren zure plana oraindik Doakoa bada, idatzi info@smokypost.com helbidera.
+bec297|Ordainketa jaso da. Zure plana laster egongo da aktibo; orri honek berak egiaztatzen du berriro.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s instalatuta eta aktibo dago.
+d25d87|Ezarpenak SmokyPost > Pro atalean ditu, eta egutegia SmokyPost > Egutegia atalean. Bere kabuz eguneratzen da.
+85e962|SmokyPost Pro instalatuta dago, baina ez dago aktibo. Aktibatu Pluginak orrian.
+a3bd33|Ireki Pluginak
+386940|Deskargatu SmokyPost Pro
+500b65|Estekak ordubetez balio du. Hona itzul zaitezke eta berri bat lortu edozein unetan.
+e9f36d|Zerbait gaizki joan da. Saiatu berriro.
+6956cc|Planak
+3faa64|Guneak
+a97de4|Elementuak eguneko
+360114|Prezioa
+124864|%s urtean
+441f54|Uneko plana
+690969|Aldatu plan honetara
+f68358|Hobetu
+5d6316|Paddle-ek kudeatzen ditu ordainketak modu seguruan. Prezioak AEBko dolarretan daude; zergak ordaintzean gehitzen dira dagokionean.
+be0482|Plan-aldaketa berehala aplikatzen da. Zenbateko zehatza ikusi eta berretsiko duzu ezer kobratu aurretik.
+97788c|Kudeatu harpidetza
+ff6ad9|Ilara eta egutegia
+c92778|Berriro partekatze automatikoa
+5c5dba|Testu desberdina plataforma bakoitzerako
+698b5d|Bezeroentzako konexio-estekak
+1a7066|Ezeztatzea eta itzulketa
+b2c3ec|Itzulketak lehen ordainketatik 14 eguneko epean eska daitezke. Berritzea edozein unetan geldi dezakezu Kudeatu harpidetza ataletik.
+b1c55c|Ordainketaren bati buruzko galderarik? Idatzi info@smokypost.com helbidera.
+a0d458|Ezeztatu eta itzulketa osoa jaso dezakezu %s arte.
+361f28|Ezeztatu eta jaso itzulketa
+9b3448|Harpidetza ezeztatu eta itzulketa osoa jaso? Ordaindu duzun guztia ordaintzeko erabilitako txartelera itzultzen da. Ez da ezer kentzen erabilitako egunengatik. Zure plana berehala amaitzen da eta gune hau Doakora itzultzen da.
+1e81d7|Bai, ezeztatu eta itzuli dirua
+ee6085|Hasierakoa
+abd900|Pro
+75ec3e|Agentzia
+0222db|Aldatu %s planera
+71d986|Gaur %1$s kobratuko dizugu ordaintzeko erabili zenuen txartelean (%2$s).
+a503a7|Gaur %s kobratuko dizugu ordaintzeko erabili zenuen txartelean.
+237ece|Hurrengo berritzeak data bera du: %s.
+cb540f|Gaur ez da ezer kobratzen.
+1d46af|Prezio-aldea hurrengo berritzean abonatzen da (%s).
+937bcf|Prezio-aldea hurrengo berritzean abonatzen da.
+bd4a14|Jarraituko dugu?
+cd1df7|Bai, kobratu %s
+6abb41|Bai, aldatu plana
+17129e|Beste txartel batekin ordaindu nahi duzu? Ireki Kudeatu harpidetza, eguneratu ordainbidea eta gero aldatu plana berriro.
+d4192d|amaiera: %s
+d4fbfe|%1$s, amaiera: %2$s
+b24ce0|Doakoa
+9086fc|Partekatzea pausatuta dago zure helbide elektronikoa berretsi arte.
+dbf504|Berretsi zure helbide elektronikoa. Bestela, partekatzea pausatuko da egun %d barru. ¦ Berretsi zure helbide elektronikoa. Bestela, partekatzea pausatuko da %d egun barru.
+933999|Bidali esteka berriro
+feb3a3|Bluesky erabiltzaile-izena
+65255b|Aplikazio-pasahitza
+63d12d|Erabili aplikazio-pasahitz bat, ez zure Bluesky pasahitz nagusia. Honen moduko aplikazioek bakarrik erabil dezakete, eta edozein unetan ezaba dezakezu Bluesky-n.
+4adaf4|Nola lortzen dut aplikazio-pasahitz bat?
+5c312e|Ireki %s (edo Settings > Privacy and security > App passwords Bluesky-n).
+9a01be|Egin klik "Add App Password" botoian eta jarri SmokyPost izena.
+61e507|Kopiatu Bluesky-k erakusten duen pasahitza eta itsatsi hemen.
+bd4bac|Zure Mastodon zerbitzaria
+9279eb|Zure kontua dagoen zerbitzariaren helbidea, adibidez mastodon.social, edo zure izen osoa, @izena@mastodon.social bezala. SmokyPost zerbitzari horretan onartuko duzu.
+f8b4c2|Saioa hasi da. Orain aukeratu gune honek zein kontutan partekatuko duen.
+5bb110|Saio-hasiera ezeztatu da.
+262cb9|Saio-hasierak ez du funtzionatu. Saiatu berriro.
+bcbbc8|Jakitea komeni da:
+914602|SmokyPost-ek bidalketa berriak automatikoki partekatzen ditu argitaratzean, beste plugin batzuek, inportatzaileek edo REST APIk sortutakoak barne. Partekatze automatikoa plataforma bakoitzerako aktibatu edo desaktiba dezakezu beheko txartelean edo Ezarpenetan.
+78e981|Ulertuta
+bae082|Ireki ezarpenak
+8beb61|SmokyPost ia prest dago.
+4f4267|Konektatu gune hau
+2835b7|Ez duzu hau egiteko baimenik.
+811723|Sartu baliozko helbide elektroniko bat.
+4b52c9|Sartu zure pasahitza.
+cacd72|Erabili gutxienez 8 karaktereko pasahitza.
+270228|Onartu Zerbitzu-baldintzak eta Pribatutasun-politika.
+c570e4|Zure kontua prest dago eta gune hau konektatuta dago. Mezu bat bidali dizugu helbidea berresteko.
+e4912d|Saioa hasi da. Gune hau konektatuta dago.
+a41cc2|Idatzi zure lizentzia-gakoa.
+1448bb|Lizentzia aktibatu da. Gune hau konektatuta dago.
+025e69|Helbide honetarako konturik badago, pasahitza berrezartzeko esteka bidali dugu.
+19d2aa|Gune hau SmokyPost-etik deskonektatu da.
+ee3077|Aukeratu baliozko datak.
+12381e|Lehen datak azken data baino lehenagokoa izan behar du.
+fd4f8f|Elementu %d garbitu da historiatik. ¦ %d elementu garbitu dira historiatik.
+26d353|Ez zegoen garbitzeko ezer. Oraindik bidaltzen ari diren elementuak zerrendan geratzen dira.
+b9a702|Berrespen-esteka berriro bidali dugu.
+12bb90|Konektatuta. Orain aukeratu gune honek zein kontutan partekatuko duen.
+c4effa|Plan-aldaketa hori iraungi da. Aukeratu plana berriro.
+5e77be|Zure plana aldatzen ari da. Minutu bat behar izan dezake hemen agertzeko.
+d8d639|Itzulketa eskatu da eta zure harpidetza ezeztatu da. Paddle-ek ordaintzeko erabilitako txartelera itzultzen du dirua; egun batzuk behar izan ditzake agertzeko.
+82bf3a|%1$s %2$s kontura konektatuta dago orain.
+9a7e58|Ezarpenak gorde dira.
+1f2def|SmokyPost-en probako mezua
+2738c4|Hau SmokyPost-en probako mezu bat da. Irakur badezakezu, SmokyPost-en mezuak iristen zaizkizu.
+170c1a|Probako mezua %s helbidera bidali da. Begiratu sarrerako ontzia eta spam karpeta.
+15a320|Ezin izan da probako mezua bidali: %s Egiaztatu zerbitzaria, ataka eta enkriptatzea.
+11d6a3|Ezin izan da probako mezua bidali. Egiaztatu zerbitzaria, ataka eta enkriptatzea.
+5677c1|%s plataformako partekatze automatikoa aktibatuta dago.
+fa4524|%s plataformako partekatze automatikoa desaktibatuta dago.
+0a2f60|Partekatu gabe
+498cc4|Partekatu SmokyPost-ekin
+90929c|Elementu %d partekatzeko ilaran jarri da. ¦ %d elementu partekatzeko ilaran jarri dira.
+81b7e8|Ezin izan da elementu %d partekatu; ikusi SmokyPost zutabea. ¦ Ezin izan dira %d elementu partekatu; ikusi SmokyPost zutabea.
+f75f84|Gune hau ez dago oraindik SmokyPost-era konektatuta.
+10112f|Partekatzeko irudia
+e57b53|Partekatzeko aukeratuta
+85eb5a|Aukeratu beste irudi bat
+7cd243|Aukeratu irudi bat
+f6b9f8|Erabili aukera automatikoa
+4c8d06|Elementu honetako irudiak:
+4f63a3|Erabili irudi hau
+e6fce5|Elementu hau eguneratzeak ez du berriro partekatzen. Egin klik "Partekatu orain" botoian partekatzeko.
+52beb6|Irudi nabarmendua
+860133|Edukiko lehen irudia (elementu honek ez du irudi nabarmendurik)
+662aa1|SmokyPost ezarpenetako irudi lehenetsia (elementu honek ez du irudirik)
+c28cf8|Instagram-ek irudi bat behar du, eta elementu honek ez du. Gehitu irudi nabarmendu bat edo irudi bat edukian; bestela ez da Instagram-en partekatzen.
+1b1025|Noiz partekatu (aukerakoa)
+d9c5f4|Formatua: %1$s, zure gunearen orduan (%2$s). Utzi hutsik berehala partekatzeko.
+03f222|Hau ez da baliozko data eta ordua. Erabili YYYY-MM-DD HH:MM formatua, adibidez 2026-12-31 18:30.
+25f734|Programatu
+fe3b13|Ezeztatu programatutako partekatzea
+87b913|Ezabatu partekatutako bidalketak
+b21c60|Bai, ezabatu
+165825|Gorde elementua aldaketa aplikatzeko.
+9fb721|Ez duzu elementu hau partekatzeko baimenik.
+d0bfeb|Ez dago partekatzeko ezer: aukeratu konektatutako plataforma bat gutxienez.
+9b3811|Bidaltzen… Orri hau utz dezakezu, partekatzeak atzeko planoan jarraitzen du.
+6a5c54|%s datarako programatuta. Orri hau utz dezakezu.
+97c806|Ez dago ezer programatuta elementu honetarako.
+4e96d7|Programatutako partekatzea ezeztatu da.
+2b0bb4|Ez dago ezeztatzeko ezer: bidalita dago dagoeneko.
+c96e4d|Aukeratu nondik ezabatu partekatutako bidalketak. Elementua bera zure gunean geratzen da.
+fe2165|%s plataformako bidalketak ezin dira hemendik ezabatu. Ezabatu zuk zeuk aplikazioan.
+0f2121|Ez duzu elementu hau aldatzeko baimenik.
+605da5|Ez dago ezabatzeko ezer elementu honetan.
+46dc65|Ezabatzen… Orri hau utz dezakezu, atzeko planoan jarraitzen du.
+a3787e|Amaituta, baina zerbaitek huts egin du. Ikusi behean.
+f59405|Eginda.
+eb4da2|Konektatu %s berriro
+97ec08|%1$s plataformarako konexioa iraungi da, eta ezin dira elementu berriak bertan partekatu. Konektatu berriro: %2$s
+e6a17f|Ezin izan da partekatu: %s
+4bde81|"%s" ezin izan da leku guztietan partekatu:
+f7ca6b|Partekatuta: %s
+1c747d|"%s" partekatu da:
+89ae90|SmokyPost: eguneko mugara iritsi da
+8b9f2b|Zure planaren eguneko mugara iritsi da. Gainerako elementuak gauerditik aurrera partekatzen dira.
+591804|Ireki elementua: %s
+f4f486|Historia: %s
+2396c6|Mezu hau %1$s gunerako SmokyPost jakinarazpenak aktibatuta daudelako jaso duzu. Aldatu nork jasotzen dituen, edo desaktibatu, hemen: %2$s
+50321d|5 minuturo (SmokyPost)
+67cfe6|Ez da Instagram-en partekatu: Instagram-ek irudi bat behar du, eta elementu honek ez du. Gehitu irudi nabarmendu bat edo irudi bat edukian.
+398d9f|Partekatu gabe: irudi bat behar du
+e44fa2|Partekatuta (ezabatu zuk zeuk aplikazioan)
+a6156e|Partekatuta
+d98139|Huts egin du: %s
+d7c8c8|Huts egin du
+a149e8|Ezeztatuta
+e3f04d|Kentzen…
+93f07b|Kenduta
+1c5338|Ezin izan da kendu: %s
+d581ce|Ezin izan da kendu
+6c7650|Zain: eguneko mugara iritsi da, gauerditik aurrera partekatzen da
+ccef9c|Zain: berretsi zure helbide elektronikoa
+a97547|%s datarako programatuta
+923d48|Laster saiatuko da berriro
+7b2f31|Ilaran
+bc1f89|Konexioa iraungi da. Konektatu berriro SmokyPost-en.
+a608e9|Ez da orririk edo konturik hautatu plataforma honetarako.
+347591|Gune hau ez dago gehiago SmokyPost-era konektatuta.
+ecd22a|Zure SmokyPost kontua edo lizentzia ez dago aktibo.
+4b472d|Plataforma hau ez dago zure planean.
+852d39|Plataformak ez du bidalketa baimendu. Egiaztatu orriaren administratzailea zarela oraindik eta konektatu berriro.
+5e0173|Plataformak bidalketa hau blokeatu du.
+c939dc|Plataformak bidalketa hau baztertu du bikoiztuta dagoelako.
+b96b3f|Instagram-ek irudi bat behar du. Gehitu irudi nabarmendu bat.
+191240|Plataformak ezin izan du irudia erabili. Saiatu gutxienez 600 pixeleko zabalerako JPEG edo PNG irudi batekin.
+28b253|Ezin izan da irudia irakurri. Erabili JPEG, PNG edo WebP irudi bat.
+08c673|Irudia txikiegia da. Erabili gutxienez 600 pixeleko zabalerako irudi bat.
+e99a00|SmokyPost-ek ezin izan du irudia zure gunetik deskargatu.
+7f8957|Ezin izan da irudia prestatu.
+7fa12c|Plataforma ez zegoen erabilgarri. SmokyPost hainbat aldiz saiatu da.
+bd9611|Ezin izan da plataformarekin konektatu. SmokyPost hainbat aldiz saiatu da.
+582ab1|Instagram-ek ez du irudia garaiz onartu.
+c19c4c|Plataformak bidalketa baztertu du.
+8a0741|Bidalketa hau argitaratu zuen kontua ez dago gehiago konektatuta. Ezabatu bidalketa zuk zeuk plataforman.
+ad0394|Bidalketa hau ezin da automatikoki ezabatu. Ezabatu zuk zeuk plataforman.
+72082c|SmokyPost – Sare sozialetan automatikoki partekatzea
+6b6724|Partekatu automatikoki bidalketa eta orri berriak eta zaharrak zure sare sozialetako kontuetan. Ez da garatzaile-konturik edo API gakorik behar.

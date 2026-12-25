@@ -1,0 +1,337 @@
+3b6e56|Ikonekta ang iyong mga page para maibahagi ang item na ito.
+c27b34|Buksan ang SmokyPost
+bc871d|Ipinapadala pa. Tingnan ang tab na Kasaysayan pagkalipas ng ilang minuto.
+118c47|Hindi maabot ang SmokyPost. Pakisubukan muli pagkalipas ng ilang minuto.
+b090f4|Ibahagi ngayon sa:
+d5c6d5|Ibahagi kapag na-publish sa:
+b82400|kailangang ikonekta muli
+016408|Custom na mensahe (opsyonal)
+06651c|Iwanang blangko para gamitin ang iyong template.
+1d6da0|Ibinabahagi sa mga naka-check na platform kapag nag-publish ka.
+5b18fc|Awtomatikong ibinahagi noong na-publish.
+04b478|Ibahagi ngayon
+f4f707|Mga Setting
+e2f974|Bilhin ang Pro
+4d01e8|Ipinapadala…
+834915|Binubura…
+450ae4|Pumili ng kahit isang platform na pagbuburahan.
+34b1ef|Kailangan ang mas bagong bersyon ng SmokyPost. Paki-update ang plugin.
+ed49a3|Mga platform
+16d2b3|Kasaysayan
+a274f4|Mga notipikasyon
+08bd40|Account
+52a76a|Gumawa muna ng libreng account o mag-sign in, pagkatapos ay bilhin ang Pro sa tab na Account.
+3b6c2b|Mga Tuntunin ng Serbisyo
+fa2ead|Patakaran sa Privacy
+777353|Awtomatikong ibahagi ang iyong mga post at page sa iyong mga social media account. Gumawa ng libreng account o mag-sign in para ikonekta ang site na ito.
+e05afd|Kapag kumonekta ka, ipinapadala ng site na ito ang address nito, mga bersyon ng WordPress at PHP, wika at time zone sa serbisyong SmokyPost (www.smokypost.com). Ipinapadala ang nilalaman ng bawat item kapag ibinabahagi mo ito.
+8ea211|Gumawa ng libreng account
+1e884e|Email
+6c2c15|Password (hindi bababa sa 8 character)
+9ec73e|Tinatanggap ko ang %1$s at ang %2$s.
+5853d4|Gumawa ng account at kumonekta
+3b2aee|Mayroon na akong account
+dc647e|Password
+ac6560|Mag-sign in at kumonekta
+422172|Gumamit na lang ng license key
+52f88a|Kumonekta gamit ang license key
+01a569|Nakalimutan ang password mo?
+733ae3|Magpadala ng link sa pag-reset
+0efe04|Ikonekta ang bawat platform at piliin ang page o account kung saan magbabahagi ang site na ito.
+43b540|Hindi kasama sa iyong plan.
+4e7193|Pansamantalang hindi magagamit. Pakisubukan muli mamaya.
+b9ba1a|Nag-expire na ang koneksyon. Kumonekta muli para patuloy na makapagbahagi.
+cf0b67|Kumonekta muli
+f4ec5f|Baguhin
+1063e3|Alisin
+7dcd97|Hindi nakakonekta.
+49ab28|Ikonekta
+2bf7da|Pumili mula sa iyong Facebook login
+6330d1|Ipino-post ang iyong teksto at isang link sa isa sa iyong mga Facebook Page. Magsa-sign in ka gamit ang Facebook.
+e33490|Kailangan ng Instagram professional account na naka-link sa isang Facebook Page. Magsa-sign in ka gamit ang Facebook.
+1abbcd|Ipino-post ang iyong teksto at isang link sa isa sa iyong mga LinkedIn company page. Magsa-sign in ka gamit ang LinkedIn.
+328737|Ipino-post ang iyong teksto, mga hashtag at link card na may larawan sa iyong Bluesky account. Kokonekta ka gamit ang iyong handle at isang app password.
+9d078b|Ipino-post ang iyong teksto, mga hashtag at isang link sa iyong Mastodon account sa anumang Mastodon server. Aaprubahan mo ang SmokyPost sa sarili mong server.
+b2d2d7|Ipino-post ang iyong teksto at isang link card sa iyong Threads profile. Magsa-sign in ka gamit ang Threads.
+5f2e71|Ipino-post ang iyong teksto, mga tag at link card na may larawan sa isa sa iyong mga Tumblr blog. Magsa-sign in ka gamit ang Tumblr.
+b4f827|Awtomatikong pagbabahagi:
+521c36|Naka-on
+d15305|Naka-off
+8e61d9|I-off
+d154a5|I-on
+647bd1|Ibinabahagi rito ang mga bagong item kapag na-publish.
+7f9833|Ibinabahagi lang kapag na-click mo ang "Ibahagi ngayon".
+bb7926|Naka-sign in ka, pero hindi mailista ang iyong mga account: %s
+f915a9|Subukan muli
+ea4788|Kanselahin
+0bfd8d|Ikonekta muna ang iyong account.
+f85f84|Mag-sign in muna para makita ang iyong mga page.
+f595ba|Walang nakitang page o account na may karapatang mag-post para sa login na ito.
+19c3d3|Tiyaking professional account ang iyong Instagram account at naka-link ito sa isa sa iyong mga Facebook Page.
+5e5f56|(sa pamamagitan ng %s)
+f64a44|Gamitin ang account na ito
+6c803a|May kulang na page?
+09a44d|Mag-sign in gamit ang ibang account
+04d144|Mga uri ng nilalaman
+725f6c|Ang mga uring ito lang ang awtomatikong ibinabahagi at may SmokyPost box sa editor.
+6b0402|Awtomatikong pagbabahagi
+280dc2|Awtomatikong ibahagi ang mga bagong item kapag na-publish sa:
+b3b6ce|hindi nakakonekta
+daf9e6|I-uncheck ang isang platform para ihinto ang awtomatikong pagbabahagi roon. I-uncheck ang lahat para i-off ang awtomatikong pagbabahagi. Maaari mo pa ring ibahagi mismo ang anumang item gamit ang "Ibahagi ngayon" sa editor o sa listahan ng post, at i-uncheck ang isang platform para sa isang item sa editor.
+be518a|Mga item na awtomatikong ginawa
+766287|Ibahagi rin ang mga item na na-publish ng ibang plugin, importer, REST API o WP-CLI
+f5c261|Naka-on bilang default. Ang mga item na ginawa ng code (halimbawa, autoblog o feed importer) ay ibinabahagi sa mga platform sa itaas. I-off ito kung gusto mo lang ibahagi ang ipina-publish mo sa editor.
+1aaf15|Laktawan ang mga na-import na item na mas luma sa
+73cddd|oras
+29327b|Pagbubura ng mga item
+295b79|Burahin ang mga naibahaging post kapag binura ang item
+0d9342|Naka-off bilang default. Kapag inilipat mo sa basurahan o binura ang isang item, inaalis din ng SmokyPost ang mga post nito sa Facebook, LinkedIn, Bluesky, Mastodon, Threads at Tumblr. Hindi pinapayagan ng Instagram ang ibang app na magbura ng mga post, kaya sa Instagram app dapat burahin ang mga iyon. Hindi naibabalik ang mga social post kapag ibinalik ang item mula sa basurahan.
+cb393c|Template ng mensahe
+6c08da|Mga placeholder:
+ffe7a1|Idinaragdag ng bawat platform ang link bilang preview card; sa Instagram, idinaragdag ito sa dulo ng teksto.
+caebe1|Gawing hashtag ang mga tag ng post para sa {hashtags}
+f784d5|Default na larawan
+b89f80|Ginagamit kapag walang featured image ang item at walang larawan sa nilalaman nito. Laging kailangan ng Instagram ng larawan.
+777ca2|I-email ako kapag
+28c682|nabigo ang isang pagbabahagi
+ecb9b9|naibahagi ang isang item
+8daff7|Makakatanggap ka ng isang email bawat item. Iniuulat ang nabigong pagbabahagi pagkatapos ng ilang pagsubok ng SmokyPost, at isang beses bawat araw lang ang parehong problema sa parehong platform. Laging ipinapadala ang email na nag-expire na ang isang koneksyon.
+ec7339|Magpadala ng email sa
+939f28|Paghiwalayin ng kuwit ang ilang address. Iwanang blangko para gamitin ang address ng administrator ng site na ito (%s).
+c2239a|SMTP
+00c7c2|Ipadala ang mga email ng SmokyPost gamit ang isang SMTP account
+5efbcc|Gamitin ito kapag hindi dumarating ang mga email mula sa iyong site. Ang mga email lang ng SmokyPost ang gumagamit ng account na ito; mananatiling ganoon ang iba pang email ng iyong site. Hindi mo kailangan ng hiwalay na SMTP plugin para sa SmokyPost.
+bdd48f|SMTP server
+60aaf4|Port
+d7f261|Encryption
+413acc|TLS (karaniwang port 587)
+68b181|SSL (karaniwang port 465)
+151adf|Walang encryption
+f6039d|Username
+c6e6fb|Nakatakda ang password sa wp-config.php.
+0b5899|May naka-save na password. Iwanan itong blangko para panatilihin.
+d7381f|Alisin ang naka-save na password
+7b710d|Naka-encrypt na nakaimbak ang password at hindi na muling ipapakita. Para sa Gmail at Outlook, gumamit ng app password.
+491147|Email ng nagpadala
+7508f2|Karamihan sa mga provider ay tumatanggap lang ng address na pag-aari ng account.
+c3a7ea|Pangalan ng nagpadala
+f5d604|I-save ang mga Pagbabago
+f970b9|Magpadala ng test email
+81f545|Sine-save muna ng test email ang mga value sa itaas at saka ginagamit ang mga ito.
+ef1486|Mga pagbabahagi sa nakaraang %d araw. ¦ Mga pagbabahagi sa nakaraang %d araw.
+447497|Petsa
+7d74f3|Item
+8eea62|Resulta
+902952|Wala pang naibahagi.
+5da05b|I-clear ang kasaysayan
+5ca182|I-clear ang kasaysayan para sa mga petsang pipiliin mo, o lahat? Mananatili sa iyong mga social account ang mga naibahagi na. Hindi na lalabas sa listahang ito ang mga na-clear na item.
+5da618|Mula
+e12167|Hanggang
+95b928|Iwanang blangko ang petsa para magsimula sa unang item o magtapos ngayon.
+17cddf|I-clear ang mga petsang ito
+808768|I-clear ang lahat ng kasaysayan
+03727a|Araw
+7cbb88|Buwan
+537c66|Taon
+0b6cbd|Plan
+a77d15|License key
+6db829|Naibahagi ngayon
+b362bb|%1$d sa %2$d item
+494eb5|Ang site na ito
+efb548|Idiskonekta ang site na ito
+4fdc17|Idiskonekta ang site na ito sa SmokyPost? Hihinto ang pagbabahagi hanggang mag-sign in ka muli.
+e54633|Oo, idiskonekta
+e2e646|Paano gumagana ang Pro
+377a68|Ligtas na magbayad gamit ang Paddle.
+fbc905|I-download ang SmokyPost Pro gamit ang button sa ibaba.
+7f189b|Bumalik sa page na ito. Lalabas ang button na "I-download ang SmokyPost Pro", at ie-email namin sa iyo ang parehong link.
+53f719|I-install ito sa Mga Plugin > Magdagdag ng Bago > Mag-upload ng Plugin at i-activate. Awtomatikong nakikilala ang iyong lisensya; walang key na ilalagay.
+eb475d|Ang SmokyPost Pro ay pangalawang plugin na gumagana kasama ng SmokyPost: panatilihing naka-activate ang dalawa. Mga isang minuto lang ito. Buong refund sa loob ng 14 na araw mula sa iyong unang bayad.
+9fa65e|Mas matagal kaysa karaniwan bago lumabas dito ang iyong bayad. I-reload ang page na ito pagkalipas ng ilang minuto. Kung Libre pa rin ang iyong plan pagkalipas ng isang oras, sumulat sa info@smokypost.com.
+bec297|Natanggap ang bayad. Magiging aktibo ang iyong plan sa ilang sandali; kusang titingin muli ang page na ito.
+2c80f9|SmokyPost Pro
+b81f3c|Naka-install at aktibo ang SmokyPost Pro %s.
+d25d87|Nasa SmokyPost > Pro ang mga setting nito, at nasa SmokyPost > Kalendaryo ang kalendaryo. Kusa itong nag-a-update.
+85e962|Naka-install ang SmokyPost Pro pero hindi aktibo. I-activate ito sa page na Mga Plugin.
+a3bd33|Buksan ang Mga Plugin
+386940|I-download ang SmokyPost Pro
+500b65|Gumagana ang link nang isang oras. Maaari kang bumalik dito at kumuha ng bago anumang oras.
+e9f36d|Nagkaproblema. Pakisubukan muli.
+6956cc|Mga plan
+3faa64|Mga site
+a97de4|Mga item bawat araw
+360114|Presyo
+124864|%s bawat taon
+441f54|Kasalukuyang plan
+690969|Lumipat sa plan na ito
+f68358|Mag-upgrade
+5d6316|Ligtas na pinoproseso ng Paddle ang mga bayad. Nasa US dollar ang mga presyo; idinaragdag ang buwis sa checkout kung saan naaangkop.
+be0482|Agad na ipinapatupad ang pagbabago ng plan. Makikita mo ang eksaktong halaga at kukumpirmahin ito bago may masingil.
+97788c|Pamahalaan ang subscription
+ff6ad9|Pila at kalendaryo
+c92778|Awtomatikong muling pagbabahagi
+5c5dba|Ibang teksto para sa bawat platform
+698b5d|Mga link sa pagkonekta para sa mga kliyente
+1a7066|Pagkansela at refund
+b2c3ec|May refund sa loob ng 14 na araw mula sa iyong unang bayad. Maaari mong ihinto ang pag-renew anumang oras mula sa Pamahalaan ang subscription.
+b1c55c|May tanong tungkol sa bayad? Sumulat sa info@smokypost.com.
+a0d458|Maaari kang magkansela at makakuha ng buong refund hanggang %s.
+361f28|Magkansela at kumuha ng refund
+9b3448|Kanselahin ang iyong subscription at kumuha ng buong refund? Ibabalik sa card na ginamit mo ang lahat ng binayaran mo. Walang ibabawas para sa mga araw na nagamit mo. Agad na matatapos ang iyong plan at babalik sa Libre ang site na ito.
+1e81d7|Oo, kanselahin at i-refund
+ee6085|Panimula
+abd900|Pro
+75ec3e|Ahensya
+0222db|Lumipat sa plan na %s
+71d986|Sisingilin ka ng %1$s ngayon sa card na ginamit mo sa pagbabayad (%2$s).
+a503a7|Sisingilin ka ng %s ngayon sa card na ginamit mo sa pagbabayad.
+237ece|Mananatili sa %s ang susunod mong pag-renew.
+cb540f|Walang sisingilin ngayon.
+1d46af|Ikikredito ang pagkakaiba sa presyo sa susunod mong pag-renew sa %s.
+937bcf|Ikikredito ang pagkakaiba sa presyo sa susunod mong pag-renew.
+bd4a14|Magpatuloy tayo?
+cd1df7|Oo, singilin ng %s
+6abb41|Oo, palitan ang plan
+17129e|Gusto mo bang magbayad gamit ang ibang card? Buksan ang Pamahalaan ang subscription, i-update ang paraan ng pagbabayad, at saka palitan muli ang plan.
+d4192d|na nagtatapos sa %s
+d4fbfe|%1$s na nagtatapos sa %2$s
+b24ce0|Libre
+9086fc|Naka-pause ang pagbabahagi hanggang makumpirma mo ang iyong email address.
+dbf504|Pakikumpirma ang iyong email address. Kung hindi, mapo-pause ang pagbabahagi pagkalipas ng %d araw. ¦ Pakikumpirma ang iyong email address. Kung hindi, mapo-pause ang pagbabahagi pagkalipas ng %d araw.
+933999|Ipadala muli ang link
+feb3a3|Bluesky handle
+65255b|App password
+63d12d|Gumamit ng app password, hindi ang pangunahing password mo sa Bluesky. Mga app lang na tulad nito ang makakagamit nito at maaari mo itong burahin sa Bluesky anumang oras.
+4adaf4|Paano ako makakakuha ng app password?
+5c312e|Buksan ang %s (o Settings > Privacy and security > App passwords sa Bluesky).
+9a01be|I-click ang "Add App Password" at pangalanan itong SmokyPost.
+61e507|Kopyahin ang password na ipinapakita ng Bluesky at i-paste ito rito.
+bd4bac|Ang iyong Mastodon server
+9279eb|Ang address ng server kung saan naroon ang iyong account, halimbawa mastodon.social, o ang buo mong pangalan tulad ng @pangalan@mastodon.social. Aaprubahan mo ang SmokyPost sa server na iyon.
+f8b4c2|Naka-sign in na. Piliin ngayon ang account kung saan magbabahagi ang site na ito.
+5bb110|Kinansela ang pag-sign in.
+262cb9|Hindi gumana ang pag-sign in. Pakisubukan muli.
+bcbbc8|Mabuting malaman:
+914602|Awtomatikong ibinabahagi ng SmokyPost ang mga bagong post kapag na-publish, kasama ang mga ginawa ng ibang plugin, importer o REST API. Maaari mong i-on o i-off ang awtomatikong pagbabahagi para sa bawat platform sa card nito sa ibaba o sa Mga setting.
+78e981|Nakuha ko
+bae082|Buksan ang mga setting
+8beb61|Halos handa na ang SmokyPost.
+4f4267|Ikonekta ang site na ito
+2835b7|Hindi ka pinapayagang gawin ito.
+811723|Pakilagay ang isang wastong email address.
+4b52c9|Pakilagay ang iyong password.
+cacd72|Pakigamit ang password na may hindi bababa sa 8 character.
+270228|Pakitanggap ang Mga Tuntunin ng Serbisyo at ang Patakaran sa Privacy.
+c570e4|Handa na ang iyong account at nakakonekta na ang site na ito. Nagpadala kami ng email para kumpirmahin ang iyong address.
+e4912d|Naka-sign in na. Nakakonekta ang site na ito.
+a41cc2|Mangyaring ilagay ang iyong license key.
+1448bb|Na-activate ang lisensya. Nakakonekta ang site na ito.
+025e69|Kung may account para sa address na ito, nagpadala kami ng link para i-reset ang password.
+19d2aa|Nakadiskonekta na ang site na ito sa SmokyPost.
+ee3077|Pakipili ang mga wastong petsa.
+12381e|Dapat na mas maaga ang unang petsa kaysa sa huling petsa.
+fd4f8f|Na-clear ang %d item sa kasaysayan. ¦ Na-clear ang %d item sa kasaysayan.
+26d353|Walang kailangang i-clear. Mananatili sa listahan ang mga item na ipinapadala pa.
+b9a702|Ipinadala naming muli ang link sa pagkumpirma.
+12bb90|Nakakonekta na. Piliin ngayon ang account kung saan magbabahagi ang site na ito.
+c4effa|Nag-expire na ang pagbabagong iyon ng plan. Pakipiling muli ang plan.
+5e77be|Binabago ang iyong plan. Maaaring abutin ng isang minuto bago ito lumabas dito.
+d8d639|Hiniling na ang iyong refund at kinansela ang iyong subscription. Ibinabalik ng Paddle ang pera sa card na ginamit mo; maaaring abutin ng ilang araw bago ito lumabas.
+82bf3a|Nakakonekta na ngayon ang %1$s sa %2$s.
+9a7e58|Na-save na ang mga setting.
+1f2def|Test email ng SmokyPost
+2738c4|Isa itong test email mula sa SmokyPost. Kung nababasa mo ito, nakakarating sa iyo ang mga email ng SmokyPost.
+170c1a|Naipadala ang test email sa %s. Tingnan ang iyong inbox at spam folder.
+15a320|Hindi naipadala ang test email: %s Tingnan ang server, port at encryption.
+11d6a3|Hindi naipadala ang test email. Tingnan ang server, port at encryption.
+5677c1|Naka-on ang awtomatikong pagbabahagi sa %s.
+fa4524|Naka-off ang awtomatikong pagbabahagi sa %s.
+0a2f60|Hindi naibahagi
+498cc4|Ibahagi gamit ang SmokyPost
+90929c|%d item ang nakapila para ibahagi. ¦ %d item ang nakapila para ibahagi.
+81b7e8|%d item ang hindi naibahagi; tingnan ang column na SmokyPost. ¦ %d item ang hindi naibahagi; tingnan ang column na SmokyPost.
+f75f84|Hindi pa nakakonekta ang site na ito sa SmokyPost.
+10112f|Larawang ibabahagi
+e57b53|Napili para ibahagi
+85eb5a|Pumili ng ibang larawan
+7cd243|Pumili ng larawan
+f6b9f8|Gamitin ang awtomatikong pagpili
+4c8d06|Mga larawan sa item na ito:
+4f63a3|Gamitin ang larawang ito
+e6fce5|Hindi muling ibinabahagi ang item na ito kapag in-update. I-click ang "Ibahagi ngayon" para ibahagi ito.
+52beb6|Featured image
+860133|Unang larawan sa nilalaman (walang featured image ang item na ito)
+662aa1|Default na larawan mula sa mga setting ng SmokyPost (walang larawan ang item na ito)
+c28cf8|Kailangan ng Instagram ng larawan, at wala ang item na ito. Magdagdag ng featured image o larawan sa nilalaman, kung hindi ay hindi ito maibabahagi sa Instagram.
+1b1025|Oras ng pagbabahagi (opsyonal)
+d9c5f4|Format: %1$s, sa oras ng iyong site (%2$s). Iwanang blangko para ibahagi agad.
+03f222|Hindi ito wastong petsa at oras. Gamitin ang format na YYYY-MM-DD HH:MM, halimbawa 2026-12-31 18:30.
+25f734|Iiskedyul
+fe3b13|Kanselahin ang nakaiskedyul na pagbabahagi
+87b913|Burahin ang mga naibahaging post
+b21c60|Oo, burahin
+165825|I-save ang item para mailapat ang pagbabago.
+9fb721|Hindi ka pinapayagang ibahagi ang item na ito.
+d0bfeb|Walang maibabahagi: pumili ng kahit isang nakakonektang platform.
+9b3811|Ipinapadala… Maaari kang umalis sa page na ito; magpapatuloy ang pagbabahagi sa background.
+6a5c54|Nakaiskedyul sa %s. Maaari kang umalis sa page na ito.
+97c806|Walang nakaiskedyul para sa item na ito.
+4e96d7|Kinansela ang nakaiskedyul na pagbabahagi.
+2b0bb4|Walang makakansela: naipadala na ito.
+c96e4d|Piliin kung saan buburahin ang mga naibahaging post. Mananatili sa iyong site ang mismong item.
+fe2165|Hindi mabubura mula rito ang mga post sa %s. Ikaw mismo ang magbura sa app.
+0f2121|Hindi ka pinapayagang baguhin ang item na ito.
+605da5|Walang mabubura para sa item na ito.
+46dc65|Binubura… Maaari kang umalis sa page na ito; magpapatuloy ito sa background.
+a3787e|Tapos na, pero may nabigo. Tingnan sa ibaba.
+f59405|Tapos na.
+eb4da2|Ikonekta muli ang %s
+97ec08|Nag-expire na ang koneksyon sa %1$s, kaya hindi maibabahagi roon ang mga bagong item. Ikonekta ito muli: %2$s
+e6a17f|Hindi naibahagi: %s
+4bde81|Hindi naibahagi sa lahat ang "%s":
+f7ca6b|Naibahagi: %s
+1c747d|Naibahagi ang "%s":
+89ae90|SmokyPost: naabot ang limitasyon sa araw
+8b9f2b|Naabot na ang pang-araw-araw na limitasyon ng iyong plan. Ibabahagi pagkalipas ng hatinggabi ang mga natitirang item.
+591804|Buksan ang item: %s
+f4f486|Kasaysayan: %s
+2396c6|Natanggap mo ang email na ito dahil naka-on ang mga notipikasyon ng SmokyPost para sa %1$s. Baguhin kung sino ang tatanggap, o i-off ang mga ito, dito: %2$s
+50321d|Bawat 5 minuto (SmokyPost)
+67cfe6|Hindi naibahagi sa Instagram: kailangan ng Instagram ng larawan, at wala ang item na ito. Magdagdag ng featured image o larawan sa nilalaman.
+398d9f|Hindi naibahagi: kailangan ng larawan
+e44fa2|Naibahagi (ikaw ang magbura sa app)
+a6156e|Naibahagi
+d98139|Nabigo: %s
+d7c8c8|Nabigo
+a149e8|Kinansela
+e3f04d|Inaalis…
+93f07b|Naalis
+1c5338|Hindi naalis: %s
+d581ce|Hindi naalis
+6c7650|Naghihintay: naabot ang limitasyon sa araw, ibabahagi pagkalipas ng hatinggabi
+ccef9c|Naghihintay: pakikumpirma ang iyong email address
+a97547|Nakaiskedyul sa %s
+923d48|Susubukan muli maya-maya
+7b2f31|Nakapila
+bc1f89|Nag-expire na ang koneksyon. Kumonekta muli sa SmokyPost.
+a608e9|Walang napiling page o account para sa platform na ito.
+347591|Hindi na nakakonekta ang site na ito sa SmokyPost.
+ecd22a|Hindi aktibo ang iyong SmokyPost account o lisensya.
+4b472d|Hindi kasama sa iyong plan ang platform na ito.
+852d39|Hindi pinayagan ng platform ang post. Tiyaking admin ka pa rin ng page at kumonekta muli.
+5e0173|Hinarang ng platform ang post na ito.
+c939dc|Tinanggihan ng platform ang post na ito dahil duplicate.
+b96b3f|Kailangan ng Instagram ng larawan. Magdagdag ng featured image.
+191240|Hindi nagamit ng platform ang larawan. Subukan ang JPEG o PNG na hindi bababa sa 600 pixel ang lapad.
+28b253|Hindi mabasa ang larawan. Gumamit ng JPEG, PNG o WebP na larawan.
+08c673|Masyadong maliit ang larawan. Gumamit ng larawang hindi bababa sa 600 pixel ang lapad.
+e99a00|Hindi na-download ng SmokyPost ang larawan mula sa iyong site.
+7f8957|Hindi naihanda ang larawan.
+7fa12c|Hindi magagamit ang platform. Ilang beses sumubok ang SmokyPost.
+bd9611|Hindi maabot ang platform. Ilang beses sumubok ang SmokyPost.
+582ab1|Hindi tinanggap ng Instagram ang larawan sa takdang oras.
+c19c4c|Tinanggihan ng platform ang post.
+8a0741|Hindi na nakakonekta ang account na nag-publish ng post na ito. Ikaw mismo ang magbura ng post sa platform.
+ad0394|Hindi awtomatikong mabubura ang post na ito. Ikaw mismo ang magbura nito sa platform.
+72082c|SmokyPost – Awtomatikong Pagbabahagi sa Social Media
+6b6724|Awtomatikong ibahagi ang mga bago at lumang post at page sa iyong mga social media account. Hindi kailangan ng developer account o API key.

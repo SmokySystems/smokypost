@@ -1,0 +1,1455 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: sq\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "Lidhni faqet tuaja që ta ndani këtë element."
+
+#: assets/js/editor.js:161 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "Hap SmokyPost-in"
+
+#: assets/js/editor.js:179 includes/Admin/Page.php:97
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "Ende po dërgohet. Shihni skedën Historik pas pak minutash."
+
+#: assets/js/editor.js:239 assets/js/editor.js:262 assets/js/editor.js:307 includes/Api.php:113
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "S’u lidh dot me SmokyPost-in. Ju lutemi, riprovoni pas pak minutash."
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "Ndaje tani te:"
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "Ndaje kur botohet te:"
+
+#: assets/js/editor.js:319
+msgid "reconnect needed"
+msgstr "duhet rilidhje"
+
+#: assets/js/editor.js:332 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "Mesazh vetjak (opsional)"
+
+#: assets/js/editor.js:333
+msgid "Leave empty to use your template."
+msgstr "Lëreni të zbrazët që të përdoret gjedhja juaj."
+
+#: assets/js/editor.js:352
+msgid "Shared to the ticked platforms when you publish."
+msgstr "Ndahet te platformat me shenjë kur e botoni."
+
+#: assets/js/editor.js:355
+msgid "Shared automatically when it was published."
+msgstr "U nda automatikisht kur u botua."
+
+#: assets/js/editor.js:358 includes/Editor.php:232
+msgid "Share now"
+msgstr "Ndaje tani"
+
+#: includes/Admin/Page.php:45 includes/Admin/Page.php:143
+msgid "Settings"
+msgstr "Cilësimet"
+
+#: includes/Admin/Page.php:47 includes/Admin/Page.php:153 includes/Admin/Page.php:719
+msgid "Buy Pro"
+msgstr "Blini Pro"
+
+#: includes/Admin/Page.php:94 includes/Status.php:87
+msgid "Sending…"
+msgstr "Po dërgohet…"
+
+#: includes/Admin/Page.php:95 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "Po fshihet…"
+
+#: includes/Admin/Page.php:96 includes/Editor.php:512
+msgid "Choose at least one platform to delete from."
+msgstr "Zgjidhni të paktën një platformë prej ku të fshihet."
+
+#: includes/Admin/Page.php:134
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "Duhet version më i ri i SmokyPost-it. Ju lutemi, përditësoni shtojcën."
+
+#: includes/Admin/Page.php:142
+msgid "Platforms"
+msgstr "Platforma"
+
+#: includes/Admin/Page.php:144
+msgid "History"
+msgstr "Historik"
+
+#: includes/Admin/Page.php:145
+msgid "Notifications"
+msgstr "Njoftime"
+
+#: includes/Admin/Page.php:146 includes/Admin/Page.php:589
+msgid "Account"
+msgstr "Llogaria"
+
+#: includes/Admin/Page.php:157
+msgid "Create a free account or sign in first, then buy Pro on the Account tab."
+msgstr "Së pari krijoni një llogari falas ose hyni, pastaj blini Pro te skeda Llogari."
+
+#: includes/Admin/Page.php:182
+msgid "Terms of Service"
+msgstr "Kushtet e shërbimit"
+
+#: includes/Admin/Page.php:183
+msgid "Privacy Policy"
+msgstr "Rregullat e privatësisë"
+
+#: includes/Admin/Page.php:184
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "Ndajini postimet dhe faqet tuaja automatikisht te llogaritë tuaja në media shoqërore. Krijoni një llogari falas ose hyni që ta lidhni këtë sajt."
+
+#: includes/Admin/Page.php:185
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "Kur lidheni, ky sajt i dërgon shërbimit SmokyPost (www.smokypost.com) adresën e tij, versionet e WordPress-it dhe PHP-së, gjuhën dhe zonën kohore. Lënda e çdo elementi që ndani dërgohet kur ndahet."
+
+#: includes/Admin/Page.php:189
+msgid "Create a free account"
+msgstr "Krijoni një llogari falas"
+
+#: includes/Admin/Page.php:191 includes/Admin/Page.php:200 includes/Admin/Page.php:213
+msgid "E-mail"
+msgstr "Email"
+
+#: includes/Admin/Page.php:192
+msgid "Password (at least 8 characters)"
+msgstr "Fjalëkalim (të paktën 8 shenja)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:194
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "I pranoj %1$s dhe %2$s."
+
+#: includes/Admin/Page.php:195
+msgid "Create account and connect"
+msgstr "Krijo llogari dhe lidhe"
+
+#: includes/Admin/Page.php:198
+msgid "I already have an account"
+msgstr "Kam tashmë një llogari"
+
+#: includes/Admin/Page.php:201 includes/Admin/Page.php:471
+msgid "Password"
+msgstr "Fjalëkalimi"
+
+#: includes/Admin/Page.php:202
+msgid "Sign in and connect"
+msgstr "Hyr dhe lidhe"
+
+#: includes/Admin/Page.php:205
+msgid "Use a license key instead"
+msgstr "Përdor më mirë një kyç licence"
+
+#: includes/Admin/Page.php:208
+msgid "Connect with license key"
+msgstr "Lidhe me kyç licence"
+
+#: includes/Admin/Page.php:211
+msgid "Forgot your password?"
+msgstr "Harruat fjalëkalimin?"
+
+#: includes/Admin/Page.php:214
+msgid "Send reset link"
+msgstr "Dërgo lidhje ricaktimi"
+
+#: includes/Admin/Page.php:233
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "Lidhni secilën platformë dhe zgjidhni faqen ose llogarinë ku ndan ky sajt."
+
+#: includes/Admin/Page.php:248
+msgid "Not included in your plan."
+msgstr "S’përfshihet në planin tuaj."
+
+#: includes/Admin/Page.php:252
+msgid "Temporarily unavailable. Please try again later."
+msgstr "Përkohësisht jashtë pune. Ju lutemi, riprovoni më vonë."
+
+#: includes/Admin/Page.php:263
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "Lidhja ka skaduar. Rilidhuni që të vazhdojë ndarja."
+
+#: includes/Admin/Page.php:264
+msgid "Connect again"
+msgstr "Rilidhu"
+
+#: includes/Admin/Page.php:267
+msgid "Change"
+msgstr "Ndryshoje"
+
+#: includes/Admin/Page.php:269
+msgid "Remove"
+msgstr "Hiqe"
+
+#: includes/Admin/Page.php:273
+msgid "Not connected."
+msgstr "Jo e lidhur."
+
+#: includes/Admin/Page.php:275 includes/Admin/Page.php:367
+msgid "Connect"
+msgstr "Lidhu"
+
+#: includes/Admin/Page.php:279
+msgid "Choose from your Facebook login"
+msgstr "Zgjidhni nga hyrja juaj në Facebook"
+
+#: includes/Admin/Page.php:303
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "Poston tekstin tuaj dhe një lidhje te një nga Faqet tuaja në Facebook. Hyni me Facebook."
+
+#: includes/Admin/Page.php:305
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Duhet llogari profesionale Instagram e lidhur me një Faqe Facebook. Hyni me Facebook."
+
+#: includes/Admin/Page.php:307
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "Poston tekstin tuaj dhe një lidhje te një nga faqet tuaja të shoqërisë në LinkedIn. Hyni me LinkedIn."
+
+#: includes/Admin/Page.php:309
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "Poston tekstin tuaj, hashtag-ë dhe një kartë lidhjeje me figurën te llogaria juaj Bluesky. Lidheni me emrin tuaj dhe një fjalëkalim aplikacioni."
+
+#: includes/Admin/Page.php:311
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "Poston tekstin tuaj, hashtag-ë dhe një lidhje te llogaria juaj Mastodon në çfarëdo shërbyesi Mastodon. E miratoni SmokyPost-in te shërbyesi juaj."
+
+#: includes/Admin/Page.php:313
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "Poston tekstin tuaj dhe një kartë lidhjeje te profili juaj Threads. Hyni me Threads."
+
+#: includes/Admin/Page.php:315
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "Poston tekstin tuaj, etiketa dhe një kartë lidhjeje me figurën te një nga blogjet tuaja Tumblr. Hyni me Tumblr."
+
+#: includes/Admin/Page.php:330
+msgid "Automatic sharing:"
+msgstr "Ndarje automatike:"
+
+#: includes/Admin/Page.php:330
+msgid "On"
+msgstr "Aktive"
+
+#: includes/Admin/Page.php:330
+msgid "Off"
+msgstr "Joaktive"
+
+#: includes/Admin/Page.php:331
+msgid "Turn off"
+msgstr "Çaktivizoje"
+
+#: includes/Admin/Page.php:331
+msgid "Turn on"
+msgstr "Aktivizoje"
+
+#: includes/Admin/Page.php:332
+msgid "New items are shared here when they are published."
+msgstr "Elementet e reja ndahen këtu kur botohen."
+
+#: includes/Admin/Page.php:332
+msgid "Only shared when you click \"Share now\"."
+msgstr "Ndahet vetëm kur klikoni \"Ndaje tani\"."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:348
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "Keni hyrë, por llogaritë tuaja s’u shfaqën dot: %s"
+
+#: includes/Admin/Page.php:349
+msgid "Try again"
+msgstr "Riprovoni"
+
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:770 includes/Admin/Page.php:826 includes/Editor.php:149 includes/Editor.php:485
+msgid "Cancel"
+msgstr "Anulo"
+
+#: includes/Admin/Page.php:354
+msgid "Connect your account first."
+msgstr "Së pari lidhni llogarinë tuaj."
+
+#: includes/Admin/Page.php:354
+msgid "Sign in first to see your pages."
+msgstr "Së pari hyni që të shihni faqet tuaja."
+
+#: includes/Admin/Page.php:355
+msgid "No page or account with posting rights was found for this login."
+msgstr "Për këtë hyrje s’u gjet faqe ose llogari me të drejta postimi."
+
+#: includes/Admin/Page.php:357
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "Shihni që llogaria juaj Instagram të jetë profesionale dhe e lidhur me një nga Faqet tuaja në Facebook."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:381
+#, php-format
+msgid "(via %s)"
+msgstr "(përmes %s)"
+
+#: includes/Admin/Page.php:386
+msgid "Use this account"
+msgstr "Përdore këtë llogari"
+
+#: includes/Admin/Page.php:389
+msgid "Missing a page?"
+msgstr "Mungon një faqe?"
+
+#: includes/Admin/Page.php:390
+msgid "Sign in with another account"
+msgstr "Hyni me llogari tjetër"
+
+#: includes/Admin/Page.php:403
+msgid "Content types"
+msgstr "Lloje lënde"
+
+#: includes/Admin/Page.php:407
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "Vetëm këto lloje ndahen automatikisht dhe kanë kutinë SmokyPost te redaktori."
+
+#: includes/Admin/Page.php:409
+msgid "Automatic sharing"
+msgstr "Ndarje automatike"
+
+#: includes/Admin/Page.php:410
+msgid "Share new items automatically when they are published to:"
+msgstr "Ndaji elementet e reja automatikisht kur botohen te:"
+
+#: includes/Admin/Page.php:412
+msgid "not connected"
+msgstr "jo e lidhur"
+
+#: includes/Admin/Page.php:415
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "Hiqni shenjën e një platforme që të ndalet ndarja automatike te ajo. Hiquni shenjën të gjithave që ta çaktivizoni ndarjen automatike. Prapë mund ta ndani vetë çdo element me \"Ndaje tani\" te redaktori ose lista e postimeve, dhe t’i hiqni shenjën një platforme për një element të vetëm te redaktori."
+
+#: includes/Admin/Page.php:417
+msgid "Automatically created items"
+msgstr "Elemente të krijuara automatikisht"
+
+#: includes/Admin/Page.php:417
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "Ndaj edhe elemente të botuara nga shtojca të tjera, importues, REST API ose WP-CLI"
+
+#: includes/Admin/Page.php:418
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "Aktive si parazgjedhje. Elementet e krijuara nga kodi (p.sh., një blog automatik ose importues prurjesh) ndahen te platformat më sipër. Çaktivizojeni, nëse doni të ndani vetëm ato që botoni te redaktori."
+
+#: includes/Admin/Page.php:419
+msgid "Skip imported items older than"
+msgstr "Anashkalo elemente të importuara më të vjetra se"
+
+#: includes/Admin/Page.php:419
+msgid "hours"
+msgstr "orë"
+
+#: includes/Admin/Page.php:421
+msgid "Deleting items"
+msgstr "Fshirja e elementeve"
+
+#: includes/Admin/Page.php:421
+msgid "Delete the shared posts when the item is deleted"
+msgstr "Fshiji postimet e ndara kur fshihet elementi"
+
+#: includes/Admin/Page.php:422
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "Joaktive si parazgjedhje. Kur e shpini një element te hedhurinat ose e fshini, SmokyPost i heq postimet e tij edhe nga Facebook, LinkedIn, Bluesky, Mastodon, Threads dhe Tumblr. Instagram-i s’lejon që aplikacione të tjera të fshijnë postime, ndaj ato duhen fshirë te aplikacioni Instagram. Rikthimi i një elementi nga hedhurinat s’i sjell mbrapsht postimet shoqërore."
+
+#: includes/Admin/Page.php:424
+msgid "Message template"
+msgstr "Gjedhe mesazhi"
+
+#: includes/Admin/Page.php:426
+msgid "Placeholders:"
+msgstr "Vendmbajtëse:"
+
+#: includes/Admin/Page.php:426
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "Lidhja shtohet nga secila platformë si kartë paraparjeje; në Instagram shtohet në fund të tekstit."
+
+#: includes/Admin/Page.php:427
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "Shndërro etiketat e postimit në hashtag-ë për {hashtags}"
+
+#: includes/Admin/Page.php:429
+msgid "Default image"
+msgstr "Figura parazgjedhje"
+
+#: includes/Admin/Page.php:430
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "Përdoret kur një element s’ka figurë të zgjedhur dhe as figurë në lëndën e tij. Instagram-i ka përherë nevojë për një figurë."
+
+#: includes/Admin/Page.php:444
+msgid "E-mail me when"
+msgstr "Më dërgo email kur"
+
+#: includes/Admin/Page.php:445
+msgid "a share fails"
+msgstr "dështon një ndarje"
+
+#: includes/Admin/Page.php:446
+msgid "an item was shared"
+msgstr "u nda një element"
+
+#: includes/Admin/Page.php:447
+msgid "You get one e-mail per item. A failed share is reported after SmokyPost has tried several times, and the same problem on the same platform is reported once a day. An e-mail that a connection has expired is always sent."
+msgstr "Merrni një email për element. Një ndarje e dështuar njoftohet pasi SmokyPost ka provuar disa herë, dhe i njëjti problem në të njëjtën platformë njoftohet një herë në ditë. Email-i që tregon se një lidhje ka skaduar dërgohet përherë."
+
+#: includes/Admin/Page.php:449
+msgid "Send e-mails to"
+msgstr "Dërgo email-e te"
+
+#. translators: %s: e-mail address
+#: includes/Admin/Page.php:452
+#, php-format
+msgid "Separate several addresses with commas. Leave empty to use the administrator address of this site (%s)."
+msgstr "Ndajini adresat me presje. Lëreni të zbrazët që të përdoret adresa e përgjegjësit të këtij sajti (%s)."
+
+#: includes/Admin/Page.php:454
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Admin/Page.php:455
+msgid "Send SmokyPost e-mails through an SMTP account"
+msgstr "Dërgo email-et e SmokyPost-it përmes një llogarie SMTP"
+
+#: includes/Admin/Page.php:456
+msgid "Use this when e-mails from your site do not arrive. Only the e-mails of SmokyPost use this account, other e-mails of your site stay as they are. You do not need a separate SMTP plugin for SmokyPost."
+msgstr "Përdoreni kur email-et nga sajti juaj s’mbërrijnë. Këtë llogari e përdorin vetëm email-et e SmokyPost-it, email-et e tjerë të sajtit mbeten siç janë. Për SmokyPost-in s’ju duhet shtojcë SMTP më vete."
+
+#: includes/Admin/Page.php:458
+msgid "SMTP server"
+msgstr "Serveri SMTP"
+
+#: includes/Admin/Page.php:459
+msgid "Port"
+msgstr "Porta"
+
+#: includes/Admin/Page.php:460
+msgid "Encryption"
+msgstr "Enkriptimi"
+
+#: includes/Admin/Page.php:462
+msgid "TLS (usually port 587)"
+msgstr "TLS (zakonisht porta 587)"
+
+#: includes/Admin/Page.php:463
+msgid "SSL (usually port 465)"
+msgstr "SSL (zakonisht porta 465)"
+
+#: includes/Admin/Page.php:464
+msgid "No encryption"
+msgstr "Pa enkriptim"
+
+#: includes/Admin/Page.php:469
+msgid "Username"
+msgstr "Emri i përdoruesit"
+
+#: includes/Admin/Page.php:473
+msgid "The password is set in wp-config.php."
+msgstr "Fjalëkalimi është vendosur në wp-config.php."
+
+#: includes/Admin/Page.php:477
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "Një fjalëkalim është ruajtur. Lëreni bosh për ta mbajtur."
+
+#: includes/Admin/Page.php:477
+msgid "Remove the saved password"
+msgstr "Hiq fjalëkalimin e ruajtur"
+
+#: includes/Admin/Page.php:479
+msgid "The password is stored encrypted and never shown again. For Gmail and Outlook use an app password."
+msgstr "Fjalëkalimi ruhet i fshehtëzuar dhe s’shfaqet më kurrë. Për Gmail dhe Outlook përdorni një fjalëkalim aplikacioni."
+
+#: includes/Admin/Page.php:483
+msgid "From e-mail"
+msgstr "Email-i i dërguesit"
+
+#: includes/Admin/Page.php:484
+msgid "Most providers only accept an address that belongs to the account."
+msgstr "Shumica e shërbimeve pranojnë vetëm një adresë që i përket llogarisë."
+
+#: includes/Admin/Page.php:485
+msgid "From name"
+msgstr "Emri i dërguesit"
+
+#: includes/Admin/Page.php:488
+msgid "Save Changes"
+msgstr "Ruaji ndryshimet"
+
+#: includes/Admin/Page.php:489
+msgid "Send a test e-mail"
+msgstr "Dërgo një email provë"
+
+#: includes/Admin/Page.php:490
+msgid "The test e-mail saves the values above first and then uses them."
+msgstr "Email-i provë së pari i ruan vlerat më sipër dhe pastaj i përdor."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:505
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "Ndarjet e %d dite të fundit."
+msgstr[1] "Ndarjet e %d ditëve të fundit."
+
+#: includes/Admin/Page.php:517
+msgid "Date"
+msgstr "Data"
+
+#: includes/Admin/Page.php:517
+msgid "Item"
+msgstr "Elementi"
+
+#: includes/Admin/Page.php:517
+msgid "Result"
+msgstr "Rezultati"
+
+#: includes/Admin/Page.php:538
+msgid "Nothing shared yet."
+msgstr "Ende s’është ndarë gjë."
+
+#: includes/Admin/Page.php:547
+msgid "Clear history"
+msgstr "Spastro historikun"
+
+#: includes/Admin/Page.php:547
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "Të spastrohet historiku për datat që zgjidhni, apo krejt? Ç’është ndarë tashmë mbetet te llogaritë tuaja shoqërore. Elementet e spastruara s’shfaqen më në këtë listë."
+
+#: includes/Admin/Page.php:549
+msgid "From"
+msgstr "Nga"
+
+#: includes/Admin/Page.php:551
+msgid "To"
+msgstr "Deri"
+
+#: includes/Admin/Page.php:554
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "Lëreni datën të zbrazët që të fillojë me elementin e parë ose të përfundojë sot."
+
+#: includes/Admin/Page.php:555
+msgid "Clear these dates"
+msgstr "Spastroji këto data"
+
+#: includes/Admin/Page.php:555
+msgid "Clear all history"
+msgstr "Spastro krejt historikun"
+
+#: includes/Admin/Page.php:565 includes/Admin/Page.php:565
+msgid "Day"
+msgstr "Dita"
+
+#: includes/Admin/Page.php:569 includes/Admin/Page.php:569
+msgid "Month"
+msgstr "Muaji"
+
+#: includes/Admin/Page.php:573 includes/Admin/Page.php:573
+msgid "Year"
+msgstr "Viti"
+
+#: includes/Admin/Page.php:590 includes/Admin/Page.php:702
+msgid "Plan"
+msgstr "Plani"
+
+#: includes/Admin/Page.php:591
+msgid "License key"
+msgstr "Kyç licence"
+
+#: includes/Admin/Page.php:592
+msgid "Shared today"
+msgstr "Ndarë sot"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:595 includes/Admin/Page.php:598
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%1$d nga %2$d elemente"
+
+#: includes/Admin/Page.php:601
+msgid "This site"
+msgstr "Ky sajt"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site"
+msgstr "Shkëpute këtë sajt"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "Të shkëputet ky sajt nga SmokyPost-i? Ndarja ndalet derisa të hyni sërish."
+
+#: includes/Admin/Page.php:608
+msgid "Yes, disconnect"
+msgstr "Po, shkëpute"
+
+#: includes/Admin/Page.php:617
+msgid "How Pro works"
+msgstr "Si funksionon Pro"
+
+#: includes/Admin/Page.php:618
+msgid "Pay securely through Paddle."
+msgstr "Paguani në mënyrë të sigurt përmes Paddle."
+
+#: includes/Admin/Page.php:619
+msgid "Download SmokyPost Pro with the button below."
+msgstr "Shkarkoni SmokyPost Pro me butonin më poshtë."
+
+#: includes/Admin/Page.php:619
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "Kthehuni te kjo faqe. Shfaqet një buton \"Shkarkoni SmokyPost Pro\" dhe ju dërgojmë të njëjtën lidhje me email."
+
+#: includes/Admin/Page.php:620
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "Instalojeni te Shtojca > Shto të re > Ngarko shtojcë dhe aktivizojeni. Licenca juaj njihet automatikisht, s’ka kyç për të dhënë."
+
+#: includes/Admin/Page.php:621
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro është një shtojcë e dytë që punon bashkë me SmokyPost-in: mbajini të dyja aktive. Zgjat rreth një minutë. Rimbursim i plotë brenda 14 ditësh nga pagesa juaj e parë."
+
+#: includes/Admin/Page.php:635
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "Pagesës suaj po i duhet më shumë se zakonisht që të shfaqet këtu. Ringarkojeni këtë faqe pas pak minutash. Nëse plani juaj është ende Falas pas një ore, shkruani te info@smokypost.com."
+
+#: includes/Admin/Page.php:639
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "Pagesa u mor. Plani juaj do të jetë aktiv pas pak, kjo faqe kontrollon sërish vetë."
+
+#: includes/Admin/Page.php:651
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:654
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s është i instaluar dhe aktiv."
+
+#: includes/Admin/Page.php:655
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "Rregullimet i ka te SmokyPost > Pro, kalendarin te SmokyPost > Kalendar. Përditësohet vetë."
+
+#: includes/Admin/Page.php:662
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro është i instaluar, por jo aktiv. Aktivizojeni te faqja Shtojca."
+
+#: includes/Admin/Page.php:662
+msgid "Open Plugins"
+msgstr "Hap Shtojcat"
+
+#: includes/Admin/Page.php:667
+msgid "Download SmokyPost Pro"
+msgstr "Shkarkoni SmokyPost Pro"
+
+#: includes/Admin/Page.php:668
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "Lidhja funksionon për një orë. Mund të ktheheni këtu e të merrni një të re kurdo."
+
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1320 includes/Api.php:134
+msgid "Something went wrong. Please try again."
+msgstr "Diç shkoi keq. Ju lutemi, riprovoni."
+
+#: includes/Admin/Page.php:697
+msgid "Plans"
+msgstr "Plane"
+
+#: includes/Admin/Page.php:702
+msgid "Sites"
+msgstr "Sajte"
+
+#: includes/Admin/Page.php:702
+msgid "Items per day"
+msgstr "Elemente në ditë"
+
+#: includes/Admin/Page.php:702
+msgid "Price"
+msgstr "Çmimi"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:714
+#, php-format
+msgid "%s per year"
+msgstr "%s në vit"
+
+#: includes/Admin/Page.php:716
+msgid "Current plan"
+msgstr "Plani i tanishëm"
+
+#: includes/Admin/Page.php:719
+msgid "Switch to this plan"
+msgstr "Kalo në këtë plan"
+
+#: includes/Admin/Page.php:719
+msgid "Upgrade"
+msgstr "Përmirësoje"
+
+#: includes/Admin/Page.php:724
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "Pagesat trajtohen në mënyrë të sigurt nga Paddle. Çmimet janë në dollarë amerikanë, taksat shtohen gjatë pagesës atje ku zbatohen."
+
+#: includes/Admin/Page.php:726
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "Ndryshimi i planit hyn në fuqi menjëherë. Do ta shihni shumën e saktë dhe do ta ripohoni para se të tarifohet gjë."
+
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:830
+msgid "Manage subscription"
+msgstr "Administro pajtimin"
+
+#: includes/Admin/Page.php:739
+msgid "Queue and calendar"
+msgstr "Radha dhe kalendari"
+
+#: includes/Admin/Page.php:740
+msgid "Automatic re-sharing"
+msgstr "Rindarje automatike"
+
+#: includes/Admin/Page.php:741
+msgid "Different text for each platform"
+msgstr "Tekst tjetër për secilën platformë"
+
+#: includes/Admin/Page.php:742
+msgid "Connection links for clients"
+msgstr "Lidhje për klientët"
+
+#: includes/Admin/Page.php:757
+msgid "Cancel and refund"
+msgstr "Anulim dhe rimbursim"
+
+#: includes/Admin/Page.php:759
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "Rimbursimi është i mundur brenda 14 ditësh nga pagesa juaj e parë. Mund ta ndalni rinovimin kurdo që nga Administro pajtimin."
+
+#: includes/Admin/Page.php:760 includes/Admin/Page.php:771
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "Pyetje rreth një pagese? Shkruani te info@smokypost.com."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:766
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "Mund ta anuloni e të merrni rimbursim të plotë deri më %s."
+
+#: includes/Admin/Page.php:768
+msgid "Cancel and get a refund"
+msgstr "Anulo dhe merr rimbursim"
+
+#: includes/Admin/Page.php:768
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "Të anulohet pajtimi juaj dhe të rimbursohet plotësisht? Gjithë ç’keni paguar kthehet te karta me të cilën paguat. S’zbritet gjë për ditët që e përdorët. Plani juaj përfundon menjëherë dhe ky sajt kthehet te Falas."
+
+#: includes/Admin/Page.php:770
+msgid "Yes, cancel and refund"
+msgstr "Po, anuloje dhe rimburso"
+
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+msgid "Starter"
+msgstr "Fillestar"
+
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:786 includes/Admin/Page.php:870
+msgid "Agency"
+msgstr "Agjenci"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:795
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "Kalo te plani %s"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:801
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "Do t’ju tarifohen %1$s sot te karta me të cilën paguat (%2$s)."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:804
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "Do t’ju tarifohen %s sot te karta me të cilën paguat."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:809
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "Rinovimi juaj i ardhshëm mbetet më %s."
+
+#: includes/Admin/Page.php:812
+msgid "Nothing is charged today."
+msgstr "Sot s’tarifohet gjë."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:816
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "Diferenca e çmimit kreditohet te rinovimi juaj i ardhshëm më %s."
+
+#: includes/Admin/Page.php:818
+msgid "The price difference is credited at your next renewal."
+msgstr "Diferenca e çmimit kreditohet te rinovimi juaj i ardhshëm."
+
+#: includes/Admin/Page.php:821
+msgid "Shall we continue?"
+msgstr "Të vazhdojmë?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:824
+#, php-format
+msgid "Yes, charge %s"
+msgstr "Po, tarifo %s"
+
+#: includes/Admin/Page.php:824
+msgid "Yes, switch plan"
+msgstr "Po, ndrysho planin"
+
+#: includes/Admin/Page.php:828
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "Doni të paguani me tjetër kartë? Hapni Administro pajtimin, përditësoni mënyrën e pagesës, pastaj ndryshoni planin sërish."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:856
+#, php-format
+msgid "ending in %s"
+msgstr "që mbaron me %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:859
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s që mbaron me %2$s"
+
+#: includes/Admin/Page.php:867
+msgid "Free"
+msgstr "Falas"
+
+#: includes/Admin/Page.php:885
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "Ndarja është pezulluar derisa të ripohoni adresën tuaj email."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:887
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "Ju lutemi, ripohoni adresën tuaj email. Përndryshe ndarja pezullohet pas %d dite."
+msgstr[1] "Ju lutemi, ripohoni adresën tuaj email. Përndryshe ndarja pezullohet pas %d ditësh."
+
+#: includes/Admin/Page.php:890
+msgid "Send the link again"
+msgstr "Dërgoje lidhjen sërish"
+
+#: includes/Admin/Page.php:923
+msgid "Bluesky handle"
+msgstr "Emri në Bluesky"
+
+#: includes/Admin/Page.php:924
+msgid "App password"
+msgstr "Fjalëkalim aplikacioni"
+
+#: includes/Admin/Page.php:925
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "Përdorni një fjalëkalim aplikacioni, jo fjalëkalimin tuaj kryesor të Bluesky-t. Mund të përdoret vetëm nga aplikacione si ky dhe mund ta fshini në Bluesky kurdo."
+
+#: includes/Admin/Page.php:926
+msgid "How do I get an app password?"
+msgstr "Si të marr një fjalëkalim aplikacioni?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:927
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "Hapni %s (ose Settings > Privacy and security > App passwords në Bluesky)."
+
+#: includes/Admin/Page.php:928
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "Klikoni \"Add App Password\" dhe emërtojeni SmokyPost."
+
+#: includes/Admin/Page.php:929
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Kopjoni fjalëkalimin që shfaq Bluesky dhe ngjiteni këtu."
+
+#: includes/Admin/Page.php:935
+msgid "Your Mastodon server"
+msgstr "Shërbyesi juaj Mastodon"
+
+#: includes/Admin/Page.php:936
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "Adresa e shërbyesit ku gjendet llogaria juaj, p.sh. mastodon.social, ose emri juaj i plotë, si @emri@mastodon.social. SmokyPost-in do ta miratoni te ai shërbyes."
+
+#: includes/Admin/Page.php:975
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "Hytë. Tani zgjidhni llogarinë ku ndan ky sajt."
+
+#: includes/Admin/Page.php:977
+msgid "The sign-in was cancelled."
+msgstr "Hyrja u anulua."
+
+#: includes/Admin/Page.php:978
+msgid "The sign-in did not work. Please try again."
+msgstr "Hyrja s’funksionoi. Ju lutemi, riprovoni."
+
+#: includes/Admin/Page.php:994
+msgid "Good to know:"
+msgstr "Mirë të dihet:"
+
+#: includes/Admin/Page.php:994
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost i ndan postimet e reja automatikisht kur botohen, përfshi postime të krijuara nga shtojca të tjera, importues ose REST API. Ndarjen automatike mund ta aktivizoni ose çaktivizoni për secilën platformë te karta e saj më poshtë ose te Rregullimet."
+
+#: includes/Admin/Page.php:996
+msgid "Got it"
+msgstr "E mora vesh"
+
+#: includes/Admin/Page.php:996
+msgid "Open settings"
+msgstr "Hap rregullimet"
+
+#: includes/Admin/Page.php:1008
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost është pothuajse gati."
+
+#: includes/Admin/Page.php:1008
+msgid "Connect this site"
+msgstr "Lidhe këtë sajt"
+
+#: includes/Admin/Page.php:1021
+msgid "You are not allowed to do this."
+msgstr "Nuk ju lejohet ta bëni këtë."
+
+#: includes/Admin/Page.php:1067 includes/Admin/Page.php:1135
+msgid "Please enter a valid e-mail address."
+msgstr "Ju lutemi, jepni një adresë email të vlefshme."
+
+#: includes/Admin/Page.php:1069
+msgid "Please enter your password."
+msgstr "Ju lutemi, jepni fjalëkalimin tuaj."
+
+#: includes/Admin/Page.php:1071
+msgid "Please use a password with at least 8 characters."
+msgstr "Ju lutemi, përdorni një fjalëkalim me të paktën 8 shenja."
+
+#: includes/Admin/Page.php:1073
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "Ju lutemi, pranoni Kushtet e shërbimit dhe Rregullat e privatësisë."
+
+#: includes/Admin/Page.php:1096
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "Llogaria juaj është gati dhe ky sajt është lidhur. Ju dërguam një email për të ripohuar adresën tuaj."
+
+#: includes/Admin/Page.php:1112
+msgid "Signed in. This site is connected."
+msgstr "Hytë. Ky sajt është lidhur."
+
+#: includes/Admin/Page.php:1118
+msgid "Please enter your license key."
+msgstr "Ju lutemi jepni çelësin e licencës."
+
+#: includes/Admin/Page.php:1129
+msgid "License activated. This site is connected."
+msgstr "Licenca u aktivizua. Ky sajt është lidhur."
+
+#: includes/Admin/Page.php:1138
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "Nëse ka llogari për këtë adresë, dërguam një lidhje për ricaktimin e fjalëkalimit."
+
+#: includes/Admin/Page.php:1146
+msgid "This site is disconnected from SmokyPost."
+msgstr "Ky sajt u shkëput nga SmokyPost-i."
+
+#: includes/Admin/Page.php:1171
+msgid "Please choose valid dates."
+msgstr "Ju lutemi, zgjidhni data të vlefshme."
+
+#: includes/Admin/Page.php:1175
+msgid "The first date must be before the last date."
+msgstr "Data e parë duhet të jetë para datës së fundit."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1189
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "U spastrua %d element nga historiku."
+msgstr[1] "U spastruan %d elemente nga historiku."
+
+#: includes/Admin/Page.php:1189
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "S’kishte gjë për të spastruar. Elementet që po dërgohen ende mbeten në listë."
+
+#: includes/Admin/Page.php:1197
+msgid "We sent the confirmation link again."
+msgstr "E dërguam sërish lidhjen e ripohimit."
+
+#: includes/Admin/Page.php:1247
+msgid "Connected. Now choose the account this site shares to."
+msgstr "U lidh. Tani zgjidhni llogarinë ku ndan ky sajt."
+
+#: includes/Admin/Page.php:1282
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "Ai ndryshim plani ka skaduar. Ju lutemi, zgjidheni planin sërish."
+
+#: includes/Admin/Page.php:1294
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "Plani juaj po ndryshohet. Mund të duhet një minutë që të shfaqet këtu."
+
+#: includes/Admin/Page.php:1311
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "Rimbursimi juaj u kërkua dhe pajtimi juaj u anulua. Paddle i kthen paratë te karta me të cilën paguat; mund të duhen disa ditë që të shfaqen."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1333
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s tani është lidhur me %2$s."
+
+#: includes/Admin/Page.php:1349 includes/Admin/Page.php:1359
+msgid "Settings saved."
+msgstr "Cilësimet u ruajtën."
+
+#: includes/Admin/Page.php:1367
+msgid "SmokyPost test e-mail"
+msgstr "Email provë i SmokyPost-it"
+
+#: includes/Admin/Page.php:1368
+msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
+msgstr "Ky është një email provë nga SmokyPost. Nëse mund ta lexoni, email-et nga SmokyPost ju mbërrijnë."
+
+#. translators: %s: e-mail addresses
+#: includes/Admin/Page.php:1372
+#, php-format
+msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
+msgstr "Email-i provë u dërgua te %s. Shihni te të marrët dhe dosja e mesazheve të padëshiruar."
+
+#. translators: %s: error from the mail server
+#: includes/Admin/Page.php:1379
+#, php-format
+msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
+msgstr "Email-i provë s’u dërgua dot: %s Kontrolloni shërbyesin, portën dhe fshehtëzimin."
+
+#: includes/Admin/Page.php:1380
+msgid "The test e-mail could not be sent. Check the server, port and encryption."
+msgstr "Email-i provë s’u dërgua dot. Kontrolloni shërbyesin, portën dhe fshehtëzimin."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1395
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "Ndarja automatike te %s është aktive."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1397
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "Ndarja automatike te %s është joaktive."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "Jo e ndarë"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "Ndaje me SmokyPost"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d element u vu në radhë për ndarje."
+msgstr[1] "%d elemente u vunë në radhë për ndarje."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d element s’u nda dot; shihni shtyllën SmokyPost."
+msgstr[1] "%d elemente s’u ndanë dot; shihni shtyllën SmokyPost."
+
+#: includes/Api.php:92
+msgid "This site is not connected to SmokyPost yet."
+msgstr "Ky sajt s’është lidhur ende me SmokyPost-in."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "Figura për ndarje"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "Zgjedhur për ndarje"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "Zgjidhni figurë tjetër"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "Zgjidhni një figurë"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "Përdor zgjedhjen automatike"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "Figura në këtë element:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "Përdore këtë figurë"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "Përditësimi i këtij elementi s’e ndan sërish. Klikoni \"Ndaje tani\" që ta ndani."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "Figura e zgjedhur"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "Figura e parë në lëndë (ky element s’ka figurë të zgjedhur)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "Figura parazgjedhje nga rregullimet e SmokyPost-it (ky element s’ka figurë)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram-i ka nevojë për një figurë dhe ky element s’ka. Shtoni një figurë të zgjedhur ose një figurë te lënda, përndryshe s’ndahet në Instagram."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "Ndaje më (opsionale)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "Formati: %1$s, sipas orës së sajtit tuaj (%2$s). Lëreni të zbrazët që të ndahet menjëherë."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "Kjo s’është datë dhe orë e vlefshme. Përdorni formatin YYYY-MM-DD HH:MM, p.sh. 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "Planifikoje"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "Anuloje ndarjen e planifikuar"
+
+#: includes/Editor.php:147 includes/Editor.php:477
+msgid "Delete shared posts"
+msgstr "Fshi postimet e ndara"
+
+#: includes/Editor.php:148 includes/Editor.php:484
+msgid "Yes, delete"
+msgstr "Po, fshije"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "Ruajeni elementin që të zbatohet ndryshimi."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:542
+msgid "You are not allowed to share this item."
+msgstr "S’keni leje ta ndani këtë element."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "S’ka gjë për të ndarë: zgjidhni të paktën një platformë të lidhur."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "Po dërgohet… Mund të dilni nga kjo faqe, ndarja vazhdon në prapaskenë."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "Planifikuar për më %s. Mund të dilni nga kjo faqe."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "Për këtë element s’është planifikuar gjë."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "Ndarja e planifikuar u anulua."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "S’ka gjë për të anuluar: është dërguar tashmë."
+
+#: includes/Editor.php:455
+msgid "Choose where to delete the shared posts. The item itself stays on your site."
+msgstr "Zgjidhni ku të fshihen postimet e ndara. Vetë elementi mbetet te sajti juaj."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:458 includes/Editor.php:522
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "Postimet në %s s’mund të fshihen që këtu. Fshijini vetë te aplikacioni."
+
+#: includes/Editor.php:497
+msgid "You are not allowed to change this item."
+msgstr "S’keni leje ta ndryshoni këtë element."
+
+#: includes/Editor.php:503
+msgid "There is nothing to delete for this item."
+msgstr "Për këtë element s’ka gjë për të fshirë."
+
+#: includes/Editor.php:519
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "Po fshihet… Mund të dilni nga kjo faqe, vazhdon në prapaskenë."
+
+#: includes/Editor.php:562
+msgid "Finished, but something failed. See below."
+msgstr "Përfundoi, por diç dështoi. Shihni më poshtë."
+
+#: includes/Editor.php:562
+msgid "Done."
+msgstr "U bë."
+
+#. translators: %s: platform name
+#: includes/Notifier.php:92
+#, php-format
+msgid "Connect %s again"
+msgstr "Rilidh %s"
+
+#. translators: 1: platform name, 2: link
+#: includes/Notifier.php:94
+#, php-format
+msgid "The connection to %1$s has expired, so new items cannot be shared there. Connect it again: %2$s"
+msgstr "Lidhja me %1$s ka skaduar, ndaj elementet e reja s’mund të ndahen atje. Rilidheni: %2$s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:107
+#, php-format
+msgid "Could not share: %s"
+msgstr "S’u nda dot: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:109
+#, php-format
+msgid "\"%s\" could not be shared everywhere:"
+msgstr "\"%s\" s’u nda dot kudo:"
+
+#. translators: %s: item title
+#: includes/Notifier.php:113
+#, php-format
+msgid "Shared: %s"
+msgstr "U nda: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:115
+#, php-format
+msgid "\"%s\" was shared:"
+msgstr "\"%s\" u nda:"
+
+#: includes/Notifier.php:140
+msgid "SmokyPost: daily limit reached"
+msgstr "SmokyPost: u arrit kufiri ditor"
+
+#: includes/Notifier.php:141
+msgid "The daily limit of your plan is reached. The remaining items are shared after midnight."
+msgstr "U arrit kufiri ditor i planit tuaj. Elementet e mbetura ndahen pas mesnate."
+
+#. translators: %s: link
+#: includes/Notifier.php:191
+#, php-format
+msgid "Open the item: %s"
+msgstr "Hapni elementin: %s"
+
+#. translators: %s: link
+#: includes/Notifier.php:193
+#, php-format
+msgid "History: %s"
+msgstr "Historik: %s"
+
+#. translators: 1: site name, 2: link
+#: includes/Notifier.php:240
+#, php-format
+msgid "You get this e-mail because SmokyPost notifications are on for %1$s. Change who gets them, or turn them off, here: %2$s"
+msgstr "Këtë email e merrni ngaqë njoftimet e SmokyPost-it janë aktive për %1$s. Ndryshoni kush i merr, ose çaktivizojini, këtu: %2$s"
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "Çdo 5 minuta (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "S’u nda në Instagram: Instagram-i ka nevojë për një figurë dhe ky element s’ka. Shtoni një figurë të zgjedhur ose një figurë te lënda."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "S’u nda: duhet një figurë"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "U nda (fshijeni vetë te aplikacioni)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "U nda"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "Dështoi: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "Dështoi"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "U anulua"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "Po hiqet…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "U hoq"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "S’u hoq dot: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "S’u hoq dot"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "Në pritje: u arrit kufiri ditor, ndahet pas mesnate"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "Në pritje: ju lutemi, ripohoni adresën tuaj email"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "Planifikuar për më %s"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "Riprovohet së shpejti"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "Në radhë"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "Lidhja ka skaduar. Rilidhuni te SmokyPost."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "Për këtë platformë s’është përzgjedhur faqe ose llogari."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "Ky sajt s’është më i lidhur me SmokyPost-in."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "Llogaria ose licenca juaj SmokyPost s’është aktive."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "Kjo platformë s’përfshihet në planin tuaj."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "Platforma s’e lejoi postimin. Shihni që të jeni ende përgjegjës i faqes dhe rilidhuni."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "Platforma e bllokoi këtë postim."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "Platforma e hodhi poshtë këtë postim si të përsëritur."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram-i ka nevojë për një figurë. Shtoni një figurë të zgjedhur."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "Platforma s’e përdori dot figurën. Provoni një figurë JPEG ose PNG me gjerësi të paktën 600 piksel."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "Figura s’u lexua dot. Përdorni një figurë JPEG, PNG ose WebP."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "Figura është shumë e vogël. Përdorni një figurë me gjerësi të paktën 600 piksel."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost s’e shkarkoi dot figurën nga sajti juaj."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "Figura s’u përgatit dot."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "Platforma ishte jashtë pune. SmokyPost provoi disa herë."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "S’u lidh dot me platformën. SmokyPost provoi disa herë."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram-i s’e pranoi figurën në kohë."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "Platforma e hodhi poshtë postimin."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "Llogaria që e botoi këtë postim s’është më e lidhur. Fshijeni vetë postimin te platforma."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "Ky postim s’mund të fshihet automatikisht. Fshijeni vetë te platforma."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share"
+msgstr "SmokyPost – Ndarje automatike në rrjete shoqërore"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Ndani automatikisht postime dhe faqe të reja e të vjetra te llogaritë tuaja në media shoqërore. S’duhen llogari zhvilluesi ose kyçe API."
