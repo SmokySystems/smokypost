@@ -1,0 +1,1455 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: ml_IN\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "ഈ ഇനം പങ്കിടാൻ നിങ്ങളുടെ പേജുകൾ ബന്ധിപ്പിക്കുക."
+
+#: assets/js/editor.js:161 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "SmokyPost തുറക്കുക"
+
+#: assets/js/editor.js:179 includes/Admin/Page.php:97
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "ഇപ്പോഴും അയയ്ക്കുന്നു. കുറച്ച് മിനിറ്റുകൾക്ക് ശേഷം ചരിത്രം ടാബ് പരിശോധിക്കുക."
+
+#: assets/js/editor.js:239 assets/js/editor.js:262 assets/js/editor.js:307 includes/Api.php:113
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "SmokyPost-ൽ എത്താനായില്ല. കുറച്ച് മിനിറ്റുകൾക്ക് ശേഷം വീണ്ടും ശ്രമിക്കുക."
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "ഇപ്പോൾ പങ്കിടേണ്ടത്:"
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "പ്രസിദ്ധീകരിക്കുമ്പോൾ പങ്കിടേണ്ടത്:"
+
+#: assets/js/editor.js:319
+msgid "reconnect needed"
+msgstr "വീണ്ടും ബന്ധിപ്പിക്കണം"
+
+#: assets/js/editor.js:332 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "ഇഷ്ടാനുസൃത സന്ദേശം (ഓപ്ഷണൽ)"
+
+#: assets/js/editor.js:333
+msgid "Leave empty to use your template."
+msgstr "നിങ്ങളുടെ ടെംപ്ലേറ്റ് ഉപയോഗിക്കാൻ ശൂന്യമായി വിടുക."
+
+#: assets/js/editor.js:352
+msgid "Shared to the ticked platforms when you publish."
+msgstr "നിങ്ങൾ പ്രസിദ്ധീകരിക്കുമ്പോൾ ടിക്ക് ചെയ്ത പ്ലാറ്റ്‌ഫോമുകളിൽ പങ്കിടും."
+
+#: assets/js/editor.js:355
+msgid "Shared automatically when it was published."
+msgstr "പ്രസിദ്ധീകരിച്ചപ്പോൾ സ്വയമേവ പങ്കിട്ടു."
+
+#: assets/js/editor.js:358 includes/Editor.php:232
+msgid "Share now"
+msgstr "ഇപ്പോൾ പങ്കിടുക"
+
+#: includes/Admin/Page.php:45 includes/Admin/Page.php:143
+msgid "Settings"
+msgstr "ക്രമീകരണങ്ങൾ"
+
+#: includes/Admin/Page.php:47 includes/Admin/Page.php:153 includes/Admin/Page.php:719
+msgid "Buy Pro"
+msgstr "Pro വാങ്ങുക"
+
+#: includes/Admin/Page.php:94 includes/Status.php:87
+msgid "Sending…"
+msgstr "അയയ്ക്കുന്നു…"
+
+#: includes/Admin/Page.php:95 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "ഇല്ലാതാക്കുന്നു…"
+
+#: includes/Admin/Page.php:96 includes/Editor.php:512
+msgid "Choose at least one platform to delete from."
+msgstr "ഇല്ലാതാക്കാൻ കുറഞ്ഞത് ഒരു പ്ലാറ്റ്‌ഫോമെങ്കിലും തിരഞ്ഞെടുക്കുക."
+
+#: includes/Admin/Page.php:134
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "SmokyPost-ന്റെ പുതിയ പതിപ്പ് ആവശ്യമാണ്. പ്ലഗിൻ അപ്ഡേറ്റ് ചെയ്യുക."
+
+#: includes/Admin/Page.php:142
+msgid "Platforms"
+msgstr "പ്ലാറ്റ്‌ഫോമുകൾ"
+
+#: includes/Admin/Page.php:144
+msgid "History"
+msgstr "ചരിത്രം"
+
+#: includes/Admin/Page.php:145
+msgid "Notifications"
+msgstr "അറിയിപ്പുകൾ"
+
+#: includes/Admin/Page.php:146 includes/Admin/Page.php:589
+msgid "Account"
+msgstr "അക്കൗണ്ട്"
+
+#: includes/Admin/Page.php:157
+msgid "Create a free account or sign in first, then buy Pro on the Account tab."
+msgstr "ആദ്യം സൗജന്യ അക്കൗണ്ട് സൃഷ്ടിക്കുകയോ സൈൻ ഇൻ ചെയ്യുകയോ ചെയ്യുക, തുടർന്ന് അക്കൗണ്ട് ടാബിൽ Pro വാങ്ങുക."
+
+#: includes/Admin/Page.php:182
+msgid "Terms of Service"
+msgstr "സേവന നിബന്ധനകൾ"
+
+#: includes/Admin/Page.php:183
+msgid "Privacy Policy"
+msgstr "സ്വകാര്യതാ നയം"
+
+#: includes/Admin/Page.php:184
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "നിങ്ങളുടെ പോസ്റ്റുകളും പേജുകളും സോഷ്യൽ മീഡിയ അക്കൗണ്ടുകളിൽ സ്വയമേവ പങ്കിടുക. ഈ വെബ്‌സൈറ്റ് ബന്ധിപ്പിക്കാൻ സൗജന്യ അക്കൗണ്ട് സൃഷ്ടിക്കുകയോ സൈൻ ഇൻ ചെയ്യുകയോ ചെയ്യുക."
+
+#: includes/Admin/Page.php:185
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "നിങ്ങൾ ബന്ധിപ്പിക്കുമ്പോൾ, ഈ വെബ്‌സൈറ്റ് അതിന്റെ വിലാസം, WordPress, PHP പതിപ്പുകൾ, ഭാഷ, സമയമേഖല എന്നിവ SmokyPost സേവനത്തിലേക്ക് (www.smokypost.com) അയയ്ക്കുന്നു. നിങ്ങൾ പങ്കിടുന്ന ഓരോ ഇനത്തിന്റെയും ഉള്ളടക്കം പങ്കിടുമ്പോൾ അയയ്ക്കും."
+
+#: includes/Admin/Page.php:189
+msgid "Create a free account"
+msgstr "സൗജന്യ അക്കൗണ്ട് സൃഷ്ടിക്കുക"
+
+#: includes/Admin/Page.php:191 includes/Admin/Page.php:200 includes/Admin/Page.php:213
+msgid "E-mail"
+msgstr "ഇമെയിൽ"
+
+#: includes/Admin/Page.php:192
+msgid "Password (at least 8 characters)"
+msgstr "പാസ്‌വേഡ് (കുറഞ്ഞത് 8 അക്ഷരങ്ങൾ)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:194
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "%1$s, %2$s എന്നിവ ഞാൻ അംഗീകരിക്കുന്നു."
+
+#: includes/Admin/Page.php:195
+msgid "Create account and connect"
+msgstr "അക്കൗണ്ട് സൃഷ്ടിച്ച് ബന്ധിപ്പിക്കുക"
+
+#: includes/Admin/Page.php:198
+msgid "I already have an account"
+msgstr "എനിക്ക് ഇതിനകം അക്കൗണ്ടുണ്ട്"
+
+#: includes/Admin/Page.php:201 includes/Admin/Page.php:471
+msgid "Password"
+msgstr "പാസ്‌വേഡ്"
+
+#: includes/Admin/Page.php:202
+msgid "Sign in and connect"
+msgstr "സൈൻ ഇൻ ചെയ്ത് ബന്ധിപ്പിക്കുക"
+
+#: includes/Admin/Page.php:205
+msgid "Use a license key instead"
+msgstr "പകരം ലൈസൻസ് കീ ഉപയോഗിക്കുക"
+
+#: includes/Admin/Page.php:208
+msgid "Connect with license key"
+msgstr "ലൈസൻസ് കീ ഉപയോഗിച്ച് ബന്ധിപ്പിക്കുക"
+
+#: includes/Admin/Page.php:211
+msgid "Forgot your password?"
+msgstr "പാസ്‌വേഡ് മറന്നോ?"
+
+#: includes/Admin/Page.php:214
+msgid "Send reset link"
+msgstr "പുനഃസജ്ജമാക്കാനുള്ള ലിങ്ക് അയയ്ക്കുക"
+
+#: includes/Admin/Page.php:233
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "ഓരോ പ്ലാറ്റ്‌ഫോമും ബന്ധിപ്പിച്ച് ഈ വെബ്‌സൈറ്റ് പങ്കിടേണ്ട പേജോ അക്കൗണ്ടോ തിരഞ്ഞെടുക്കുക."
+
+#: includes/Admin/Page.php:248
+msgid "Not included in your plan."
+msgstr "നിങ്ങളുടെ പ്ലാനിൽ ഉൾപ്പെട്ടിട്ടില്ല."
+
+#: includes/Admin/Page.php:252
+msgid "Temporarily unavailable. Please try again later."
+msgstr "താൽക്കാലികമായി ലഭ്യമല്ല. പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
+
+#: includes/Admin/Page.php:263
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "ബന്ധത്തിന്റെ കാലാവധി കഴിഞ്ഞു. പങ്കിടൽ തുടരാൻ വീണ്ടും ബന്ധിപ്പിക്കുക."
+
+#: includes/Admin/Page.php:264
+msgid "Connect again"
+msgstr "വീണ്ടും ബന്ധിപ്പിക്കുക"
+
+#: includes/Admin/Page.php:267
+msgid "Change"
+msgstr "മാറ്റുക"
+
+#: includes/Admin/Page.php:269
+msgid "Remove"
+msgstr "നീക്കം ചെയ്യുക"
+
+#: includes/Admin/Page.php:273
+msgid "Not connected."
+msgstr "ബന്ധിപ്പിച്ചിട്ടില്ല."
+
+#: includes/Admin/Page.php:275 includes/Admin/Page.php:367
+msgid "Connect"
+msgstr "ബന്ധിപ്പിക്കുക"
+
+#: includes/Admin/Page.php:279
+msgid "Choose from your Facebook login"
+msgstr "നിങ്ങളുടെ Facebook ലോഗിനിൽ നിന്ന് തിരഞ്ഞെടുക്കുക"
+
+#: includes/Admin/Page.php:303
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "നിങ്ങളുടെ ടെക്സ്റ്റും ലിങ്കും നിങ്ങളുടെ ഒരു Facebook പേജിൽ പോസ്റ്റ് ചെയ്യുന്നു. നിങ്ങൾ Facebook വഴി സൈൻ ഇൻ ചെയ്യുന്നു."
+
+#: includes/Admin/Page.php:305
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Facebook പേജുമായി ബന്ധിപ്പിച്ച Instagram പ്രൊഫഷണൽ അക്കൗണ്ട് ആവശ്യമാണ്. നിങ്ങൾ Facebook വഴി സൈൻ ഇൻ ചെയ്യുന്നു."
+
+#: includes/Admin/Page.php:307
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "നിങ്ങളുടെ ടെക്സ്റ്റും ലിങ്കും നിങ്ങളുടെ ഒരു LinkedIn കമ്പനി പേജിൽ പോസ്റ്റ് ചെയ്യുന്നു. നിങ്ങൾ LinkedIn വഴി സൈൻ ഇൻ ചെയ്യുന്നു."
+
+#: includes/Admin/Page.php:309
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "നിങ്ങളുടെ ടെക്സ്റ്റ്, ഹാഷ്‌ടാഗുകൾ, ചിത്രമുള്ള ലിങ്ക് കാർഡ് എന്നിവ നിങ്ങളുടെ Bluesky അക്കൗണ്ടിൽ പോസ്റ്റ് ചെയ്യുന്നു. നിങ്ങളുടെ ഹാൻഡിലും ആപ്പ് പാസ്‌വേഡും ഉപയോഗിച്ച് ബന്ധിപ്പിക്കാം."
+
+#: includes/Admin/Page.php:311
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "നിങ്ങളുടെ ടെക്സ്റ്റ്, ഹാഷ്‌ടാഗുകൾ, ലിങ്ക് എന്നിവ ഏത് Mastodon സെർവറിലെയും നിങ്ങളുടെ Mastodon അക്കൗണ്ടിൽ പോസ്റ്റ് ചെയ്യുന്നു. നിങ്ങളുടെ സ്വന്തം സെർവറിൽ SmokyPost-ന് അനുമതി നൽകുന്നു."
+
+#: includes/Admin/Page.php:313
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "നിങ്ങളുടെ ടെക്സ്റ്റും ലിങ്ക് കാർഡും നിങ്ങളുടെ Threads പ്രൊഫൈലിൽ പോസ്റ്റ് ചെയ്യുന്നു. നിങ്ങൾ Threads വഴി സൈൻ ഇൻ ചെയ്യുന്നു."
+
+#: includes/Admin/Page.php:315
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "നിങ്ങളുടെ ടെക്സ്റ്റ്, ടാഗുകൾ, ചിത്രമുള്ള ലിങ്ക് കാർഡ് എന്നിവ നിങ്ങളുടെ ഒരു Tumblr ബ്ലോഗിൽ പോസ്റ്റ് ചെയ്യുന്നു. നിങ്ങൾ Tumblr വഴി സൈൻ ഇൻ ചെയ്യുന്നു."
+
+#: includes/Admin/Page.php:330
+msgid "Automatic sharing:"
+msgstr "സ്വയമേവയുള്ള പങ്കിടൽ:"
+
+#: includes/Admin/Page.php:330
+msgid "On"
+msgstr "ഓൺ"
+
+#: includes/Admin/Page.php:330
+msgid "Off"
+msgstr "ഓഫ്"
+
+#: includes/Admin/Page.php:331
+msgid "Turn off"
+msgstr "ഓഫാക്കുക"
+
+#: includes/Admin/Page.php:331
+msgid "Turn on"
+msgstr "ഓണാക്കുക"
+
+#: includes/Admin/Page.php:332
+msgid "New items are shared here when they are published."
+msgstr "പുതിയ ഇനങ്ങൾ പ്രസിദ്ധീകരിക്കുമ്പോൾ ഇവിടെ പങ്കിടും."
+
+#: includes/Admin/Page.php:332
+msgid "Only shared when you click \"Share now\"."
+msgstr "\"ഇപ്പോൾ പങ്കിടുക\" ക്ലിക്ക് ചെയ്യുമ്പോൾ മാത്രം പങ്കിടും."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:348
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "നിങ്ങൾ സൈൻ ഇൻ ചെയ്തു, പക്ഷേ നിങ്ങളുടെ അക്കൗണ്ടുകൾ പട്ടികപ്പെടുത്താനായില്ല: %s"
+
+#: includes/Admin/Page.php:349
+msgid "Try again"
+msgstr "വീണ്ടും ശ്രമിക്കുക"
+
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:770 includes/Admin/Page.php:826 includes/Editor.php:149 includes/Editor.php:485
+msgid "Cancel"
+msgstr "റദ്ദാക്കുക"
+
+#: includes/Admin/Page.php:354
+msgid "Connect your account first."
+msgstr "ആദ്യം നിങ്ങളുടെ അക്കൗണ്ട് ബന്ധിപ്പിക്കുക."
+
+#: includes/Admin/Page.php:354
+msgid "Sign in first to see your pages."
+msgstr "നിങ്ങളുടെ പേജുകൾ കാണാൻ ആദ്യം സൈൻ ഇൻ ചെയ്യുക."
+
+#: includes/Admin/Page.php:355
+msgid "No page or account with posting rights was found for this login."
+msgstr "ഈ ലോഗിനിൽ പോസ്റ്റ് ചെയ്യാൻ അവകാശമുള്ള പേജോ അക്കൗണ്ടോ കണ്ടെത്തിയില്ല."
+
+#: includes/Admin/Page.php:357
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "നിങ്ങളുടെ Instagram അക്കൗണ്ട് പ്രൊഫഷണൽ അക്കൗണ്ടാണെന്നും നിങ്ങളുടെ ഒരു Facebook പേജുമായി ബന്ധിപ്പിച്ചിട്ടുണ്ടെന്നും പരിശോധിക്കുക."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:381
+#, php-format
+msgid "(via %s)"
+msgstr "(%s വഴി)"
+
+#: includes/Admin/Page.php:386
+msgid "Use this account"
+msgstr "ഈ അക്കൗണ്ട് ഉപയോഗിക്കുക"
+
+#: includes/Admin/Page.php:389
+msgid "Missing a page?"
+msgstr "ഏതെങ്കിലും പേജ് കാണുന്നില്ലേ?"
+
+#: includes/Admin/Page.php:390
+msgid "Sign in with another account"
+msgstr "മറ്റൊരു അക്കൗണ്ട് ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക"
+
+#: includes/Admin/Page.php:403
+msgid "Content types"
+msgstr "ഉള്ളടക്ക തരങ്ങൾ"
+
+#: includes/Admin/Page.php:407
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "ഈ തരങ്ങൾ മാത്രമേ സ്വയമേവ പങ്കിടൂ, എഡിറ്ററിൽ SmokyPost ബോക്സ് ലഭിക്കുന്നതും ഇവയ്ക്ക് മാത്രം."
+
+#: includes/Admin/Page.php:409
+msgid "Automatic sharing"
+msgstr "സ്വയമേവയുള്ള പങ്കിടൽ"
+
+#: includes/Admin/Page.php:410
+msgid "Share new items automatically when they are published to:"
+msgstr "പുതിയ ഇനങ്ങൾ പ്രസിദ്ധീകരിക്കുമ്പോൾ സ്വയമേവ പങ്കിടേണ്ടത്:"
+
+#: includes/Admin/Page.php:412
+msgid "not connected"
+msgstr "ബന്ധിപ്പിച്ചിട്ടില്ല"
+
+#: includes/Admin/Page.php:415
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "ഒരു പ്ലാറ്റ്‌ഫോമിലേക്കുള്ള സ്വയമേവയുള്ള പങ്കിടൽ നിർത്താൻ അതിന്റെ ടിക്ക് മാറ്റുക. സ്വയമേവയുള്ള പങ്കിടൽ ഓഫാക്കാൻ എല്ലാ ടിക്കും മാറ്റുക. എഡിറ്ററിലോ പോസ്റ്റ് പട്ടികയിലോ \"ഇപ്പോൾ പങ്കിടുക\" ഉപയോഗിച്ച് ഏത് ഇനവും നിങ്ങൾക്ക് തുടർന്നും സ്വയം പങ്കിടാം, എഡിറ്ററിൽ ഒറ്റ ഇനത്തിന് മാത്രം ഒരു പ്ലാറ്റ്‌ഫോമിന്റെ ടിക്ക് മാറ്റുകയും ചെയ്യാം."
+
+#: includes/Admin/Page.php:417
+msgid "Automatically created items"
+msgstr "സ്വയമേവ സൃഷ്ടിച്ച ഇനങ്ങൾ"
+
+#: includes/Admin/Page.php:417
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "മറ്റ് പ്ലഗിനുകൾ, ഇംപോർട്ടറുകൾ, REST API അല്ലെങ്കിൽ WP-CLI പ്രസിദ്ധീകരിക്കുന്ന ഇനങ്ങളും പങ്കിടുക"
+
+#: includes/Admin/Page.php:418
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "സ്ഥിരസ്ഥിതിയായി ഓൺ. കോഡ് വഴി സൃഷ്ടിക്കുന്ന ഇനങ്ങൾ (ഉദാഹരണത്തിന് ഓട്ടോബ്ലോഗ് അല്ലെങ്കിൽ ഫീഡ് ഇംപോർട്ടർ) മുകളിലുള്ള പ്ലാറ്റ്‌ഫോമുകളിൽ പങ്കിടും. എഡിറ്ററിൽ പ്രസിദ്ധീകരിക്കുന്നത് മാത്രം പങ്കിടണമെങ്കിൽ ഇത് ഓഫാക്കുക."
+
+#: includes/Admin/Page.php:419
+msgid "Skip imported items older than"
+msgstr "ഇതിലും പഴയ ഇംപോർട്ട് ചെയ്ത ഇനങ്ങൾ ഒഴിവാക്കുക"
+
+#: includes/Admin/Page.php:419
+msgid "hours"
+msgstr "മണിക്കൂർ"
+
+#: includes/Admin/Page.php:421
+msgid "Deleting items"
+msgstr "ഇനങ്ങൾ ഇല്ലാതാക്കൽ"
+
+#: includes/Admin/Page.php:421
+msgid "Delete the shared posts when the item is deleted"
+msgstr "ഇനം ഇല്ലാതാക്കുമ്പോൾ പങ്കിട്ട പോസ്റ്റുകളും ഇല്ലാതാക്കുക"
+
+#: includes/Admin/Page.php:422
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "സ്ഥിരസ്ഥിതിയായി ഓഫ്. നിങ്ങൾ ഒരു ഇനം ട്രാഷിലേക്ക് മാറ്റുകയോ ഇല്ലാതാക്കുകയോ ചെയ്യുമ്പോൾ, SmokyPost അതിന്റെ പോസ്റ്റുകൾ Facebook, LinkedIn, Bluesky, Mastodon, Threads, Tumblr എന്നിവയിൽ നിന്നും നീക്കം ചെയ്യും. പോസ്റ്റുകൾ ഇല്ലാതാക്കാൻ Instagram മറ്റ് ആപ്പുകളെ അനുവദിക്കുന്നില്ല, അതിനാൽ അവ Instagram ആപ്പിൽ തന്നെ ഇല്ലാതാക്കണം. ട്രാഷിൽ നിന്ന് ഒരു ഇനം പുനഃസ്ഥാപിച്ചാൽ സോഷ്യൽ പോസ്റ്റുകൾ തിരികെ വരില്ല."
+
+#: includes/Admin/Page.php:424
+msgid "Message template"
+msgstr "സന്ദേശ ടെംപ്ലേറ്റ്"
+
+#: includes/Admin/Page.php:426
+msgid "Placeholders:"
+msgstr "പ്ലേസ്‌ഹോൾഡറുകൾ:"
+
+#: includes/Admin/Page.php:426
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "ഓരോ പ്ലാറ്റ്‌ഫോമും ലിങ്ക് ഒരു പ്രിവ്യൂ കാർഡായി ചേർക്കുന്നു; Instagram-ൽ അത് ടെക്സ്റ്റിന്റെ അവസാനം ചേർക്കും."
+
+#: includes/Admin/Page.php:427
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "{hashtags} എന്നതിനായി പോസ്റ്റ് ടാഗുകൾ ഹാഷ്‌ടാഗുകളാക്കുക"
+
+#: includes/Admin/Page.php:429
+msgid "Default image"
+msgstr "സ്ഥിരസ്ഥിതി ചിത്രം"
+
+#: includes/Admin/Page.php:430
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "ഇനത്തിന് ഫീച്ചേഡ് ചിത്രവും ഉള്ളടക്കത്തിൽ ചിത്രവും ഇല്ലാത്തപ്പോൾ ഉപയോഗിക്കുന്നു. Instagram-ന് എപ്പോഴും ഒരു ചിത്രം വേണം."
+
+#: includes/Admin/Page.php:444
+msgid "E-mail me when"
+msgstr "എനിക്ക് ഇമെയിൽ അയയ്ക്കേണ്ടത്"
+
+#: includes/Admin/Page.php:445
+msgid "a share fails"
+msgstr "ഒരു പങ്കിടൽ പരാജയപ്പെടുമ്പോൾ"
+
+#: includes/Admin/Page.php:446
+msgid "an item was shared"
+msgstr "ഒരു ഇനം പങ്കിട്ടപ്പോൾ"
+
+#: includes/Admin/Page.php:447
+msgid "You get one e-mail per item. A failed share is reported after SmokyPost has tried several times, and the same problem on the same platform is reported once a day. An e-mail that a connection has expired is always sent."
+msgstr "ഓരോ ഇനത്തിനും ഒരു ഇമെയിൽ ലഭിക്കും. SmokyPost പലതവണ ശ്രമിച്ചതിന് ശേഷമാണ് പരാജയപ്പെട്ട പങ്കിടൽ അറിയിക്കുന്നത്, ഒരേ പ്ലാറ്റ്‌ഫോമിലെ ഒരേ പ്രശ്നം ദിവസത്തിൽ ഒരിക്കൽ മാത്രം അറിയിക്കും. ബന്ധത്തിന്റെ കാലാവധി കഴിഞ്ഞുവെന്ന ഇമെയിൽ എപ്പോഴും അയയ്ക്കും."
+
+#: includes/Admin/Page.php:449
+msgid "Send e-mails to"
+msgstr "ഇമെയിലുകൾ അയയ്ക്കേണ്ടത്"
+
+#. translators: %s: e-mail address
+#: includes/Admin/Page.php:452
+#, php-format
+msgid "Separate several addresses with commas. Leave empty to use the administrator address of this site (%s)."
+msgstr "ഒന്നിലധികം വിലാസങ്ങൾ കോമ കൊണ്ട് വേർതിരിക്കുക. ഈ വെബ്‌സൈറ്റിന്റെ അഡ്മിനിസ്ട്രേറ്റർ വിലാസം (%s) ഉപയോഗിക്കാൻ ശൂന്യമായി വിടുക."
+
+#: includes/Admin/Page.php:454
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Admin/Page.php:455
+msgid "Send SmokyPost e-mails through an SMTP account"
+msgstr "SmokyPost ഇമെയിലുകൾ SMTP അക്കൗണ്ട് വഴി അയയ്ക്കുക"
+
+#: includes/Admin/Page.php:456
+msgid "Use this when e-mails from your site do not arrive. Only the e-mails of SmokyPost use this account, other e-mails of your site stay as they are. You do not need a separate SMTP plugin for SmokyPost."
+msgstr "നിങ്ങളുടെ വെബ്‌സൈറ്റിൽ നിന്നുള്ള ഇമെയിലുകൾ എത്താത്തപ്പോൾ ഇത് ഉപയോഗിക്കുക. SmokyPost-ന്റെ ഇമെയിലുകൾ മാത്രമേ ഈ അക്കൗണ്ട് ഉപയോഗിക്കൂ, വെബ്‌സൈറ്റിന്റെ മറ്റ് ഇമെയിലുകൾ അതേപടി തുടരും. SmokyPost-നായി പ്രത്യേക SMTP പ്ലഗിൻ ആവശ്യമില്ല."
+
+#: includes/Admin/Page.php:458
+msgid "SMTP server"
+msgstr "SMTP സെർവർ"
+
+#: includes/Admin/Page.php:459
+msgid "Port"
+msgstr "പോർട്ട്"
+
+#: includes/Admin/Page.php:460
+msgid "Encryption"
+msgstr "എൻക്രിപ്ഷൻ"
+
+#: includes/Admin/Page.php:462
+msgid "TLS (usually port 587)"
+msgstr "TLS (സാധാരണയായി പോർട്ട് 587)"
+
+#: includes/Admin/Page.php:463
+msgid "SSL (usually port 465)"
+msgstr "SSL (സാധാരണയായി പോർട്ട് 465)"
+
+#: includes/Admin/Page.php:464
+msgid "No encryption"
+msgstr "എൻക്രിപ്ഷൻ ഇല്ല"
+
+#: includes/Admin/Page.php:469
+msgid "Username"
+msgstr "ഉപയോക്തൃനാമം"
+
+#: includes/Admin/Page.php:473
+msgid "The password is set in wp-config.php."
+msgstr "പാസ്‌വേഡ് wp-config.php-ൽ സജ്ജമാക്കിയിരിക്കുന്നു."
+
+#: includes/Admin/Page.php:477
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "പാസ്‌വേഡ് സേവ് ചെയ്തിട്ടുണ്ട്. നിലനിർത്താൻ ഇത് ശൂന്യമായി വിടുക."
+
+#: includes/Admin/Page.php:477
+msgid "Remove the saved password"
+msgstr "സേവ് ചെയ്ത പാസ്‌വേഡ് നീക്കം ചെയ്യുക"
+
+#: includes/Admin/Page.php:479
+msgid "The password is stored encrypted and never shown again. For Gmail and Outlook use an app password."
+msgstr "പാസ്‌വേഡ് എൻക്രിപ്റ്റ് ചെയ്ത് സൂക്ഷിക്കുന്നു, പിന്നീടൊരിക്കലും കാണിക്കില്ല. Gmail, Outlook എന്നിവയ്ക്ക് ആപ്പ് പാസ്‌വേഡ് ഉപയോഗിക്കുക."
+
+#: includes/Admin/Page.php:483
+msgid "From e-mail"
+msgstr "അയയ്ക്കുന്നയാളുടെ ഇമെയിൽ"
+
+#: includes/Admin/Page.php:484
+msgid "Most providers only accept an address that belongs to the account."
+msgstr "മിക്ക ദാതാക്കളും ആ അക്കൗണ്ടിന്റെ വിലാസം മാത്രമേ സ്വീകരിക്കൂ."
+
+#: includes/Admin/Page.php:485
+msgid "From name"
+msgstr "അയയ്ക്കുന്നയാളുടെ പേര്"
+
+#: includes/Admin/Page.php:488
+msgid "Save Changes"
+msgstr "മാറ്റങ്ങൾ സേവ് ചെയ്യുക"
+
+#: includes/Admin/Page.php:489
+msgid "Send a test e-mail"
+msgstr "ടെസ്റ്റ് ഇമെയിൽ അയയ്ക്കുക"
+
+#: includes/Admin/Page.php:490
+msgid "The test e-mail saves the values above first and then uses them."
+msgstr "ടെസ്റ്റ് ഇമെയിൽ ആദ്യം മുകളിലുള്ള മൂല്യങ്ങൾ സേവ് ചെയ്ത് പിന്നീട് അവ ഉപയോഗിക്കുന്നു."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:505
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "കഴിഞ്ഞ %d ദിവസത്തെ പങ്കിടലുകൾ."
+msgstr[1] "കഴിഞ്ഞ %d ദിവസങ്ങളിലെ പങ്കിടലുകൾ."
+
+#: includes/Admin/Page.php:517
+msgid "Date"
+msgstr "തീയതി"
+
+#: includes/Admin/Page.php:517
+msgid "Item"
+msgstr "ഇനം"
+
+#: includes/Admin/Page.php:517
+msgid "Result"
+msgstr "ഫലം"
+
+#: includes/Admin/Page.php:538
+msgid "Nothing shared yet."
+msgstr "ഇതുവരെ ഒന്നും പങ്കിട്ടിട്ടില്ല."
+
+#: includes/Admin/Page.php:547
+msgid "Clear history"
+msgstr "ചരിത്രം മായ്‌ക്കുക"
+
+#: includes/Admin/Page.php:547
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന തീയതികളിലെ ചരിത്രമോ മുഴുവനുമോ മായ്‌ക്കണോ? ഇതിനകം പങ്കിട്ടവ നിങ്ങളുടെ സോഷ്യൽ അക്കൗണ്ടുകളിൽ നിലനിൽക്കും. മായ്‌ച്ച ഇനങ്ങൾ ഈ പട്ടികയിൽ പിന്നെ കാണില്ല."
+
+#: includes/Admin/Page.php:549
+msgid "From"
+msgstr "മുതൽ"
+
+#: includes/Admin/Page.php:551
+msgid "To"
+msgstr "വരെ"
+
+#: includes/Admin/Page.php:554
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "ആദ്യ ഇനം മുതൽ തുടങ്ങാനോ ഇന്ന് അവസാനിപ്പിക്കാനോ തീയതി ശൂന്യമായി വിടുക."
+
+#: includes/Admin/Page.php:555
+msgid "Clear these dates"
+msgstr "ഈ തീയതികൾ മായ്‌ക്കുക"
+
+#: includes/Admin/Page.php:555
+msgid "Clear all history"
+msgstr "മുഴുവൻ ചരിത്രവും മായ്‌ക്കുക"
+
+#: includes/Admin/Page.php:565 includes/Admin/Page.php:565
+msgid "Day"
+msgstr "ദിവസം"
+
+#: includes/Admin/Page.php:569 includes/Admin/Page.php:569
+msgid "Month"
+msgstr "മാസം"
+
+#: includes/Admin/Page.php:573 includes/Admin/Page.php:573
+msgid "Year"
+msgstr "വർഷം"
+
+#: includes/Admin/Page.php:590 includes/Admin/Page.php:702
+msgid "Plan"
+msgstr "പ്ലാൻ"
+
+#: includes/Admin/Page.php:591
+msgid "License key"
+msgstr "ലൈസൻസ് കീ"
+
+#: includes/Admin/Page.php:592
+msgid "Shared today"
+msgstr "ഇന്ന് പങ്കിട്ടത്"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:595 includes/Admin/Page.php:598
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%2$d ഇനങ്ങളിൽ %1$d"
+
+#: includes/Admin/Page.php:601
+msgid "This site"
+msgstr "ഈ വെബ്‌സൈറ്റ്"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site"
+msgstr "ഈ വെബ്‌സൈറ്റ് വിച്ഛേദിക്കുക"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "SmokyPost-ൽ നിന്ന് ഈ വെബ്‌സൈറ്റ് വിച്ഛേദിക്കണോ? നിങ്ങൾ വീണ്ടും സൈൻ ഇൻ ചെയ്യുന്നതുവരെ പങ്കിടൽ നിലയ്ക്കും."
+
+#: includes/Admin/Page.php:608
+msgid "Yes, disconnect"
+msgstr "അതെ, വിച്ഛേദിക്കുക"
+
+#: includes/Admin/Page.php:617
+msgid "How Pro works"
+msgstr "Pro എങ്ങനെ പ്രവർത്തിക്കുന്നു"
+
+#: includes/Admin/Page.php:618
+msgid "Pay securely through Paddle."
+msgstr "Paddle വഴി സുരക്ഷിതമായി പണമടയ്ക്കുക."
+
+#: includes/Admin/Page.php:619
+msgid "Download SmokyPost Pro with the button below."
+msgstr "താഴെയുള്ള ബട്ടൺ ഉപയോഗിച്ച് SmokyPost Pro ഡൗൺലോഡ് ചെയ്യുക."
+
+#: includes/Admin/Page.php:619
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "ഈ പേജിലേക്ക് മടങ്ങിവരിക. \"SmokyPost Pro ഡൗൺലോഡ് ചെയ്യുക\" ബട്ടൺ കാണാം, അതേ ലിങ്ക് ഞങ്ങൾ ഇമെയിലിലും അയയ്ക്കും."
+
+#: includes/Admin/Page.php:620
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "പ്ലഗിനുകൾ > പുതിയത് ചേർക്കുക > പ്ലഗിൻ അപ്‌ലോഡ് എന്നതിൽ ഇൻസ്റ്റാൾ ചെയ്ത് സജീവമാക്കുക. നിങ്ങളുടെ ലൈസൻസ് സ്വയമേവ തിരിച്ചറിയും, കീ നൽകേണ്ടതില്ല."
+
+#: includes/Admin/Page.php:621
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost-നൊപ്പം പ്രവർത്തിക്കുന്ന രണ്ടാമത്തെ പ്ലഗിനാണ് SmokyPost Pro: രണ്ടും സജീവമായി നിലനിർത്തുക. ഏകദേശം ഒരു മിനിറ്റ് മതി. ആദ്യ പേയ്‌മെന്റ് മുതൽ 14 ദിവസത്തിനുള്ളിൽ മുഴുവൻ പണവും തിരികെ."
+
+#: includes/Admin/Page.php:635
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "നിങ്ങളുടെ പേയ്‌മെന്റ് ഇവിടെ കാണിക്കാൻ പതിവിലും കൂടുതൽ സമയമെടുക്കുന്നു. കുറച്ച് മിനിറ്റുകൾക്ക് ശേഷം ഈ പേജ് വീണ്ടും ലോഡ് ചെയ്യുക. ഒരു മണിക്കൂറിന് ശേഷവും നിങ്ങളുടെ പ്ലാൻ സൗജന്യമായി തുടരുന്നെങ്കിൽ info@smokypost.com-ലേക്ക് എഴുതുക."
+
+#: includes/Admin/Page.php:639
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "പേയ്‌മെന്റ് ലഭിച്ചു. നിങ്ങളുടെ പ്ലാൻ ഉടൻ സജീവമാകും, ഈ പേജ് സ്വയം വീണ്ടും പരിശോധിക്കും."
+
+#: includes/Admin/Page.php:651
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:654
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s ഇൻസ്റ്റാൾ ചെയ്തിട്ടുണ്ട്, സജീവമാണ്."
+
+#: includes/Admin/Page.php:655
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "അതിന്റെ ക്രമീകരണങ്ങൾ SmokyPost > Pro എന്നതിലും കലണ്ടർ SmokyPost > കലണ്ടർ എന്നതിലുമാണ്. അത് സ്വയം അപ്ഡേറ്റ് ചെയ്യും."
+
+#: includes/Admin/Page.php:662
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro ഇൻസ്റ്റാൾ ചെയ്തിട്ടുണ്ട്, പക്ഷേ സജീവമല്ല. പ്ലഗിനുകൾ പേജിൽ അത് സജീവമാക്കുക."
+
+#: includes/Admin/Page.php:662
+msgid "Open Plugins"
+msgstr "പ്ലഗിനുകൾ തുറക്കുക"
+
+#: includes/Admin/Page.php:667
+msgid "Download SmokyPost Pro"
+msgstr "SmokyPost Pro ഡൗൺലോഡ് ചെയ്യുക"
+
+#: includes/Admin/Page.php:668
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "ലിങ്ക് ഒരു മണിക്കൂർ പ്രവർത്തിക്കും. എപ്പോൾ വേണമെങ്കിലും ഇവിടെ വന്ന് പുതിയത് എടുക്കാം."
+
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1320 includes/Api.php:134
+msgid "Something went wrong. Please try again."
+msgstr "എന്തോ കുഴപ്പം സംഭവിച്ചു. വീണ്ടും ശ്രമിക്കുക."
+
+#: includes/Admin/Page.php:697
+msgid "Plans"
+msgstr "പ്ലാനുകൾ"
+
+#: includes/Admin/Page.php:702
+msgid "Sites"
+msgstr "വെബ്‌സൈറ്റുകൾ"
+
+#: includes/Admin/Page.php:702
+msgid "Items per day"
+msgstr "ദിവസേനയുള്ള ഇനങ്ങൾ"
+
+#: includes/Admin/Page.php:702
+msgid "Price"
+msgstr "വില"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:714
+#, php-format
+msgid "%s per year"
+msgstr "വർഷം %s"
+
+#: includes/Admin/Page.php:716
+msgid "Current plan"
+msgstr "നിലവിലെ പ്ലാൻ"
+
+#: includes/Admin/Page.php:719
+msgid "Switch to this plan"
+msgstr "ഈ പ്ലാനിലേക്ക് മാറുക"
+
+#: includes/Admin/Page.php:719
+msgid "Upgrade"
+msgstr "അപ്ഗ്രേഡ് ചെയ്യുക"
+
+#: includes/Admin/Page.php:724
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "പേയ്‌മെന്റുകൾ Paddle സുരക്ഷിതമായി കൈകാര്യം ചെയ്യുന്നു. വിലകൾ യുഎസ് ഡോളറിലാണ്, ബാധകമായ നികുതികൾ ചെക്കൗട്ടിൽ ചേർക്കും."
+
+#: includes/Admin/Page.php:726
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "പ്ലാൻ മാറ്റം ഉടൻ പ്രാബല്യത്തിൽ വരും. എന്തെങ്കിലും ഈടാക്കുന്നതിന് മുമ്പ് കൃത്യമായ തുക കണ്ട് നിങ്ങൾ സ്ഥിരീകരിക്കും."
+
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:830
+msgid "Manage subscription"
+msgstr "സബ്സ്ക്രിപ്ഷൻ കൈകാര്യം ചെയ്യുക"
+
+#: includes/Admin/Page.php:739
+msgid "Queue and calendar"
+msgstr "ക്യൂവും കലണ്ടറും"
+
+#: includes/Admin/Page.php:740
+msgid "Automatic re-sharing"
+msgstr "സ്വയമേവ വീണ്ടും പങ്കിടൽ"
+
+#: includes/Admin/Page.php:741
+msgid "Different text for each platform"
+msgstr "ഓരോ പ്ലാറ്റ്‌ഫോമിനും വ്യത്യസ്ത ടെക്സ്റ്റ്"
+
+#: includes/Admin/Page.php:742
+msgid "Connection links for clients"
+msgstr "ക്ലയന്റുകൾക്കുള്ള കണക്ഷൻ ലിങ്കുകൾ"
+
+#: includes/Admin/Page.php:757
+msgid "Cancel and refund"
+msgstr "റദ്ദാക്കലും റീഫണ്ടും"
+
+#: includes/Admin/Page.php:759
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "ആദ്യ പേയ്‌മെന്റ് മുതൽ 14 ദിവസത്തിനുള്ളിൽ റീഫണ്ട് ലഭ്യമാണ്. \"സബ്സ്ക്രിപ്ഷൻ കൈകാര്യം ചെയ്യുക\" എന്നതിൽ നിന്ന് എപ്പോൾ വേണമെങ്കിലും പുതുക്കൽ നിർത്താം."
+
+#: includes/Admin/Page.php:760 includes/Admin/Page.php:771
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "പേയ്‌മെന്റിനെക്കുറിച്ച് ചോദ്യങ്ങളുണ്ടോ? info@smokypost.com-ലേക്ക് എഴുതുക."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:766
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "%s വരെ റദ്ദാക്കി മുഴുവൻ പണവും തിരികെ നേടാം."
+
+#: includes/Admin/Page.php:768
+msgid "Cancel and get a refund"
+msgstr "റദ്ദാക്കി റീഫണ്ട് നേടുക"
+
+#: includes/Admin/Page.php:768
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "സബ്സ്ക്രിപ്ഷൻ റദ്ദാക്കി മുഴുവൻ പണവും തിരികെ വാങ്ങണോ? നിങ്ങൾ അടച്ചതെല്ലാം പണമടച്ച കാർഡിലേക്ക് തിരികെ നൽകും. ഉപയോഗിച്ച ദിവസങ്ങൾക്ക് ഒന്നും കുറയ്ക്കില്ല. നിങ്ങളുടെ പ്ലാൻ ഉടൻ അവസാനിക്കുകയും ഈ വെബ്‌സൈറ്റ് സൗജന്യ പ്ലാനിലേക്ക് മടങ്ങുകയും ചെയ്യും."
+
+#: includes/Admin/Page.php:770
+msgid "Yes, cancel and refund"
+msgstr "അതെ, റദ്ദാക്കി റീഫണ്ട് നൽകുക"
+
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+msgid "Starter"
+msgstr "സ്റ്റാർട്ടർ"
+
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:786 includes/Admin/Page.php:870
+msgid "Agency"
+msgstr "ഏജൻസി"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:795
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "%s പ്ലാനിലേക്ക് മാറുക"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:801
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "നിങ്ങൾ പണമടച്ച കാർഡിൽ നിന്ന് (%2$s) ഇന്ന് %1$s ഈടാക്കും."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:804
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "നിങ്ങൾ പണമടച്ച കാർഡിൽ നിന്ന് ഇന്ന് %s ഈടാക്കും."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:809
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "നിങ്ങളുടെ അടുത്ത പുതുക്കൽ %s-ന് തന്നെ തുടരും."
+
+#: includes/Admin/Page.php:812
+msgid "Nothing is charged today."
+msgstr "ഇന്ന് ഒന്നും ഈടാക്കില്ല."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:816
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "വിലയിലെ വ്യത്യാസം %s-ലെ അടുത്ത പുതുക്കലിൽ ക്രെഡിറ്റ് ചെയ്യും."
+
+#: includes/Admin/Page.php:818
+msgid "The price difference is credited at your next renewal."
+msgstr "വിലയിലെ വ്യത്യാസം അടുത്ത പുതുക്കലിൽ ക്രെഡിറ്റ് ചെയ്യും."
+
+#: includes/Admin/Page.php:821
+msgid "Shall we continue?"
+msgstr "തുടരട്ടെ?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:824
+#, php-format
+msgid "Yes, charge %s"
+msgstr "അതെ, %s ഈടാക്കുക"
+
+#: includes/Admin/Page.php:824
+msgid "Yes, switch plan"
+msgstr "അതെ, പ്ലാൻ മാറ്റുക"
+
+#: includes/Admin/Page.php:828
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "മറ്റൊരു കാർഡ് ഉപയോഗിച്ച് പണമടയ്ക്കണോ? \"സബ്സ്ക്രിപ്ഷൻ കൈകാര്യം ചെയ്യുക\" തുറന്ന് പേയ്‌മെന്റ് രീതി പുതുക്കുക, പിന്നീട് വീണ്ടും പ്ലാൻ മാറ്റുക."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:856
+#, php-format
+msgid "ending in %s"
+msgstr "%s-ൽ അവസാനിക്കുന്നത്"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:859
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%2$s-ൽ അവസാനിക്കുന്ന %1$s"
+
+#: includes/Admin/Page.php:867
+msgid "Free"
+msgstr "സൗജന്യം"
+
+#: includes/Admin/Page.php:885
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "നിങ്ങൾ ഇമെയിൽ വിലാസം സ്ഥിരീകരിക്കുന്നതുവരെ പങ്കിടൽ താൽക്കാലികമായി നിർത്തിയിരിക്കുന്നു."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:887
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "നിങ്ങളുടെ ഇമെയിൽ വിലാസം സ്ഥിരീകരിക്കുക. ഇല്ലെങ്കിൽ %d ദിവസത്തിനുള്ളിൽ പങ്കിടൽ നിലയ്ക്കും."
+msgstr[1] "നിങ്ങളുടെ ഇമെയിൽ വിലാസം സ്ഥിരീകരിക്കുക. ഇല്ലെങ്കിൽ %d ദിവസങ്ങൾക്കുള്ളിൽ പങ്കിടൽ നിലയ്ക്കും."
+
+#: includes/Admin/Page.php:890
+msgid "Send the link again"
+msgstr "ലിങ്ക് വീണ്ടും അയയ്ക്കുക"
+
+#: includes/Admin/Page.php:923
+msgid "Bluesky handle"
+msgstr "Bluesky ഹാൻഡിൽ"
+
+#: includes/Admin/Page.php:924
+msgid "App password"
+msgstr "ആപ്പ് പാസ്‌വേഡ്"
+
+#: includes/Admin/Page.php:925
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "നിങ്ങളുടെ പ്രധാന Bluesky പാസ്‌വേഡല്ല, ആപ്പ് പാസ്‌വേഡ് ഉപയോഗിക്കുക. ഇതുപോലുള്ള ആപ്പുകൾക്ക് മാത്രമേ അത് ഉപയോഗിക്കാനാകൂ, എപ്പോൾ വേണമെങ്കിലും Bluesky-ൽ അത് ഇല്ലാതാക്കാം."
+
+#: includes/Admin/Page.php:926
+msgid "How do I get an app password?"
+msgstr "ആപ്പ് പാസ്‌വേഡ് എങ്ങനെ ലഭിക്കും?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:927
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "%s തുറക്കുക (അല്ലെങ്കിൽ Bluesky-ൽ Settings > Privacy and security > App passwords)."
+
+#: includes/Admin/Page.php:928
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "\"Add App Password\" ക്ലിക്ക് ചെയ്ത് SmokyPost എന്ന് പേരിടുക."
+
+#: includes/Admin/Page.php:929
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Bluesky കാണിക്കുന്ന പാസ്‌വേഡ് പകർത്തി ഇവിടെ ഒട്ടിക്കുക."
+
+#: includes/Admin/Page.php:935
+msgid "Your Mastodon server"
+msgstr "നിങ്ങളുടെ Mastodon സെർവർ"
+
+#: includes/Admin/Page.php:936
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "നിങ്ങളുടെ അക്കൗണ്ടുള്ള സെർവറിന്റെ വിലാസം, ഉദാഹരണത്തിന് mastodon.social, അല്ലെങ്കിൽ @name@mastodon.social പോലുള്ള നിങ്ങളുടെ പൂർണ്ണ നാമം. ആ സെർവറിൽ നിങ്ങൾ SmokyPost-ന് അനുമതി നൽകും."
+
+#: includes/Admin/Page.php:975
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "സൈൻ ഇൻ ചെയ്തു. ഇനി ഈ വെബ്‌സൈറ്റ് പങ്കിടേണ്ട അക്കൗണ്ട് തിരഞ്ഞെടുക്കുക."
+
+#: includes/Admin/Page.php:977
+msgid "The sign-in was cancelled."
+msgstr "സൈൻ ഇൻ റദ്ദാക്കി."
+
+#: includes/Admin/Page.php:978
+msgid "The sign-in did not work. Please try again."
+msgstr "സൈൻ ഇൻ വിജയിച്ചില്ല. വീണ്ടും ശ്രമിക്കുക."
+
+#: includes/Admin/Page.php:994
+msgid "Good to know:"
+msgstr "അറിഞ്ഞിരിക്കുക:"
+
+#: includes/Admin/Page.php:994
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "മറ്റ് പ്ലഗിനുകൾ, ഇംപോർട്ടറുകൾ അല്ലെങ്കിൽ REST API സൃഷ്ടിക്കുന്ന പോസ്റ്റുകൾ ഉൾപ്പെടെ, പുതിയ പോസ്റ്റുകൾ പ്രസിദ്ധീകരിക്കുമ്പോൾ SmokyPost സ്വയമേവ പങ്കിടുന്നു. താഴെയുള്ള ഓരോ പ്ലാറ്റ്‌ഫോമിന്റെയും കാർഡിലോ ക്രമീകരണങ്ങളിലോ സ്വയമേവയുള്ള പങ്കിടൽ ഓണാക്കാനോ ഓഫാക്കാനോ കഴിയും."
+
+#: includes/Admin/Page.php:996
+msgid "Got it"
+msgstr "മനസ്സിലായി"
+
+#: includes/Admin/Page.php:996
+msgid "Open settings"
+msgstr "ക്രമീകരണങ്ങൾ തുറക്കുക"
+
+#: includes/Admin/Page.php:1008
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost ഏതാണ്ട് തയ്യാറാണ്."
+
+#: includes/Admin/Page.php:1008
+msgid "Connect this site"
+msgstr "ഈ വെബ്‌സൈറ്റ് ബന്ധിപ്പിക്കുക"
+
+#: includes/Admin/Page.php:1021
+msgid "You are not allowed to do this."
+msgstr "ഇത് ചെയ്യാൻ നിങ്ങൾക്ക് അനുമതിയില്ല."
+
+#: includes/Admin/Page.php:1067 includes/Admin/Page.php:1135
+msgid "Please enter a valid e-mail address."
+msgstr "സാധുവായ ഇമെയിൽ വിലാസം നൽകുക."
+
+#: includes/Admin/Page.php:1069
+msgid "Please enter your password."
+msgstr "നിങ്ങളുടെ പാസ്‌വേഡ് നൽകുക."
+
+#: includes/Admin/Page.php:1071
+msgid "Please use a password with at least 8 characters."
+msgstr "കുറഞ്ഞത് 8 അക്ഷരങ്ങളുള്ള പാസ്‌വേഡ് ഉപയോഗിക്കുക."
+
+#: includes/Admin/Page.php:1073
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "സേവന നിബന്ധനകളും സ്വകാര്യതാ നയവും അംഗീകരിക്കുക."
+
+#: includes/Admin/Page.php:1096
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "നിങ്ങളുടെ അക്കൗണ്ട് തയ്യാറാണ്, ഈ വെബ്‌സൈറ്റ് ബന്ധിപ്പിച്ചു. നിങ്ങളുടെ വിലാസം സ്ഥിരീകരിക്കാൻ ഞങ്ങൾ ഒരു ഇമെയിൽ അയച്ചു."
+
+#: includes/Admin/Page.php:1112
+msgid "Signed in. This site is connected."
+msgstr "സൈൻ ഇൻ ചെയ്തു. ഈ വെബ്‌സൈറ്റ് ബന്ധിപ്പിച്ചു."
+
+#: includes/Admin/Page.php:1118
+msgid "Please enter your license key."
+msgstr "നിങ്ങളുടെ ലൈസൻസ് കീ നൽകുക."
+
+#: includes/Admin/Page.php:1129
+msgid "License activated. This site is connected."
+msgstr "ലൈസൻസ് സജീവമാക്കി. ഈ വെബ്‌സൈറ്റ് ബന്ധിപ്പിച്ചു."
+
+#: includes/Admin/Page.php:1138
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "ഈ വിലാസത്തിൽ അക്കൗണ്ടുണ്ടെങ്കിൽ, പാസ്‌വേഡ് പുനഃസജ്ജമാക്കാനുള്ള ലിങ്ക് ഞങ്ങൾ അയച്ചിട്ടുണ്ട്."
+
+#: includes/Admin/Page.php:1146
+msgid "This site is disconnected from SmokyPost."
+msgstr "ഈ വെബ്‌സൈറ്റ് SmokyPost-ൽ നിന്ന് വിച്ഛേദിച്ചു."
+
+#: includes/Admin/Page.php:1171
+msgid "Please choose valid dates."
+msgstr "സാധുവായ തീയതികൾ തിരഞ്ഞെടുക്കുക."
+
+#: includes/Admin/Page.php:1175
+msgid "The first date must be before the last date."
+msgstr "ആദ്യ തീയതി അവസാന തീയതിക്ക് മുമ്പായിരിക്കണം."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1189
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "ചരിത്രത്തിൽ നിന്ന് %d ഇനം മായ്‌ച്ചു."
+msgstr[1] "ചരിത്രത്തിൽ നിന്ന് %d ഇനങ്ങൾ മായ്‌ച്ചു."
+
+#: includes/Admin/Page.php:1189
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "മായ്‌ക്കാൻ ഒന്നുമില്ലായിരുന്നു. ഇപ്പോഴും അയച്ചുകൊണ്ടിരിക്കുന്ന ഇനങ്ങൾ പട്ടികയിൽ തുടരും."
+
+#: includes/Admin/Page.php:1197
+msgid "We sent the confirmation link again."
+msgstr "സ്ഥിരീകരണ ലിങ്ക് ഞങ്ങൾ വീണ്ടും അയച്ചു."
+
+#: includes/Admin/Page.php:1247
+msgid "Connected. Now choose the account this site shares to."
+msgstr "ബന്ധിപ്പിച്ചു. ഇനി ഈ വെബ്‌സൈറ്റ് പങ്കിടേണ്ട അക്കൗണ്ട് തിരഞ്ഞെടുക്കുക."
+
+#: includes/Admin/Page.php:1282
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "ആ പ്ലാൻ മാറ്റത്തിന്റെ കാലാവധി കഴിഞ്ഞു. പ്ലാൻ വീണ്ടും തിരഞ്ഞെടുക്കുക."
+
+#: includes/Admin/Page.php:1294
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "നിങ്ങളുടെ പ്ലാൻ മാറ്റുകയാണ്. ഇവിടെ കാണിക്കാൻ ഒരു മിനിറ്റെടുത്തേക്കാം."
+
+#: includes/Admin/Page.php:1311
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "നിങ്ങളുടെ റീഫണ്ടിന് അപേക്ഷിച്ചു, സബ്സ്ക്രിപ്ഷൻ റദ്ദാക്കി. നിങ്ങൾ പണമടച്ച കാർഡിലേക്ക് Paddle പണം തിരികെ നൽകും; അത് കാണിക്കാൻ കുറച്ച് ദിവസങ്ങളെടുത്തേക്കാം."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1333
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s ഇപ്പോൾ %2$s-മായി ബന്ധിപ്പിച്ചിരിക്കുന്നു."
+
+#: includes/Admin/Page.php:1349 includes/Admin/Page.php:1359
+msgid "Settings saved."
+msgstr "ക്രമീകരണങ്ങൾ സേവ് ചെയ്തു."
+
+#: includes/Admin/Page.php:1367
+msgid "SmokyPost test e-mail"
+msgstr "SmokyPost ടെസ്റ്റ് ഇമെയിൽ"
+
+#: includes/Admin/Page.php:1368
+msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
+msgstr "ഇത് SmokyPost-ൽ നിന്നുള്ള ടെസ്റ്റ് ഇമെയിലാണ്. ഇത് വായിക്കാനാകുന്നെങ്കിൽ SmokyPost-ന്റെ ഇമെയിലുകൾ നിങ്ങളിലെത്തുന്നുണ്ട്."
+
+#. translators: %s: e-mail addresses
+#: includes/Admin/Page.php:1372
+#, php-format
+msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
+msgstr "ടെസ്റ്റ് ഇമെയിൽ %s-ലേക്ക് അയച്ചു. നിങ്ങളുടെ ഇൻബോക്സും സ്പാം ഫോൾഡറും പരിശോധിക്കുക."
+
+#. translators: %s: error from the mail server
+#: includes/Admin/Page.php:1379
+#, php-format
+msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
+msgstr "ടെസ്റ്റ് ഇമെയിൽ അയയ്ക്കാനായില്ല: %s സെർവർ, പോർട്ട്, എൻക്രിപ്ഷൻ എന്നിവ പരിശോധിക്കുക."
+
+#: includes/Admin/Page.php:1380
+msgid "The test e-mail could not be sent. Check the server, port and encryption."
+msgstr "ടെസ്റ്റ് ഇമെയിൽ അയയ്ക്കാനായില്ല. സെർവർ, പോർട്ട്, എൻക്രിപ്ഷൻ എന്നിവ പരിശോധിക്കുക."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1395
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "%s-ലേക്കുള്ള സ്വയമേവയുള്ള പങ്കിടൽ ഓണാണ്."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1397
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "%s-ലേക്കുള്ള സ്വയമേവയുള്ള പങ്കിടൽ ഓഫാണ്."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "പങ്കിട്ടിട്ടില്ല"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "SmokyPost ഉപയോഗിച്ച് പങ്കിടുക"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d ഇനം പങ്കിടാനുള്ള ക്യൂവിൽ ചേർത്തു."
+msgstr[1] "%d ഇനങ്ങൾ പങ്കിടാനുള്ള ക്യൂവിൽ ചേർത്തു."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d ഇനം പങ്കിടാനായില്ല; SmokyPost കോളം കാണുക."
+msgstr[1] "%d ഇനങ്ങൾ പങ്കിടാനായില്ല; SmokyPost കോളം കാണുക."
+
+#: includes/Api.php:92
+msgid "This site is not connected to SmokyPost yet."
+msgstr "ഈ വെബ്‌സൈറ്റ് ഇതുവരെ SmokyPost-മായി ബന്ധിപ്പിച്ചിട്ടില്ല."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "പങ്കിടേണ്ട ചിത്രം"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "പങ്കിടാനായി തിരഞ്ഞെടുത്തത്"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "മറ്റൊരു ചിത്രം തിരഞ്ഞെടുക്കുക"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "ഒരു ചിത്രം തിരഞ്ഞെടുക്കുക"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "സ്വയമേവയുള്ള തിരഞ്ഞെടുപ്പ് ഉപയോഗിക്കുക"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "ഈ ഇനത്തിലെ ചിത്രങ്ങൾ:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "ഈ ചിത്രം ഉപയോഗിക്കുക"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "ഈ ഇനം അപ്ഡേറ്റ് ചെയ്താൽ അത് വീണ്ടും പങ്കിടില്ല. പങ്കിടാൻ \"ഇപ്പോൾ പങ്കിടുക\" ക്ലിക്ക് ചെയ്യുക."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "ഫീച്ചേഡ് ചിത്രം"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "ഉള്ളടക്കത്തിലെ ആദ്യ ചിത്രം (ഈ ഇനത്തിന് ഫീച്ചേഡ് ചിത്രമില്ല)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "SmokyPost ക്രമീകരണങ്ങളിലെ സ്ഥിരസ്ഥിതി ചിത്രം (ഈ ഇനത്തിന് ചിത്രമില്ല)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram-ന് ഒരു ചിത്രം വേണം, ഈ ഇനത്തിന് ചിത്രമില്ല. ഫീച്ചേഡ് ചിത്രമോ ഉള്ളടക്കത്തിൽ ചിത്രമോ ചേർക്കുക, അല്ലെങ്കിൽ ഇത് Instagram-ൽ പങ്കിടില്ല."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "പങ്കിടേണ്ട സമയം (ഓപ്ഷണൽ)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "ഫോർമാറ്റ്: %1$s, നിങ്ങളുടെ വെബ്‌സൈറ്റ് സമയത്തിൽ (%2$s). ഉടൻ പങ്കിടാൻ ശൂന്യമായി വിടുക."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "ഇത് സാധുവായ തീയതിയും സമയവുമല്ല. YYYY-MM-DD HH:MM ഫോർമാറ്റ് ഉപയോഗിക്കുക, ഉദാഹരണത്തിന് 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "ഷെഡ്യൂൾ ചെയ്യുക"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "ഷെഡ്യൂൾ ചെയ്ത പങ്കിടൽ റദ്ദാക്കുക"
+
+#: includes/Editor.php:147 includes/Editor.php:477
+msgid "Delete shared posts"
+msgstr "പങ്കിട്ട പോസ്റ്റുകൾ ഇല്ലാതാക്കുക"
+
+#: includes/Editor.php:148 includes/Editor.php:484
+msgid "Yes, delete"
+msgstr "അതെ, ഇല്ലാതാക്കുക"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "മാറ്റം പ്രയോഗിക്കാൻ ഇനം സേവ് ചെയ്യുക."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:542
+msgid "You are not allowed to share this item."
+msgstr "ഈ ഇനം പങ്കിടാൻ നിങ്ങൾക്ക് അനുമതിയില്ല."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "പങ്കിടാൻ ഒന്നുമില്ല: ബന്ധിപ്പിച്ച ഒരു പ്ലാറ്റ്‌ഫോമെങ്കിലും തിരഞ്ഞെടുക്കുക."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "അയയ്ക്കുന്നു… നിങ്ങൾക്ക് ഈ പേജ് വിട്ടുപോകാം, പങ്കിടൽ പശ്ചാത്തലത്തിൽ തുടരും."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "%s-ന് ഷെഡ്യൂൾ ചെയ്തു. നിങ്ങൾക്ക് ഈ പേജ് വിട്ടുപോകാം."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "ഈ ഇനത്തിന് ഒന്നും ഷെഡ്യൂൾ ചെയ്തിട്ടില്ല."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "ഷെഡ്യൂൾ ചെയ്ത പങ്കിടൽ റദ്ദാക്കി."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "റദ്ദാക്കാൻ ഒന്നുമില്ല: അത് ഇതിനകം അയച്ചു."
+
+#: includes/Editor.php:455
+msgid "Choose where to delete the shared posts. The item itself stays on your site."
+msgstr "പങ്കിട്ട പോസ്റ്റുകൾ എവിടെ നിന്ന് ഇല്ലാതാക്കണമെന്ന് തിരഞ്ഞെടുക്കുക. ഇനം നിങ്ങളുടെ വെബ്‌സൈറ്റിൽ തുടരും."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:458 includes/Editor.php:522
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "%s-ലെ പോസ്റ്റുകൾ ഇവിടെ നിന്ന് ഇല്ലാതാക്കാനാകില്ല. ആപ്പിൽ നിങ്ങൾ തന്നെ അവ ഇല്ലാതാക്കുക."
+
+#: includes/Editor.php:497
+msgid "You are not allowed to change this item."
+msgstr "ഈ ഇനം മാറ്റാൻ നിങ്ങൾക്ക് അനുമതിയില്ല."
+
+#: includes/Editor.php:503
+msgid "There is nothing to delete for this item."
+msgstr "ഈ ഇനത്തിന് ഇല്ലാതാക്കാൻ ഒന്നുമില്ല."
+
+#: includes/Editor.php:519
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "ഇല്ലാതാക്കുന്നു… നിങ്ങൾക്ക് ഈ പേജ് വിട്ടുപോകാം, അത് പശ്ചാത്തലത്തിൽ തുടരും."
+
+#: includes/Editor.php:562
+msgid "Finished, but something failed. See below."
+msgstr "പൂർത്തിയായി, പക്ഷേ എന്തോ പരാജയപ്പെട്ടു. താഴെ കാണുക."
+
+#: includes/Editor.php:562
+msgid "Done."
+msgstr "കഴിഞ്ഞു."
+
+#. translators: %s: platform name
+#: includes/Notifier.php:92
+#, php-format
+msgid "Connect %s again"
+msgstr "%s വീണ്ടും ബന്ധിപ്പിക്കുക"
+
+#. translators: 1: platform name, 2: link
+#: includes/Notifier.php:94
+#, php-format
+msgid "The connection to %1$s has expired, so new items cannot be shared there. Connect it again: %2$s"
+msgstr "%1$s-ലേക്കുള്ള ബന്ധത്തിന്റെ കാലാവധി കഴിഞ്ഞു, അതിനാൽ പുതിയ ഇനങ്ങൾ അവിടെ പങ്കിടാനാകില്ല. വീണ്ടും ബന്ധിപ്പിക്കുക: %2$s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:107
+#, php-format
+msgid "Could not share: %s"
+msgstr "പങ്കിടാനായില്ല: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:109
+#, php-format
+msgid "\"%s\" could not be shared everywhere:"
+msgstr "\"%s\" എല്ലായിടത്തും പങ്കിടാനായില്ല:"
+
+#. translators: %s: item title
+#: includes/Notifier.php:113
+#, php-format
+msgid "Shared: %s"
+msgstr "പങ്കിട്ടു: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:115
+#, php-format
+msgid "\"%s\" was shared:"
+msgstr "\"%s\" പങ്കിട്ടു:"
+
+#: includes/Notifier.php:140
+msgid "SmokyPost: daily limit reached"
+msgstr "SmokyPost: ദൈനംദിന പരിധിയിലെത്തി"
+
+#: includes/Notifier.php:141
+msgid "The daily limit of your plan is reached. The remaining items are shared after midnight."
+msgstr "നിങ്ങളുടെ പ്ലാനിന്റെ ദൈനംദിന പരിധിയിലെത്തി. ബാക്കിയുള്ള ഇനങ്ങൾ അർദ്ധരാത്രിക്ക് ശേഷം പങ്കിടും."
+
+#. translators: %s: link
+#: includes/Notifier.php:191
+#, php-format
+msgid "Open the item: %s"
+msgstr "ഇനം തുറക്കുക: %s"
+
+#. translators: %s: link
+#: includes/Notifier.php:193
+#, php-format
+msgid "History: %s"
+msgstr "ചരിത്രം: %s"
+
+#. translators: 1: site name, 2: link
+#: includes/Notifier.php:240
+#, php-format
+msgid "You get this e-mail because SmokyPost notifications are on for %1$s. Change who gets them, or turn them off, here: %2$s"
+msgstr "%1$s-ൽ SmokyPost അറിയിപ്പുകൾ ഓണായതിനാലാണ് നിങ്ങൾക്ക് ഈ ഇമെയിൽ ലഭിക്കുന്നത്. ആർക്കൊക്കെ ലഭിക്കണമെന്ന് മാറ്റാനോ അവ ഓഫാക്കാനോ: %2$s"
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "ഓരോ 5 മിനിറ്റിലും (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Instagram-ൽ പങ്കിട്ടില്ല: Instagram-ന് ഒരു ചിത്രം വേണം, ഈ ഇനത്തിന് ചിത്രമില്ല. ഫീച്ചേഡ് ചിത്രമോ ഉള്ളടക്കത്തിൽ ചിത്രമോ ചേർക്കുക."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "പങ്കിട്ടില്ല: ചിത്രം വേണം"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "പങ്കിട്ടു (ആപ്പിൽ നിങ്ങൾ തന്നെ ഇല്ലാതാക്കുക)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "പങ്കിട്ടു"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "പരാജയപ്പെട്ടു: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "പരാജയപ്പെട്ടു"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "റദ്ദാക്കി"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "നീക്കം ചെയ്യുന്നു…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "നീക്കം ചെയ്തു"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "നീക്കം ചെയ്യാനായില്ല: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "നീക്കം ചെയ്യാനായില്ല"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "കാത്തിരിക്കുന്നു: ദൈനംദിന പരിധിയിലെത്തി, അർദ്ധരാത്രിക്ക് ശേഷം പങ്കിടും"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "കാത്തിരിക്കുന്നു: നിങ്ങളുടെ ഇമെയിൽ വിലാസം സ്ഥിരീകരിക്കുക"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "%s-ന് ഷെഡ്യൂൾ ചെയ്തു"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "ഉടൻ വീണ്ടും ശ്രമിക്കും"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "ക്യൂവിൽ"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "ബന്ധത്തിന്റെ കാലാവധി കഴിഞ്ഞു. SmokyPost-ൽ വീണ്ടും ബന്ധിപ്പിക്കുക."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "ഈ പ്ലാറ്റ്‌ഫോമിന് പേജോ അക്കൗണ്ടോ തിരഞ്ഞെടുത്തിട്ടില്ല."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "ഈ വെബ്‌സൈറ്റ് ഇപ്പോൾ SmokyPost-മായി ബന്ധിപ്പിച്ചിട്ടില്ല."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "നിങ്ങളുടെ SmokyPost അക്കൗണ്ടോ ലൈസൻസോ സജീവമല്ല."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "ഈ പ്ലാറ്റ്‌ഫോം നിങ്ങളുടെ പ്ലാനിൽ ഉൾപ്പെട്ടിട്ടില്ല."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "പ്ലാറ്റ്‌ഫോം പോസ്റ്റ് അനുവദിച്ചില്ല. നിങ്ങൾ ഇപ്പോഴും പേജിന്റെ അഡ്മിനാണോ എന്ന് പരിശോധിച്ച് വീണ്ടും ബന്ധിപ്പിക്കുക."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "പ്ലാറ്റ്‌ഫോം ഈ പോസ്റ്റ് തടഞ്ഞു."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "ഈ പോസ്റ്റ് തനിപ്പകർപ്പായതിനാൽ പ്ലാറ്റ്‌ഫോം നിരസിച്ചു."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram-ന് ഒരു ചിത്രം വേണം. ഫീച്ചേഡ് ചിത്രം ചേർക്കുക."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "പ്ലാറ്റ്‌ഫോമിന് ചിത്രം ഉപയോഗിക്കാനായില്ല. കുറഞ്ഞത് 600 പിക്സൽ വീതിയുള്ള JPEG അല്ലെങ്കിൽ PNG ചിത്രം പരീക്ഷിക്കുക."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "ചിത്രം വായിക്കാനായില്ല. JPEG, PNG അല്ലെങ്കിൽ WebP ചിത്രം ഉപയോഗിക്കുക."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "ചിത്രം വളരെ ചെറുതാണ്. കുറഞ്ഞത് 600 പിക്സൽ വീതിയുള്ള ചിത്രം ഉപയോഗിക്കുക."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "നിങ്ങളുടെ വെബ്‌സൈറ്റിൽ നിന്ന് SmokyPost-ന് ചിത്രം ഡൗൺലോഡ് ചെയ്യാനായില്ല."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "ചിത്രം തയ്യാറാക്കാനായില്ല."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "പ്ലാറ്റ്‌ഫോം ലഭ്യമായിരുന്നില്ല. SmokyPost പലതവണ ശ്രമിച്ചു."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "പ്ലാറ്റ്‌ഫോമിൽ എത്താനായില്ല. SmokyPost പലതവണ ശ്രമിച്ചു."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram സമയത്തിനുള്ളിൽ ചിത്രം സ്വീകരിച്ചില്ല."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "പ്ലാറ്റ്‌ഫോം പോസ്റ്റ് നിരസിച്ചു."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "ഈ പോസ്റ്റ് പ്രസിദ്ധീകരിച്ച അക്കൗണ്ട് ഇപ്പോൾ ബന്ധിപ്പിച്ചിട്ടില്ല. പ്ലാറ്റ്‌ഫോമിൽ നിങ്ങൾ തന്നെ പോസ്റ്റ് ഇല്ലാതാക്കുക."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "ഈ പോസ്റ്റ് സ്വയമേവ ഇല്ലാതാക്കാനാകില്ല. പ്ലാറ്റ്‌ഫോമിൽ നിങ്ങൾ തന്നെ അത് ഇല്ലാതാക്കുക."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share"
+msgstr "SmokyPost – സോഷ്യൽ മീഡിയയിൽ സ്വയമേവ പങ്കിടൽ"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "പുതിയതും പഴയതുമായ പോസ്റ്റുകളും പേജുകളും നിങ്ങളുടെ സോഷ്യൽ മീഡിയ അക്കൗണ്ടുകളിൽ സ്വയമേവ പങ്കിടുക. ഡെവലപ്പർ അക്കൗണ്ടുകളോ API കീകളോ ആവശ്യമില്ല."
