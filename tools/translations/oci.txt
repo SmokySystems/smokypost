@@ -1,0 +1,337 @@
+3b6e56|Connectatz vòstras paginas per partejar aqueste element.
+c27b34|Dobrir SmokyPost
+bc871d|Mandadís encara en cors. Verificatz l'onglet Istoric dins qualques minutas.
+118c47|Impossible de jónher SmokyPost. Tornatz ensajar dins qualques minutas.
+b090f4|Partejar ara sus :
+d5c6d5|Partejar a la publicacion sus :
+b82400|cal tornar connectar
+016408|Messatge personalizat (facultatiu)
+06651c|Daissatz void per utilizar vòstre modèl.
+1d6da0|Partejat sus las plataformas marcadas quand publicatz.
+5b18fc|Partejat automaticament al moment de la publicacion.
+04b478|Partejar ara
+f4f707|Paramètres
+e2f974|Crompar Pro
+4d01e8|Mandadís en cors…
+834915|Supression en cors…
+450ae4|Causissètz almens una plataforma d'ont suprimir.
+34b1ef|Cal una version mai recenta de SmokyPost. Metètz l'extension a jorn.
+ed49a3|Plataformas
+16d2b3|Istoric
+a274f4|Notificacions
+08bd40|Compte
+52a76a|Creatz un compte gratuit o connectatz-vos d'en primièr, puèi crompatz Pro dins l'onglet Compte.
+3b6c2b|Condicions d'utilizacion
+fa2ead|Politica de confidencialitat
+777353|Partejatz automaticament vòstres articles e vòstras paginas sus vòstres malhums socials. Creatz un compte gratuit o connectatz-vos per ligar aqueste site.
+e05afd|Quand vos connectatz, aqueste site manda son adreça, sas versions de WordPress e PHP, sa lenga e son fus orari al servici SmokyPost (www.smokypost.com). Lo contengut de cada element partejat es mandat al moment del partatge.
+8ea211|Crear un compte gratuit
+1e884e|Corrièl
+6c2c15|Senhal (almens 8 caractèrs)
+9ec73e|Accèpti las %1$s e la %2$s.
+5853d4|Crear lo compte e connectar
+3b2aee|Ai ja un compte
+dc647e|Senhal
+ac6560|S'identificar e connectar
+422172|Utilizar puslèu una clau de licéncia
+52f88a|Connectar amb la clau de licéncia
+01a569|Senhal doblidat ?
+733ae3|Mandar lo ligam de reïnicializacion
+0efe04|Connectatz cada plataforma e causissètz la pagina o lo compte ont aqueste site parteja.
+43b540|Pas inclús dins vòstre abonament.
+4e7193|Indisponible pel moment. Tornatz ensajar mai tard.
+b9ba1a|La connexion a expirat. Tornatz-vos connectar per contunhar de partejar.
+cf0b67|Tornar connectar
+f4ec5f|Cambiar
+1063e3|Levar
+7dcd97|Pas connectat.
+49ab28|Connectar
+2bf7da|Causir dempuèi vòstra identificacion Facebook
+6330d1|Publica vòstre tèxte e un ligam sus una de vòstras paginas Facebook. Vos identificatz amb Facebook.
+e33490|Cal un compte Instagram professional ligat a una pagina Facebook. Vos identificatz amb Facebook.
+1abbcd|Publica vòstre tèxte e un ligam sus una de vòstras paginas d'entrepresa LinkedIn. Vos identificatz amb LinkedIn.
+328737|Publica vòstre tèxte, d'etiquetas e una carta de ligam amb l'imatge sus vòstre compte Bluesky. Vos connectatz amb vòstre identificant e un senhal d'aplicacion.
+9d078b|Publica vòstre tèxte, d'etiquetas e un ligam sus vòstre compte Mastodon, quin que siá lo servidor. Autorizatz SmokyPost sus vòstre pròpri servidor.
+b2d2d7|Publica vòstre tèxte e una carta de ligam sus vòstre perfil Threads. Vos identificatz amb Threads.
+5f2e71|Publica vòstre tèxte, d'etiquetas e una carta de ligam amb l'imatge sus un de vòstres blògs Tumblr. Vos identificatz amb Tumblr.
+b4f827|Partatge automatic :
+521c36|Activat
+d15305|Desactivat
+8e61d9|Desactivar
+d154a5|Activar
+647bd1|Los novèls elements son partejats aicí quand son publicats.
+7f9833|Partejat sonque quand clicatz sus « Partejar ara ».
+bb7926|Sètz identificat, mas impossible de listar vòstres comptes : %s
+f915a9|Tornar ensajar
+ea4788|Anullar
+0bfd8d|Connectatz d'en primièr vòstre compte.
+f85f84|Identificatz-vos d'en primièr per veire vòstras paginas.
+f595ba|Cap de pagina o compte amb dreches de publicacion pas trobat per aquesta identificacion.
+19c3d3|Verificatz que vòstre compte Instagram es un compte professional ligat a una de vòstras paginas Facebook.
+5e5f56|(via %s)
+f64a44|Utilizar aqueste compte
+6c803a|Manca una pagina ?
+09a44d|S'identificar amb un autre compte
+04d144|Tipes de contengut
+725f6c|Sonque aquestes tipes son partejats automaticament e an la bóstia SmokyPost dins l'editor.
+6b0402|Partatge automatic
+280dc2|Partejar automaticament los novèls elements a la publicacion sus :
+b3b6ce|pas connectat
+daf9e6|Desmarcatz una plataforma per i arrestar lo partatge automatic. Desmarcatz-las totas per desactivar lo partatge automatic. Podètz totjorn partejar un element vos-meteis amb « Partejar ara » dins l'editor o la lista dels articles, e desmarcar una plataforma per un sol element dins l'editor.
+be518a|Elements creats automaticament
+766287|Partejar tanben los elements publicats per d'autras extensions, d'importadors, l'API REST o WP-CLI
+f5c261|Activat per defaut. Los elements creats per de còdi (per exemple un autoblòg o un importador de fluxes) son partejats sus las plataformas çai-sus. Desactivatz-o se volètz partejar sonque çò que publicatz dins l'editor.
+1aaf15|Ignorar los elements importats mai ancians que
+73cddd|oras
+29327b|Supression d'elements
+295b79|Suprimir las publicacions partejadas quand l'element es suprimit
+0d9342|Desactivat per defaut. Quand metètz un element a l'escobilhièr o lo suprimissètz, SmokyPost tira tanben sas publicacions de Facebook, LinkedIn, Bluesky, Mastodon, Threads e Tumblr. Instagram permet pas a d'autras aplicacions de suprimir de publicacions, doncas las cal suprimir dins l'aplicacion Instagram. Restaurar un element de l'escobilhièr torna pas las publicacions socialas.
+cb393c|Modèl de messatge
+6c08da|Marcadors :
+ffe7a1|Cada plataforma apond lo ligam coma carta d'apercebut ; sus Instagram es apondut a la fin del tèxte.
+caebe1|Transformar las etiquetas de l'article en etiquetas socialas per {hashtags}
+f784d5|Imatge per defaut
+b89f80|Utilizat quand un element a pas cap d'imatge mes en avant ni d'imatge dins son contengut. Instagram a totjorn besonh d'un imatge.
+777ca2|Me mandar un corrièl quand
+28c682|un partatge fracassa
+ecb9b9|un element es partejat
+8daff7|Recebètz un corrièl per element. Un fracàs es senhalat après qualques ensages de SmokyPost, e lo meteis problèma sus la meteissa plataforma es senhalat un còp per jorn. Un corrièl de connexion expirada es totjorn mandat.
+ec7339|Mandar los corrièls a
+939f28|Separatz las adreças amb de virgulas. Daissatz void per utilizar l'adreça de l'administrator d'aqueste site (%s).
+c2239a|SMTP
+00c7c2|Mandar los corrièls de SmokyPost amb un compte SMTP
+5efbcc|Utilizatz-o quand los corrièls de vòstre site arriban pas. Sonque los corrièls de SmokyPost utilizan aqueste compte, los autres corrièls de vòstre site cambian pas. Avètz pas besonh d'una extension SMTP separada per SmokyPost.
+bdd48f|Servidor SMTP
+60aaf4|Pòrt
+d7f261|Chiframent
+413acc|TLS (sovent pòrt 587)
+68b181|SSL (sovent pòrt 465)
+151adf|Cap de chiframent
+f6039d|Nom d'utilizaire
+c6e6fb|Lo senhal es definit dins wp-config.php.
+0b5899|Un senhal es enregistrat. Daissatz void per lo gardar.
+d7381f|Escafar lo senhal enregistrat
+7b710d|Lo senhal es enregistrat chifrat e pas jamai tornat afichar. Per Gmail e Outlook utilizatz un senhal d'aplicacion.
+491147|Corrièl de l'expeditor
+7508f2|La màger part dels provesidors accèptan sonque una adreça que fa partida del compte.
+c3a7ea|Nom de l'expeditor
+f5d604|Enregistrar los cambiaments
+f970b9|Mandar un corrièl d'ensag
+81f545|Lo corrièl d'ensag enregistra d'en primièr las valors çai-sus, puèi las utiliza.
+ef1486|Partatges del darrièr %d jorn. ¦ Partatges dels darrièrs %d jorns.
+447497|Data
+7d74f3|Element
+8eea62|Resultat
+902952|Encara pas res partejat.
+5da05b|Escafar l'istoric
+5ca182|Escafar l'istoric per las datas causidas, o tot ? Çò qu'es ja partejat demòra sus vòstres comptes socials. Los elements escafats apareisson pas mai dins aquesta lista.
+5da618|De
+e12167|A
+95b928|Daissatz la data voida per començar al primièr element o acabar uèi.
+17cddf|Escafar aquestas datas
+808768|Escafar tot l'istoric
+03727a|Jorn
+7cbb88|Mes
+537c66|An
+0b6cbd|Abonament
+a77d15|Clau de licéncia
+6db829|Partejats uèi
+b362bb|%1$d elements sus %2$d
+494eb5|Aqueste site
+efb548|Desconnectar aqueste site
+4fdc17|Desconnectar aqueste site de SmokyPost ? Lo partatge s'arrèsta fins que vos tornetz identificar.
+e54633|Òc, desconnectar
+e2e646|Cossí fonciona Pro
+377a68|Pagatz en seguretat amb Paddle.
+fbc905|Telecargatz SmokyPost Pro amb lo boton çaijós.
+7f189b|Tornatz a aquesta pagina. Un boton « Telecargar SmokyPost Pro » apareis, e vos mandam lo meteis ligam per corrièl.
+53f719|Installatz-lo dins Extensions > Add New > Upload Plugin e activatz-lo. Vòstra licéncia es reconeguda automaticament, i a pas cap de clau a picar.
+eb475d|SmokyPost Pro es una segonda extension que fonciona amb SmokyPost : gardatz-las activas totas doas. Aquò pren a pus près una minuta. Remborsament complet dins los 14 jorns après lo primièr pagament.
+9fa65e|Vòstre pagament met mai de temps que de costuma per aparéisser aicí. Recargatz aquesta pagina dins qualques minutas. Se vòstre abonament es encara Gratuit après una ora, escrivètz a info@smokypost.com.
+bec297|Pagament recebut. Vòstre abonament serà actiu dins un moment, aquesta pagina torna verificar soleta.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s es installat e actiu.
+d25d87|Sos paramètres son jos SmokyPost > Pro, lo calendièr jos SmokyPost > Calendièr. Se met a jorn solet.
+85e962|SmokyPost Pro es installat mas pas actiu. Activatz-lo dins la pagina Extensions.
+a3bd33|Dobrir las extensions
+386940|Telecargar SmokyPost Pro
+500b65|Lo ligam fonciona pendent una ora. Podètz tornar aicí e n'obténer un novèl quand volètz.
+e9f36d|I a agut una error. Tornatz ensajar.
+6956cc|Abonaments
+3faa64|Sites
+a97de4|Elements per jorn
+360114|Prètz
+124864|%s per an
+441f54|Abonament actual
+690969|Passar a aqueste abonament
+f68358|Metre a nivèl
+5d6316|Los pagaments son tractats en seguretat per Paddle. Los prètzes son en dolars americans, las taxas s'aponon al pagament quand s'aplican.
+be0482|Un cambiament d'abonament s'aplica sul pic. Veiretz lo montant exacte e lo confirmaretz abans tot prelevament.
+97788c|Gerir l'abonament
+ff6ad9|Fila d'espèra e calendièr
+c92778|Novèl partatge automatic
+5c5dba|Tèxte diferent per cada plataforma
+698b5d|Ligams de connexion pels clients
+1a7066|Anullar e se far remborsar
+b2c3ec|Los remborsaments son possibles dins los 14 jorns après lo primièr pagament. Podètz arrestar lo renovèlament quand volètz dempuèi Gerir l'abonament.
+b1c55c|De questions sus un pagament ? Escrivètz a info@smokypost.com.
+a0d458|Podètz anullar e obténer un remborsament complet fins al %s.
+361f28|Anullar e obténer un remborsament
+9b3448|Anullar vòstre abonament e obténer un remborsament complet ? Tot çò qu'avètz pagat torna sus la carta utilizada. Res es pas descomptat pels jorns utilizats. Vòstre abonament s'arrèsta sul pic e aqueste site torna a Gratuit.
+1e81d7|Òc, anullar e remborsar
+ee6085|Starter
+abd900|Pro
+75ec3e|Agency
+0222db|Passar a l'abonament %s
+71d986|%1$s seràn prelevats uèi sus la carta qu'avètz utilizada (%2$s).
+a503a7|%s seràn prelevats uèi sus la carta qu'avètz utilizada.
+237ece|Vòstre renovèlament que ven demòra lo %s.
+cb540f|Res es pas prelevat uèi.
+1d46af|La diferéncia de prètz es creditada al renovèlament que ven, lo %s.
+937bcf|La diferéncia de prètz es creditada al renovèlament que ven.
+bd4a14|Contunham ?
+cd1df7|Òc, prelevar %s
+6abb41|Òc, cambiar d'abonament
+17129e|Volètz pagar amb una autra carta ? Dobrissètz Gerir l'abonament, metètz a jorn lo mòde de pagament, puèi tornatz cambiar d'abonament.
+d4192d|acabant per %s
+d4fbfe|%1$s acabant per %2$s
+b24ce0|Gratuit
+9086fc|Lo partatge es en pausa fins que confirmetz vòstra adreça de corrièl.
+dbf504|Confirmatz vòstra adreça de corrièl. Senon lo partatge se met en pausa dins %d jorn. ¦ Confirmatz vòstra adreça de corrièl. Senon lo partatge se met en pausa dins %d jorns.
+933999|Tornar mandar lo ligam
+feb3a3|Identificant Bluesky
+65255b|Senhal d'aplicacion
+63d12d|Utilizatz un senhal d'aplicacion, pas vòstre senhal principal de Bluesky. Pòt èsser utilizat sonque per d'aplicacions coma aquesta e lo podètz suprimir dins Bluesky quand volètz.
+4adaf4|Cossí obténer un senhal d'aplicacion ?
+5c312e|Dobrissètz %s (o Settings > Privacy and security > App passwords dins Bluesky).
+9a01be|Clicatz sus « Add App Password » e nomenatz-lo SmokyPost.
+61e507|Copiatz lo senhal que Bluesky mòstra e pegatz-lo aicí.
+bd4bac|Vòstre servidor Mastodon
+9279eb|L'adreça del servidor de vòstre compte, per exemple mastodon.social, o vòstre nom complet coma @name@mastodon.social. Autorizaretz SmokyPost sus aqueste servidor.
+f8b4c2|Identificat. Causissètz ara lo compte ont aqueste site parteja.
+5bb110|L'identificacion es estada anullada.
+262cb9|L'identificacion a pas foncionat. Tornatz ensajar.
+bcbbc8|Bon de saber :
+914602|SmokyPost parteja automaticament los articles novèls quand son publicats, amai los creats per d'autras extensions, d'importadors o l'API REST. Podètz activar o desactivar lo partatge automatic per cada plataforma sus sa carta çaijós o dins los Paramètres.
+78e981|Compres
+bae082|Dobrir los paramètres
+8beb61|SmokyPost es gaireben prèst.
+4f4267|Connectar aqueste site
+2835b7|Avètz pas lo drech de far aquò.
+811723|Picatz una adreça de corrièl valida.
+4b52c9|Picatz vòstre senhal.
+cacd72|Utilizatz un senhal d'almens 8 caractèrs.
+270228|Acceptatz las Condicions d'utilizacion e la Politica de confidencialitat.
+c570e4|Vòstre compte es prèst e aqueste site es connectat. Vos avèm mandat un corrièl per confirmar vòstra adreça.
+e4912d|Identificat. Aqueste site es connectat.
+a41cc2|Picatz vòstra clau de licéncia.
+1448bb|Licéncia activada. Aqueste site es connectat.
+025e69|S'un compte existís per aquesta adreça, avèm mandat un ligam per reïnicializar lo senhal.
+19d2aa|Aqueste site es desconnectat de SmokyPost.
+ee3077|Causissètz de datas validas.
+12381e|La primièra data deu èsser abans la darrièra.
+fd4f8f|%d element escafat de l'istoric. ¦ %d elements escafats de l'istoric.
+26d353|I aviá pas res a escafar. Los elements encara en cors de mandadís demòran dins la lista.
+b9a702|Avèm tornat mandar lo ligam de confirmacion.
+12bb90|Connectat. Causissètz ara lo compte ont aqueste site parteja.
+c4effa|Aqueste cambiament d'abonament a expirat. Tornatz causir l'abonament.
+5e77be|Vòstre abonament es a cambiar. Pòt préner una minuta abans d'aparéisser aicí.
+d8d639|Vòstre remborsament es demandat e vòstre abonament es anullat. Paddle torna l'argent sus la carta utilizada ; pòt préner qualques jorns.
+82bf3a|%1$s es ara connectat a %2$s.
+9a7e58|Paramètres enregistrats.
+1f2def|Corrièl d'ensag de SmokyPost
+2738c4|Aquò es un corrièl d'ensag de SmokyPost. Se lo podètz legir, los corrièls de SmokyPost vos arriban.
+170c1a|Lo corrièl d'ensag es estat mandat a %s. Verificatz vòstra bóstia de recepcion e los messatges indesirables.
+15a320|Impossible de mandar lo corrièl d'ensag : %s Verificatz lo servidor, lo pòrt e lo chiframent.
+11d6a3|Impossible de mandar lo corrièl d'ensag. Verificatz lo servidor, lo pòrt e lo chiframent.
+5677c1|Lo partatge automatic sus %s es activat.
+fa4524|Lo partatge automatic sus %s es desactivat.
+0a2f60|Pas partejat
+498cc4|Partejar amb SmokyPost
+90929c|%d element mes en fila d'espèra pel partatge. ¦ %d elements meses en fila d'espèra pel partatge.
+81b7e8|%d element a pas pogut èsser partejat ; vejatz la colomna SmokyPost. ¦ %d elements an pas pogut èsser partejats ; vejatz la colomna SmokyPost.
+f75f84|Aqueste site es pas encara connectat a SmokyPost.
+10112f|Imatge de partejar
+e57b53|Causit pel partatge
+85eb5a|Causir un autre imatge
+7cd243|Causir un imatge
+f6b9f8|Utilizar la causida automatica
+4c8d06|Imatges dins aqueste element :
+4f63a3|Utilizar aqueste imatge
+e6fce5|Metre a jorn aqueste element lo torna pas partejar. Clicatz sus « Partejar ara » per lo partejar.
+52beb6|Imatge mes en avant
+860133|Primièr imatge del contengut (aqueste element a pas d'imatge mes en avant)
+662aa1|Imatge per defaut dels paramètres de SmokyPost (aqueste element a pas d'imatge)
+c28cf8|Instagram a besonh d'un imatge e aqueste element n'a pas. Apondètz un imatge mes en avant o un imatge dins lo contengut, senon es pas partejat sus Instagram.
+1b1025|Partejar lo (facultatiu)
+d9c5f4|Format : %1$s, a l'ora de vòstre site (%2$s). Daissatz void per partejar sul pic.
+03f222|Aquò es pas una data e ora valida. Utilizatz lo format YYYY-MM-DD HH:MM, per exemple 2026-12-31 18:30.
+25f734|Programar
+fe3b13|Anullar lo partatge programat
+87b913|Suprimir las publicacions partejadas
+b21c60|Òc, suprimir
+165825|Enregistratz l'element per aplicar lo cambiament.
+9fb721|Avètz pas lo drech de partejar aqueste element.
+d0bfeb|Res a partejar : causissètz almens una plataforma connectada.
+9b3811|Mandadís en cors… Podètz quitar aquesta pagina, lo partatge contunha en rèireplan.
+6a5c54|Programat pel %s. Podètz quitar aquesta pagina.
+97c806|Res es pas programat per aqueste element.
+4e96d7|Lo partatge programat es anullat.
+2b0bb4|Res a anullar : es ja estat mandat.
+c96e4d|Causissètz d'ont suprimir las publicacions partejadas. L'element el-meteis demòra sus vòstre site.
+fe2165|Las publicacions sus %s se pòdon pas suprimir d'aicí. Suprimissètz-las vos-meteis dins l'aplicacion.
+0f2121|Avètz pas lo drech de cambiar aqueste element.
+605da5|I a pas res a suprimir per aqueste element.
+46dc65|Supression en cors… Podètz quitar aquesta pagina, contunha en rèireplan.
+a3787e|Acabat, mas quicòm a fracassat. Vejatz çaijós.
+f59405|Fach.
+eb4da2|Tornar connectar %s
+97ec08|La connexion a %1$s a expirat, doncas los novèls elements i pòdon pas èsser partejats. Tornatz-la connectar : %2$s
+e6a17f|Impossible de partejar : %s
+4bde81|« %s » a pas pogut èsser partejat pertot :
+f7ca6b|Partejat : %s
+1c747d|« %s » es estat partejat :
+89ae90|SmokyPost : limit jornalièr atench
+8b9f2b|Lo limit jornalièr de vòstre abonament es atench. Los elements restants son partejats après mièjanuèch.
+591804|Dobrir l'element : %s
+f4f486|Istoric : %s
+2396c6|Recebètz aqueste corrièl perque las notificacions SmokyPost son activadas per %1$s. Cambiatz qual las recep, o desactivatz-las, aicí : %2$s
+50321d|Cada 5 minutas (SmokyPost)
+67cfe6|Pas partejat sus Instagram : Instagram a besonh d'un imatge e aqueste element n'a pas. Apondètz un imatge mes en avant o un imatge dins lo contengut.
+398d9f|Pas partejat : cal un imatge
+e44fa2|Partejat (suprimissètz-lo vos-meteis dins l'aplicacion)
+a6156e|Partejat
+d98139|Fracàs : %s
+d7c8c8|Fracàs
+a149e8|Anullat
+e3f04d|Supression en cors…
+93f07b|Suprimit
+1c5338|Impossible de suprimir : %s
+d581ce|Impossible de suprimir
+6c7650|En espèra : limit jornalièr atench, partejat après mièjanuèch
+ccef9c|En espèra : confirmatz vòstra adreça de corrièl
+a97547|Programat pel %s
+923d48|Novèl ensag lèu
+7b2f31|En fila d'espèra
+bc1f89|La connexion a expirat. Tornatz connectar dins SmokyPost.
+a608e9|Cap de pagina o compte es pas causit per aquesta plataforma.
+347591|Aqueste site es pas mai connectat a SmokyPost.
+ecd22a|Vòstre compte o vòstra licéncia SmokyPost es pas actiu.
+4b472d|Aquesta plataforma es pas inclusa dins vòstre abonament.
+852d39|La plataforma a pas autorizat la publicacion. Verificatz que sètz totjorn administrator de la pagina e tornatz connectar.
+5e0173|La plataforma a blocat aquesta publicacion.
+c939dc|La plataforma a refusat aquesta publicacion coma doble.
+b96b3f|Instagram a besonh d'un imatge. Apondètz un imatge mes en avant.
+191240|La plataforma a pas pogut utilizar l'imatge. Ensajatz un imatge JPEG o PNG d'almens 600 pixèls de largor.
+28b253|Impossible de legir l'imatge. Utilizatz un imatge JPEG, PNG o WebP.
+08c673|L'imatge es tròp pichon. Utilizatz un imatge d'almens 600 pixèls de largor.
+e99a00|SmokyPost a pas pogut telecargar l'imatge de vòstre site.
+7f8957|Impossible de preparar l'imatge.
+7fa12c|La plataforma èra pas disponibla. SmokyPost a ensajat mantun còp.
+bd9611|Impossible de jónher la plataforma. SmokyPost a ensajat mantun còp.
+582ab1|Instagram a pas acceptat l'imatge a temps.
+c19c4c|La plataforma a refusat la publicacion.
+8a0741|Lo compte qu'a publicat aquesta publicacion es pas mai connectat. Suprimissètz-la vos-meteis sus la plataforma.
+ad0394|Aquesta publicacion se pòt pas suprimir automaticament. Suprimissètz-la vos-meteis sus la plataforma.
+72082c|SmokyPost – Partatge social automatic
+6b6724|Partejatz automaticament vòstres articles e paginas, novèls e ancians, sus vòstres malhums socials. Pas besonh de compte de desvolopaire nimai de clau API.
