@@ -1,0 +1,337 @@
+3b6e56|Sambungna kaca panjenengan kanggo mbagekake item iki.
+c27b34|Bukak SmokyPost
+bc871d|Isih dikirim. Priksanen tab Riwayat sawetara menit maneh.
+118c47|SmokyPost ora bisa digayuh. Coba maneh sawetara menit engkas.
+b090f4|Bagekna saiki menyang:
+d5c6d5|Bagekna nalika diterbitake menyang:
+b82400|kudu disambungake maneh
+016408|Pesen khusus (ora wajib)
+06651c|Kothongna kanggo nggunakake cithakan panjenengan.
+1d6da0|Dibagekake menyang platform sing dicenthang nalika panjenengan nerbitake.
+5b18fc|Wis dibagekake kanthi otomatis nalika diterbitake.
+04b478|Bagekna saiki
+f4f707|Setelan
+e2f974|Tuku Pro
+4d01e8|Lagi ngirim…
+834915|Lagi mbusak…
+450ae4|Pilih paling ora siji platform sing arep dibusak kirimane.
+34b1ef|Dibutuhake versi SmokyPost sing luwih anyar. Anyarana plugine.
+ed49a3|Platform
+16d2b3|Riwayat
+a274f4|Kabar
+08bd40|Akun
+52a76a|Gawe akun gratis utawa mlebet dhisik, banjur tuku Pro ing tab Akun.
+3b6c2b|Katentuan Layanan
+fa2ead|Kabijakan Privasi
+777353|Bagekna kiriman lan kaca panjenengan menyang akun media sosial kanthi otomatis. Gawe akun gratis utawa mlebet kanggo nyambungake situs iki.
+e05afd|Nalika panjenengan nyambungake, situs iki ngirim alamate, versi WordPress lan PHP, basa lan zona wektu menyang layanan SmokyPost (www.smokypost.com). Isi saben item sing panjenengan bagekake dikirim nalika dibagekake.
+8ea211|Gawe akun gratis
+1e884e|E-mail
+6c2c15|Sandhi (paling ora 8 aksara)
+9ec73e|Kula nampa %1$s lan %2$s.
+5853d4|Gawe akun lan sambungna
+3b2aee|Kula sampun gadhah akun
+dc647e|Sandhi
+ac6560|Mlebet lan sambungna
+422172|Gunakna kunci lisensi wae
+52f88a|Sambungna nganggo kunci lisensi
+01a569|Lali sandhi?
+733ae3|Kirim tautan reset
+0efe04|Sambungna saben platform lan pilih kaca utawa akun sing dadi papan mbagekake situs iki.
+43b540|Ora kalebu ing paket panjenengan.
+4e7193|Saiki ora kasedhiya. Coba maneh mengko.
+b9ba1a|Sambungane wis kadaluwarsa. Sambungna maneh supaya bisa terus mbagekake.
+cf0b67|Sambungna maneh
+f4ec5f|Ganti
+1063e3|Copot
+7dcd97|Ora kasambung.
+49ab28|Sambungna
+2bf7da|Pilih saka akun Facebook panjenengan
+6330d1|Ngirim teks lan tautan menyang salah siji Kaca Facebook panjenengan. Panjenengan mlebet nganggo Facebook.
+e33490|Mbutuhake akun profesional Instagram sing kasambung karo Kaca Facebook. Panjenengan mlebet nganggo Facebook.
+1abbcd|Ngirim teks lan tautan menyang salah siji kaca perusahaan LinkedIn panjenengan. Panjenengan mlebet nganggo LinkedIn.
+328737|Ngirim teks, tagar lan kertu tautan nganggo gambar menyang akun Bluesky panjenengan. Panjenengan nyambungake nganggo jeneng panganggo lan sandhi aplikasi.
+9d078b|Ngirim teks, tagar lan tautan menyang akun Mastodon panjenengan ing server Mastodon endi wae. Panjenengan nyarujuki SmokyPost ing server panjenengan dhewe.
+b2d2d7|Ngirim teks lan kertu tautan menyang profil Threads panjenengan. Panjenengan mlebet nganggo Threads.
+5f2e71|Ngirim teks, tag lan kertu tautan nganggo gambar menyang salah siji blog Tumblr panjenengan. Panjenengan mlebet nganggo Tumblr.
+b4f827|Mbagekake otomatis:
+521c36|Urip
+d15305|Mati
+8e61d9|Patenana
+d154a5|Uripna
+647bd1|Item anyar dibagekake ing kene nalika diterbitake.
+7f9833|Mung dibagekake yen panjenengan ngeklik "Bagekna saiki".
+bb7926|Panjenengan wis mlebet, nanging akun panjenengan ora bisa didhaptar: %s
+f915a9|Coba maneh
+ea4788|Batal
+0bfd8d|Sambungna akun panjenengan dhisik.
+f85f84|Mlebet dhisik kanggo ndeleng kaca panjenengan.
+f595ba|Ora ana kaca utawa akun sing duwe hak ngirim kanggo login iki.
+19c3d3|Priksanen yen akun Instagram panjenengan iku akun profesional lan kasambung karo salah siji Kaca Facebook panjenengan.
+5e5f56|(liwat %s)
+f64a44|Gunakna akun iki
+6c803a|Ana kaca sing kurang?
+09a44d|Mlebet nganggo akun liya
+04d144|Jinis isi
+725f6c|Mung jinis iki sing dibagekake otomatis lan oleh kothak SmokyPost ing panyunting.
+6b0402|Mbagekake otomatis
+280dc2|Bagekna item anyar kanthi otomatis nalika diterbitake menyang:
+b3b6ce|ora kasambung
+daf9e6|Busaken centhange platform kanggo mungkasi mbagekake otomatis mrana. Busaken kabeh centhang kanggo mateni mbagekake otomatis. Panjenengan isih bisa mbagekake item apa wae dhewe nganggo "Bagekna saiki" ing panyunting utawa dhaptar kiriman, lan mbusak centhang platform kanggo siji item ing panyunting.
+be518a|Item sing digawe otomatis
+766287|Bagekna uga item sing diterbitake dening plugin liya, piranti impor, REST API utawa WP-CLI
+f5c261|Urip saka asale. Item sing digawe dening kode (contone autoblog utawa piranti impor feed) dibagekake menyang platform ing dhuwur. Patenana yen mung pengin mbagekake apa sing diterbitake ing panyunting.
+1aaf15|Lewati item impor sing luwih lawas saka
+73cddd|jam
+29327b|Mbusak item
+295b79|Busak kiriman sing wis dibagekake nalika iteme dibusak
+0d9342|Mati saka asale. Nalika panjenengan mindhah item menyang tong sampah utawa mbusak, SmokyPost uga nyopot kirimane saka Facebook, LinkedIn, Bluesky, Mastodon, Threads lan Tumblr. Instagram ora ngidini aplikasi liya mbusak kiriman, mula kuwi kudu dibusak ing aplikasi Instagram. Mbalekake item saka tong sampah ora mbalekake kiriman sosial.
+cb393c|Cithakan pesen
+6c08da|Panggonan isi:
+ffe7a1|Tautane ditambahake dening saben platform minangka kertu pratinjau; ing Instagram ditambahake ing pungkasan teks.
+caebe1|Owahi tag kiriman dadi tagar kanggo {hashtags}
+f784d5|Gambar baku
+b89f80|Digunakake nalika item ora duwe gambar unggulan lan ora ana gambar ing isine. Instagram tansah mbutuhake gambar.
+777ca2|Kirimi kula e-mail nalika
+28c682|ana sing gagal dibagekake
+ecb9b9|ana item sing wis dibagekake
+8daff7|Panjenengan nampa siji e-mail saben item. Kegagalan dilapurake sawise SmokyPost nyoba kaping pirang-pirang, lan masalah sing padha ing platform sing padha dilapurake sepisan sedina. E-mail yen sambungan wis kadaluwarsa tansah dikirim.
+ec7339|Kirim e-mail menyang
+939f28|Pisahna sawetara alamat nganggo koma. Kothongna kanggo nggunakake alamat administrator situs iki (%s).
+c2239a|SMTP
+00c7c2|Kirim e-mail SmokyPost liwat akun SMTP
+5efbcc|Gunakna iki yen e-mail saka situs panjenengan ora teka. Mung e-mail SmokyPost sing nggunakake akun iki, e-mail liyane ing situs panjenengan tetep kaya biyasane. Panjenengan ora butuh plugin SMTP kapisah kanggo SmokyPost.
+bdd48f|Server SMTP
+60aaf4|Port
+d7f261|Enkripsi
+413acc|TLS (biyasane port 587)
+68b181|SSL (biyasane port 465)
+151adf|Tanpa enkripsi
+f6039d|Jeneng pangguna
+c6e6fb|Sandhi disetel ing wp-config.php.
+0b5899|Sandhi wis disimpen. Kosongna kanggo njaga.
+d7381f|Busak sandhi sing disimpen
+7b710d|Sandhine disimpen kanthi enkripsi lan ora tau dituduhake maneh. Kanggo Gmail lan Outlook gunakna sandhi aplikasi.
+491147|E-mail pangirim
+7508f2|Umume panyedhiya mung nampa alamat sing kalebu ing akun kuwi.
+c3a7ea|Jeneng pangirim
+f5d604|Simpen owah-owahan
+f970b9|Kirim e-mail uji coba
+81f545|E-mail uji coba nyimpen isi ing dhuwur dhisik, banjur nggunakake.
+ef1486|Sing dibagekake ing %d dina pungkasan.
+447497|Tanggal
+7d74f3|Butir
+8eea62|Asil
+902952|Durung ana sing dibagekake.
+5da05b|Resiki riwayat
+5ca182|Ngresiki riwayat kanggo tanggal sing dipilih, utawa kabeh? Sing wis dibagekake tetep ana ing akun sosial panjenengan. Item sing diresiki ora katon maneh ing dhaptar iki.
+5da618|Saka
+e12167|Nganti
+95b928|Kothongna tanggale kanggo miwiti saka item kapisan utawa mungkasi dina iki.
+17cddf|Resiki tanggal iki
+808768|Resiki kabeh riwayat
+03727a|Dina
+7cbb88|Sasi
+537c66|Taun
+0b6cbd|Paket
+a77d15|Kunci lisensi
+6db829|Dibagekake dina iki
+b362bb|%1$d saka %2$d item
+494eb5|Situs iki
+efb548|Pedhoten situs iki
+4fdc17|Medhot situs iki saka SmokyPost? Mbagekake mandheg nganti panjenengan mlebet maneh.
+e54633|Ya, pedhoten
+e2e646|Cara kerjane Pro
+377a68|Mbayar kanthi aman liwat Paddle.
+fbc905|Undhuh SmokyPost Pro nganggo tombol ing ngisor.
+7f189b|Bali menyang kaca iki. Tombol "Undhuh SmokyPost Pro" bakal katon, lan tautan sing padha dikirim menyang e-mail panjenengan.
+53f719|Pasang ing Plugins > Add New > Upload Plugin banjur aktifna. Lisensi panjenengan dikenali otomatis, ora ana kunci sing kudu dilebokake.
+eb475d|SmokyPost Pro iku plugin kapindho sing kerja bareng karo SmokyPost: loro-lorone kudu tetep aktif. Kira-kira butuh sakmenit. Dhuwit bali kabeh ing 14 dina wiwit pambayaran kapisan.
+9fa65e|Pambayaran panjenengan luwih suwe saka biyasane kanggo katon ing kene. Muat ulang kaca iki sawetara menit maneh. Yen sawise sakjam paket panjenengan isih Gratis, nulisa menyang info@smokypost.com.
+bec297|Pambayaran wis ditampa. Paket panjenengan sedhela maneh aktif, kaca iki mriksa dhewe.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s wis kapasang lan aktif.
+d25d87|Setelane ana ing SmokyPost > Pro, tanggalane ing SmokyPost > Tanggalan. Plugin iki nganyari dhewe.
+85e962|SmokyPost Pro wis kapasang nanging ora aktif. Aktifna ing kaca Plugin.
+a3bd33|Bukak Plugin
+386940|Undhuh SmokyPost Pro
+500b65|Tautane mlaku sajrone sakjam. Panjenengan bisa bali mrene lan njupuk sing anyar kapan wae.
+e9f36d|Ana sing salah. Coba maneh.
+6956cc|Paket
+3faa64|Situs
+a97de4|Item saben dina
+360114|Rega
+124864|%s saben taun
+441f54|Paket saiki
+690969|Ganti menyang paket iki
+f68358|Ningkatna
+5d6316|Pambayaran diurus kanthi aman dening Paddle. Rega nganggo dolar AS, pajek ditambahake nalika mbayar yen lumaku.
+be0482|Owah-owahan paket langsung lumaku. Panjenengan bakal weruh jumlah pas lan ngonfirmasi sadurunge ana sing ditarik.
+97788c|Atur langganan
+ff6ad9|Antrean lan tanggalan
+c92778|Mbagekake maneh kanthi otomatis
+5c5dba|Teks beda kanggo saben platform
+698b5d|Tautan sambungan kanggo klien
+1a7066|Batalna lan dhuwit bali
+b2c3ec|Dhuwit bisa bali sajrone 14 dina wiwit pambayaran kapisan. Panjenengan bisa mungkasi perpanjangan kapan wae saka Atur langganan.
+b1c55c|Ana pitakon bab pambayaran? Nulisa menyang info@smokypost.com.
+a0d458|Panjenengan bisa mbatalake lan nampa dhuwit bali kabeh nganti %s.
+361f28|Batalna lan njaluk dhuwit bali
+9b3448|Mbatalake langganan lan njaluk dhuwit bali kabeh? Kabeh sing wis dibayar dibalekake menyang kertu sing digunakake mbayar. Ora ana potongan kanggo dina sing wis digunakake. Paket panjenengan langsung rampung lan situs iki bali dadi Gratis.
+1e81d7|Ya, batalna lan balekna dhuwite
+ee6085|Starter
+abd900|Pro
+75ec3e|Agency
+0222db|Ganti menyang paket %s
+71d986|Panjenengan bakal ditarik %1$s dina iki ing kertu sing digunakake mbayar (%2$s).
+a503a7|Panjenengan bakal ditarik %s dina iki ing kertu sing digunakake mbayar.
+237ece|Perpanjangan sabanjure tetep tanggal %s.
+cb540f|Dina iki ora ana sing ditarik.
+1d46af|Selisih regane dikreditake ing perpanjangan sabanjure tanggal %s.
+937bcf|Selisih regane dikreditake ing perpanjangan sabanjure.
+bd4a14|Diterusake?
+cd1df7|Ya, tarik %s
+6abb41|Ya, ganti paket
+17129e|Pengin mbayar nganggo kertu liya? Bukak Atur langganan, anyarana cara mbayare, banjur ganti paket maneh.
+d4192d|pungkasane %s
+d4fbfe|%1$s pungkasane %2$s
+b24ce0|Gratis
+9086fc|Mbagekake dijeda nganti panjenengan ngonfirmasi alamat e-mail.
+dbf504|Konfirmasi alamat e-mail panjenengan. Yen ora, mbagekake dijeda %d dina maneh.
+933999|Kirim tautane maneh
+feb3a3|Jeneng panganggo Bluesky
+65255b|Sandhi aplikasi
+63d12d|Gunakna sandhi aplikasi, dudu sandhi utama Bluesky. Sandhi iki mung bisa digunakake dening aplikasi kaya iki lan bisa dibusak ing Bluesky kapan wae.
+4adaf4|Kepriye carane njupuk sandhi aplikasi?
+5c312e|Bukak %s (utawa Settings > Privacy and security > App passwords ing Bluesky).
+9a01be|Klik "Add App Password" lan jenengna SmokyPost.
+61e507|Salin sandhi sing dituduhake Bluesky lan tempelna ing kene.
+bd4bac|Server Mastodon panjenengan
+9279eb|Alamat server papan akun panjenengan, contone mastodon.social, utawa jeneng jangkep kaya @name@mastodon.social. Panjenengan bakal nyarujuki SmokyPost ing server kuwi.
+f8b4c2|Wis mlebet. Saiki pilih akun sing dadi papan mbagekake situs iki.
+5bb110|Mlebet dibatalake.
+262cb9|Mlebet ora kasil. Coba maneh.
+bcbbc8|Perlu dingerteni:
+914602|SmokyPost mbagekake kiriman anyar kanthi otomatis nalika diterbitake, kalebu kiriman sing digawe dening plugin liya, piranti impor utawa REST API. Panjenengan bisa nguripake utawa mateni mbagekake otomatis kanggo saben platform ing kertune ing ngisor utawa ing Setelan.
+78e981|Nggih, ngerti
+bae082|Bukak setelan
+8beb61|SmokyPost meh siap.
+4f4267|Sambungna situs iki
+2835b7|Panjenengan ora diidini nindakake iki.
+811723|Lebokna alamat e-mail sing bener.
+4b52c9|Lebokna sandhi panjenengan.
+cacd72|Gunakna sandhi paling ora 8 aksara.
+270228|Tampanen Katentuan Layanan lan Kabijakan Privasi.
+c570e4|Akun panjenengan wis siap lan situs iki wis kasambung. E-mail kanggo ngonfirmasi alamat panjenengan wis dikirim.
+e4912d|Wis mlebet. Situs iki wis kasambung.
+a41cc2|Mangga lebokna kunci lisensi panjenengan.
+1448bb|Lisensi wis aktif. Situs iki wis kasambung.
+025e69|Yen ana akun kanggo alamat iki, tautan kanggo ngreset sandhi wis dikirim.
+19d2aa|Situs iki wis dipedhot saka SmokyPost.
+ee3077|Pilih tanggal sing bener.
+12381e|Tanggal kapisan kudu sadurunge tanggal pungkasan.
+fd4f8f|%d item wis diresiki saka riwayat.
+26d353|Ora ana sing perlu diresiki. Item sing isih dikirim tetep ana ing dhaptar.
+b9a702|Tautan konfirmasi wis dikirim maneh.
+12bb90|Wis kasambung. Saiki pilih akun sing dadi papan mbagekake situs iki.
+c4effa|Owah-owahan paket kuwi wis kadaluwarsa. Pilih pakete maneh.
+5e77be|Paket panjenengan lagi diowahi. Bisa butuh sakmenit nganti katon ing kene.
+d8d639|Panjaluk dhuwit bali wis dikirim lan langganan panjenengan wis dibatalake. Paddle mbalekake dhuwite menyang kertu sing digunakake mbayar; bisa butuh sawetara dina nganti katon.
+82bf3a|%1$s saiki kasambung karo %2$s.
+9a7e58|Setelan wis disimpen.
+1f2def|E-mail uji coba SmokyPost
+2738c4|Iki e-mail uji coba saka SmokyPost. Yen panjenengan bisa maca iki, e-mail saka SmokyPost wis tekan.
+170c1a|E-mail uji coba wis dikirim menyang %s. Priksanen kothak mlebu lan map spam.
+15a320|E-mail uji coba ora bisa dikirim: %s Priksanen server, port lan enkripsine.
+11d6a3|E-mail uji coba ora bisa dikirim. Priksanen server, port lan enkripsine.
+5677c1|Mbagekake otomatis menyang %s wis urip.
+fa4524|Mbagekake otomatis menyang %s wis mati.
+0a2f60|Durung dibagekake
+498cc4|Bagekna nganggo SmokyPost
+90929c|%d item dilebokake ing antrean kanggo dibagekake.
+81b7e8|%d item ora bisa dibagekake; delengen kolom SmokyPost.
+f75f84|Situs iki durung kasambung karo SmokyPost.
+10112f|Gambar sing dibagekake
+e57b53|Dipilih kanggo dibagekake
+85eb5a|Pilih gambar liya
+7cd243|Pilih gambar
+f6b9f8|Gunakna pilihan otomatis
+4c8d06|Gambar ing item iki:
+4f63a3|Gunakna gambar iki
+e6fce5|Nganyari item iki ora mbagekake maneh. Klik "Bagekna saiki" kanggo mbagekake.
+52beb6|Gambar unggulan
+860133|Gambar kapisan ing isi (item iki ora duwe gambar unggulan)
+662aa1|Gambar baku saka setelan SmokyPost (item iki ora duwe gambar)
+c28cf8|Instagram mbutuhake gambar, lan item iki ora duwe. Tambahna gambar unggulan utawa gambar ing isi, yen ora item iki ora dibagekake menyang Instagram.
+1b1025|Bagekna tanggal (ora wajib)
+d9c5f4|Format: %1$s, miturut wektu situs panjenengan (%2$s). Kothongna kanggo langsung mbagekake.
+03f222|Iki dudu tanggal lan wektu sing bener. Gunakna format YYYY-MM-DD HH:MM, contone 2026-12-31 18:30.
+25f734|Jadwalna
+fe3b13|Batalna jadwal mbagekake
+87b913|Busak kiriman sing wis dibagekake
+b21c60|Iya, busak
+165825|Simpen iteme supaya owah-owahane lumaku.
+9fb721|Panjenengan ora diidini mbagekake item iki.
+d0bfeb|Ora ana sing dibagekake: pilih paling ora siji platform sing kasambung.
+9b3811|Lagi dikirim… Panjenengan bisa ninggalake kaca iki, mbagekake terus mlaku ing latar mburi.
+6a5c54|Dijadwalake tanggal %s. Panjenengan bisa ninggalake kaca iki.
+97c806|Ora ana jadwal kanggo item iki.
+4e96d7|Jadwal mbagekake wis dibatalake.
+2b0bb4|Ora ana sing bisa dibatalake: wis kebacut dikirim.
+c96e4d|Pilih saka ngendi kiriman sing wis dibagekake bakal dibusak. Iteme dhewe tetep ana ing situs panjenengan.
+fe2165|Kiriman ing %s ora bisa dibusak saka kene. Busaken dhewe ing aplikasine.
+0f2121|Panjenengan ora diidini ngowahi item iki.
+605da5|Ora ana sing bisa dibusak kanggo item iki.
+46dc65|Lagi mbusak… Panjenengan bisa ninggalake kaca iki, prosese terus mlaku ing latar mburi.
+a3787e|Rampung, nanging ana sing gagal. Delengen ing ngisor.
+f59405|Rampung.
+eb4da2|Sambungna %s maneh
+97ec08|Sambungan menyang %1$s wis kadaluwarsa, mula item anyar ora bisa dibagekake mrana. Sambungna maneh: %2$s
+e6a17f|Ora bisa dibagekake: %s
+4bde81|"%s" ora bisa dibagekake menyang kabeh panggonan:
+f7ca6b|Wis dibagekake: %s
+1c747d|"%s" wis dibagekake:
+89ae90|SmokyPost: wates saben dina wis tekan
+8b9f2b|Wates saben dina paket panjenengan wis tekan. Item liyane dibagekake sawise tengah wengi.
+591804|Bukak iteme: %s
+f4f486|Riwayat: %s
+2396c6|Panjenengan nampa e-mail iki amarga kabar SmokyPost urip kanggo %1$s. Ganti sapa sing nampa, utawa patenana, ing kene: %2$s
+50321d|Saben 5 menit (SmokyPost)
+67cfe6|Ora dibagekake menyang Instagram: Instagram mbutuhake gambar, lan item iki ora duwe. Tambahna gambar unggulan utawa gambar ing isi.
+398d9f|Ora dibagekake: butuh gambar
+e44fa2|Wis dibagekake (busaken dhewe ing aplikasine)
+a6156e|Wis dibagekake
+d98139|Gagal: %s
+d7c8c8|Gagal
+a149e8|Dibatalake
+e3f04d|Lagi nyopot…
+93f07b|Wis dicopot
+1c5338|Ora bisa dicopot: %s
+d581ce|Ora bisa dicopot
+6c7650|Ngenteni: wates saben dina wis tekan, dibagekake sawise tengah wengi
+ccef9c|Ngenteni: konfirmasi alamat e-mail panjenengan
+a97547|Dijadwalake tanggal %s
+923d48|Sedhela maneh dicoba maneh
+7b2f31|Ing antrean
+bc1f89|Sambungane wis kadaluwarsa. Sambungna maneh ing SmokyPost.
+a608e9|Durung ana kaca utawa akun sing dipilih kanggo platform iki.
+347591|Situs iki wis ora kasambung karo SmokyPost.
+ecd22a|Akun utawa lisensi SmokyPost panjenengan ora aktif.
+4b472d|Platform iki ora kalebu ing paket panjenengan.
+852d39|Platforme ora ngidini kiriman iki. Priksanen yen panjenengan isih admin kaca kuwi lan sambungna maneh.
+5e0173|Platforme mblokir kiriman iki.
+c939dc|Platforme nolak kiriman iki amarga dobel.
+b96b3f|Instagram mbutuhake gambar. Tambahna gambar unggulan.
+191240|Platforme ora bisa nggunakake gambare. Coba gambar JPEG utawa PNG sing ambane paling ora 600 piksel.
+28b253|Gambare ora bisa diwaca. Gunakna gambar JPEG, PNG utawa WebP.
+08c673|Gambare cilik banget. Gunakna gambar sing ambane paling ora 600 piksel.
+e99a00|SmokyPost ora bisa ngundhuh gambare saka situs panjenengan.
+7f8957|Gambare ora bisa disiapake.
+7fa12c|Platforme ora kasedhiya. SmokyPost wis nyoba kaping pirang-pirang.
+bd9611|Platforme ora bisa digayuh. SmokyPost wis nyoba kaping pirang-pirang.
+582ab1|Instagram ora nampa gambare ing wektune.
+c19c4c|Platforme nolak kirimane.
+8a0741|Akun sing nerbitake kiriman iki wis ora kasambung. Busaken dhewe kirimane ing platforme.
+ad0394|Kiriman iki ora bisa dibusak kanthi otomatis. Busaken dhewe ing platforme.
+72082c|SmokyPost – Mbagekake Sosial Otomatis
+6b6724|Bagekna kiriman lan kaca anyar lan lawas kanthi otomatis menyang akun media sosial panjenengan. Ora butuh akun pangembang utawa kunci API.

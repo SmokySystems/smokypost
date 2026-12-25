@@ -79,4 +79,5 @@ LOCALES = {
     'cy': {'module': 'cy', 'plural': 'one'},
     'eo': {'module': 'eo', 'plural': 'n != 1'},
     'fy': {'module': 'fy', 'plural': 'n != 1'},
+    'jv_ID': {'module': 'jv', 'plural': 'one'},
 }
