@@ -1,0 +1,1455 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: af\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "Koppel jou bladsye om hierdie item te deel."
+
+#: assets/js/editor.js:161 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "Open SmokyPost"
+
+#: assets/js/editor.js:179 includes/Admin/Page.php:97
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "Stuur nog. Kyk oor ’n paar minute in die Geskiedenis-oortjie."
+
+#: assets/js/editor.js:239 assets/js/editor.js:262 assets/js/editor.js:307 includes/Api.php:113
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "SmokyPost kon nie bereik word nie. Probeer asseblief oor ’n paar minute weer."
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "Deel nou op:"
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "Deel by publikasie op:"
+
+#: assets/js/editor.js:319
+msgid "reconnect needed"
+msgstr "moet weer gekoppel word"
+
+#: assets/js/editor.js:332 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "Pasgemaakte boodskap (opsioneel)"
+
+#: assets/js/editor.js:333
+msgid "Leave empty to use your template."
+msgstr "Laat leeg om jou sjabloon te gebruik."
+
+#: assets/js/editor.js:352
+msgid "Shared to the ticked platforms when you publish."
+msgstr "Word by publikasie op die gemerkte platforms gedeel."
+
+#: assets/js/editor.js:355
+msgid "Shared automatically when it was published."
+msgstr "Is outomaties gedeel toe dit gepubliseer is."
+
+#: assets/js/editor.js:358 includes/Editor.php:232
+msgid "Share now"
+msgstr "Deel nou"
+
+#: includes/Admin/Page.php:45 includes/Admin/Page.php:143
+msgid "Settings"
+msgstr "Instellings"
+
+#: includes/Admin/Page.php:47 includes/Admin/Page.php:153 includes/Admin/Page.php:719
+msgid "Buy Pro"
+msgstr "Koop Pro"
+
+#: includes/Admin/Page.php:94 includes/Status.php:87
+msgid "Sending…"
+msgstr "Besig om te stuur…"
+
+#: includes/Admin/Page.php:95 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "Skrap tans…"
+
+#: includes/Admin/Page.php:96 includes/Editor.php:512
+msgid "Choose at least one platform to delete from."
+msgstr "Kies minstens een platform om van te skrap."
+
+#: includes/Admin/Page.php:134
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "’n Nuwer weergawe van SmokyPost word vereis. Dateer asseblief die inprop op."
+
+#: includes/Admin/Page.php:142
+msgid "Platforms"
+msgstr "Platforms"
+
+#: includes/Admin/Page.php:144
+msgid "History"
+msgstr "Geskiedenis"
+
+#: includes/Admin/Page.php:145
+msgid "Notifications"
+msgstr "Kennisgewings"
+
+#: includes/Admin/Page.php:146 includes/Admin/Page.php:589
+msgid "Account"
+msgstr "Rekening"
+
+#: includes/Admin/Page.php:157
+msgid "Create a free account or sign in first, then buy Pro on the Account tab."
+msgstr "Skep eers ’n gratis rekening of meld aan, en koop dan Pro op die Rekening-oortjie."
+
+#: includes/Admin/Page.php:182
+msgid "Terms of Service"
+msgstr "Diensvoorwaardes"
+
+#: includes/Admin/Page.php:183
+msgid "Privacy Policy"
+msgstr "Privaatheidsbeleid"
+
+#: includes/Admin/Page.php:184
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "Deel jou plasings en bladsye outomaties op jou sosiale media-rekeninge. Skep ’n gratis rekening of meld aan om hierdie werf te koppel."
+
+#: includes/Admin/Page.php:185
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "Wanneer jy koppel, stuur hierdie werf sy adres, WordPress- en PHP-weergawe, taal en tydsone na die SmokyPost-diens (www.smokypost.com). Die inhoud van elke item wat jy deel, word gestuur wanneer dit gedeel word."
+
+#: includes/Admin/Page.php:189
+msgid "Create a free account"
+msgstr "Skep ’n gratis rekening"
+
+#: includes/Admin/Page.php:191 includes/Admin/Page.php:200 includes/Admin/Page.php:213
+msgid "E-mail"
+msgstr "E-pos"
+
+#: includes/Admin/Page.php:192
+msgid "Password (at least 8 characters)"
+msgstr "Wagwoord (minstens 8 karakters)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:194
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "Ek aanvaar die %1$s en die %2$s."
+
+#: includes/Admin/Page.php:195
+msgid "Create account and connect"
+msgstr "Skep rekening en koppel"
+
+#: includes/Admin/Page.php:198
+msgid "I already have an account"
+msgstr "Ek het reeds ’n rekening"
+
+#: includes/Admin/Page.php:201 includes/Admin/Page.php:471
+msgid "Password"
+msgstr "Wagwoord"
+
+#: includes/Admin/Page.php:202
+msgid "Sign in and connect"
+msgstr "Meld aan en koppel"
+
+#: includes/Admin/Page.php:205
+msgid "Use a license key instead"
+msgstr "Gebruik eerder ’n lisensiesleutel"
+
+#: includes/Admin/Page.php:208
+msgid "Connect with license key"
+msgstr "Koppel met lisensiesleutel"
+
+#: includes/Admin/Page.php:211
+msgid "Forgot your password?"
+msgstr "Wagwoord vergeet?"
+
+#: includes/Admin/Page.php:214
+msgid "Send reset link"
+msgstr "Stuur skakel vir herstel"
+
+#: includes/Admin/Page.php:233
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "Koppel elke platform en kies die bladsy of rekening waarop hierdie werf deel."
+
+#: includes/Admin/Page.php:248
+msgid "Not included in your plan."
+msgstr "Nie by jou plan ingesluit nie."
+
+#: includes/Admin/Page.php:252
+msgid "Temporarily unavailable. Please try again later."
+msgstr "Tydelik onbeskikbaar. Probeer asseblief later weer."
+
+#: includes/Admin/Page.php:263
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "Die koppeling het verval. Koppel weer om aan te hou deel."
+
+#: includes/Admin/Page.php:264
+msgid "Connect again"
+msgstr "Koppel weer"
+
+#: includes/Admin/Page.php:267
+msgid "Change"
+msgstr "Verander"
+
+#: includes/Admin/Page.php:269
+msgid "Remove"
+msgstr "Verwyder"
+
+#: includes/Admin/Page.php:273
+msgid "Not connected."
+msgstr "Nie gekoppel nie."
+
+#: includes/Admin/Page.php:275 includes/Admin/Page.php:367
+msgid "Connect"
+msgstr "Koppel"
+
+#: includes/Admin/Page.php:279
+msgid "Choose from your Facebook login"
+msgstr "Kies uit jou Facebook-aanmelding"
+
+#: includes/Admin/Page.php:303
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "Plaas jou teks en ’n skakel op een van jou Facebook-bladsye. Jy meld met Facebook aan."
+
+#: includes/Admin/Page.php:305
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Vereis ’n professionele Instagram-rekening wat aan ’n Facebook-bladsy gekoppel is. Jy meld met Facebook aan."
+
+#: includes/Admin/Page.php:307
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "Plaas jou teks en ’n skakel op een van jou LinkedIn-maatskappybladsye. Jy meld met LinkedIn aan."
+
+#: includes/Admin/Page.php:309
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "Plaas jou teks, hutsmerke en ’n skakelkaart met die prent op jou Bluesky-rekening. Jy koppel met jou gebruikersnaam en ’n toepassingswagwoord."
+
+#: includes/Admin/Page.php:311
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "Plaas jou teks, hutsmerke en ’n skakel op jou Mastodon-rekening op enige Mastodon-bediener. Jy keur SmokyPost op jou eie bediener goed."
+
+#: includes/Admin/Page.php:313
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "Plaas jou teks en ’n skakelkaart op jou Threads-profiel. Jy meld met Threads aan."
+
+#: includes/Admin/Page.php:315
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "Plaas jou teks, etikette en ’n skakelkaart met die prent op een van jou Tumblr-blogs. Jy meld met Tumblr aan."
+
+#: includes/Admin/Page.php:330
+msgid "Automatic sharing:"
+msgstr "Outomatiese deling:"
+
+#: includes/Admin/Page.php:330
+msgid "On"
+msgstr "Aan"
+
+#: includes/Admin/Page.php:330
+msgid "Off"
+msgstr "Af"
+
+#: includes/Admin/Page.php:331
+msgid "Turn off"
+msgstr "Skakel af"
+
+#: includes/Admin/Page.php:331
+msgid "Turn on"
+msgstr "Skakel aan"
+
+#: includes/Admin/Page.php:332
+msgid "New items are shared here when they are published."
+msgstr "Nuwe items word hier gedeel wanneer hulle gepubliseer word."
+
+#: includes/Admin/Page.php:332
+msgid "Only shared when you click \"Share now\"."
+msgstr "Word net gedeel wanneer jy “Deel nou” klik."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:348
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "Jy is aangemeld, maar jou rekeninge kon nie gelys word nie: %s"
+
+#: includes/Admin/Page.php:349
+msgid "Try again"
+msgstr "Probeer weer"
+
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:770 includes/Admin/Page.php:826 includes/Editor.php:149 includes/Editor.php:485
+msgid "Cancel"
+msgstr "Kanselleer"
+
+#: includes/Admin/Page.php:354
+msgid "Connect your account first."
+msgstr "Koppel eers jou rekening."
+
+#: includes/Admin/Page.php:354
+msgid "Sign in first to see your pages."
+msgstr "Meld eers aan om jou bladsye te sien."
+
+#: includes/Admin/Page.php:355
+msgid "No page or account with posting rights was found for this login."
+msgstr "Geen bladsy of rekening met plaasregte is vir hierdie aanmelding gevind nie."
+
+#: includes/Admin/Page.php:357
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "Maak seker dat jou Instagram-rekening ’n professionele rekening is en aan een van jou Facebook-bladsye gekoppel is."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:381
+#, php-format
+msgid "(via %s)"
+msgstr "(via %s)"
+
+#: includes/Admin/Page.php:386
+msgid "Use this account"
+msgstr "Gebruik hierdie rekening"
+
+#: includes/Admin/Page.php:389
+msgid "Missing a page?"
+msgstr "Kort ’n bladsy?"
+
+#: includes/Admin/Page.php:390
+msgid "Sign in with another account"
+msgstr "Meld met ’n ander rekening aan"
+
+#: includes/Admin/Page.php:403
+msgid "Content types"
+msgstr "Inhoudtipes"
+
+#: includes/Admin/Page.php:407
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "Net hierdie tipes word outomaties gedeel en kry die SmokyPost-kassie in die redigeerder."
+
+#: includes/Admin/Page.php:409
+msgid "Automatic sharing"
+msgstr "Outomatiese deling"
+
+#: includes/Admin/Page.php:410
+msgid "Share new items automatically when they are published to:"
+msgstr "Deel nuwe items by publikasie outomaties op:"
+
+#: includes/Admin/Page.php:412
+msgid "not connected"
+msgstr "nie gekoppel nie"
+
+#: includes/Admin/Page.php:415
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "Haal die merkie by ’n platform af om outomatiese deling daarop te stop. Haal almal af om outomatiese deling af te skakel. Jy kan steeds enige item self met “Deel nou” in die redigeerder of die plasingslys deel, en ’n platform vir ’n enkele item in die redigeerder uitskakel."
+
+#: includes/Admin/Page.php:417
+msgid "Automatically created items"
+msgstr "Items wat outomaties geskep is"
+
+#: includes/Admin/Page.php:417
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "Deel ook items wat deur ander inproppe, invoerders, die REST API of WP-CLI gepubliseer word"
+
+#: includes/Admin/Page.php:418
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "By verstek aan. Items wat deur kode geskep word (byvoorbeeld ’n outoblog of ’n voerinvoerder), word op die platforms hierbo gedeel. Skakel dit af as jy net wil deel wat jy in die redigeerder publiseer."
+
+#: includes/Admin/Page.php:419
+msgid "Skip imported items older than"
+msgstr "Slaan ingevoerde items oor wat ouer is as"
+
+#: includes/Admin/Page.php:419
+msgid "hours"
+msgstr "uur"
+
+#: includes/Admin/Page.php:421
+msgid "Deleting items"
+msgstr "Items skrap"
+
+#: includes/Admin/Page.php:421
+msgid "Delete the shared posts when the item is deleted"
+msgstr "Skrap die gedeelde plasings wanneer die item geskrap word"
+
+#: includes/Admin/Page.php:422
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "By verstek af. Wanneer jy ’n item na die asblik skuif of skrap, verwyder SmokyPost ook sy plasings van Facebook, LinkedIn, Bluesky, Mastodon, Threads en Tumblr. Instagram laat nie ander toepassings toe om plasings te skrap nie; dié moet in die Instagram-toepassing geskrap word. As jy ’n item uit die asblik herstel, kom die sosiale plasings nie terug nie."
+
+#: includes/Admin/Page.php:424
+msgid "Message template"
+msgstr "Boodskapsjabloon"
+
+#: includes/Admin/Page.php:426
+msgid "Placeholders:"
+msgstr "Plekhouers:"
+
+#: includes/Admin/Page.php:426
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "Elke platform voeg die skakel as ’n voorskoukaart by; op Instagram word dit aan die einde van die teks bygevoeg."
+
+#: includes/Admin/Page.php:427
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "Verander plasingetikette in hutsmerke vir {hashtags}"
+
+#: includes/Admin/Page.php:429
+msgid "Default image"
+msgstr "Verstekprent"
+
+#: includes/Admin/Page.php:430
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "Word gebruik wanneer ’n item geen uitstaande prent en geen prent in sy inhoud het nie. Instagram het altyd ’n prent nodig."
+
+#: includes/Admin/Page.php:444
+msgid "E-mail me when"
+msgstr "Stuur vir my ’n e-pos wanneer"
+
+#: includes/Admin/Page.php:445
+msgid "a share fails"
+msgstr "’n deling misluk"
+
+#: includes/Admin/Page.php:446
+msgid "an item was shared"
+msgstr "’n item gedeel is"
+
+#: includes/Admin/Page.php:447
+msgid "You get one e-mail per item. A failed share is reported after SmokyPost has tried several times, and the same problem on the same platform is reported once a day. An e-mail that a connection has expired is always sent."
+msgstr "Jy kry een e-pos per item. ’n Mislukte deling word aangemeld nadat SmokyPost dit verskeie kere probeer het, en dieselfde probleem op dieselfde platform word een keer per dag aangemeld. ’n E-pos dat ’n koppeling verval het, word altyd gestuur."
+
+#: includes/Admin/Page.php:449
+msgid "Send e-mails to"
+msgstr "Stuur e-posse na"
+
+#. translators: %s: e-mail address
+#: includes/Admin/Page.php:452
+#, php-format
+msgid "Separate several addresses with commas. Leave empty to use the administrator address of this site (%s)."
+msgstr "Skei verskeie adresse met kommas. Laat leeg om die administrateuradres van hierdie werf (%s) te gebruik."
+
+#: includes/Admin/Page.php:454
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Admin/Page.php:455
+msgid "Send SmokyPost e-mails through an SMTP account"
+msgstr "Stuur SmokyPost-e-posse deur ’n SMTP-rekening"
+
+#: includes/Admin/Page.php:456
+msgid "Use this when e-mails from your site do not arrive. Only the e-mails of SmokyPost use this account, other e-mails of your site stay as they are. You do not need a separate SMTP plugin for SmokyPost."
+msgstr "Gebruik dit wanneer e-posse van jou werf nie aankom nie. Net die e-posse van SmokyPost gebruik hierdie rekening; ander e-posse van jou werf bly soos hulle is. Jy het nie ’n aparte SMTP-inprop vir SmokyPost nodig nie."
+
+#: includes/Admin/Page.php:458
+msgid "SMTP server"
+msgstr "SMTP-bediener"
+
+#: includes/Admin/Page.php:459
+msgid "Port"
+msgstr "Poort"
+
+#: includes/Admin/Page.php:460
+msgid "Encryption"
+msgstr "Enkripsie"
+
+#: includes/Admin/Page.php:462
+msgid "TLS (usually port 587)"
+msgstr "TLS (gewoonlik poort 587)"
+
+#: includes/Admin/Page.php:463
+msgid "SSL (usually port 465)"
+msgstr "SSL (gewoonlik poort 465)"
+
+#: includes/Admin/Page.php:464
+msgid "No encryption"
+msgstr "Geen enkripsie nie"
+
+#: includes/Admin/Page.php:469
+msgid "Username"
+msgstr "Gebruikersnaam"
+
+#: includes/Admin/Page.php:473
+msgid "The password is set in wp-config.php."
+msgstr "Die wagwoord is in wp-config.php gestel."
+
+#: includes/Admin/Page.php:477
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "’n Wagwoord is gestoor. Laat dit leeg om dit te behou."
+
+#: includes/Admin/Page.php:477
+msgid "Remove the saved password"
+msgstr "Verwyder die gestoorde wagwoord"
+
+#: includes/Admin/Page.php:479
+msgid "The password is stored encrypted and never shown again. For Gmail and Outlook use an app password."
+msgstr "Die wagwoord word geënkripteer gestoor en nooit weer gewys nie. Gebruik ’n toepassingswagwoord vir Gmail en Outlook."
+
+#: includes/Admin/Page.php:483
+msgid "From e-mail"
+msgstr "Afsender-e-pos"
+
+#: includes/Admin/Page.php:484
+msgid "Most providers only accept an address that belongs to the account."
+msgstr "Die meeste verskaffers aanvaar net ’n adres wat aan die rekening behoort."
+
+#: includes/Admin/Page.php:485
+msgid "From name"
+msgstr "Afsendernaam"
+
+#: includes/Admin/Page.php:488
+msgid "Save Changes"
+msgstr "Stoor veranderinge"
+
+#: includes/Admin/Page.php:489
+msgid "Send a test e-mail"
+msgstr "Stuur ’n toets-e-pos"
+
+#: includes/Admin/Page.php:490
+msgid "The test e-mail saves the values above first and then uses them."
+msgstr "Die toets-e-pos stoor eers die waardes hierbo en gebruik dit dan."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:505
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "Delings van die laaste %d dag."
+msgstr[1] "Delings van die laaste %d dae."
+
+#: includes/Admin/Page.php:517
+msgid "Date"
+msgstr "Datum"
+
+#: includes/Admin/Page.php:517
+msgid "Item"
+msgstr "Item"
+
+#: includes/Admin/Page.php:517
+msgid "Result"
+msgstr "Resultaat"
+
+#: includes/Admin/Page.php:538
+msgid "Nothing shared yet."
+msgstr "Nog niks gedeel nie."
+
+#: includes/Admin/Page.php:547
+msgid "Clear history"
+msgstr "Vee geskiedenis uit"
+
+#: includes/Admin/Page.php:547
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "Vee die geskiedenis uit vir die datums wat jy kies, of alles? Wat reeds gedeel is, bly op jou sosiale rekeninge. Uitgeveede items verskyn nie meer in hierdie lys nie."
+
+#: includes/Admin/Page.php:549
+msgid "From"
+msgstr "Van"
+
+#: includes/Admin/Page.php:551
+msgid "To"
+msgstr "Tot"
+
+#: includes/Admin/Page.php:554
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "Laat die datum leeg om by die eerste item te begin of vandag te eindig."
+
+#: includes/Admin/Page.php:555
+msgid "Clear these dates"
+msgstr "Vee hierdie datums uit"
+
+#: includes/Admin/Page.php:555
+msgid "Clear all history"
+msgstr "Vee alle geskiedenis uit"
+
+#: includes/Admin/Page.php:565 includes/Admin/Page.php:565
+msgid "Day"
+msgstr "Dag"
+
+#: includes/Admin/Page.php:569 includes/Admin/Page.php:569
+msgid "Month"
+msgstr "Maand"
+
+#: includes/Admin/Page.php:573 includes/Admin/Page.php:573
+msgid "Year"
+msgstr "Jaar"
+
+#: includes/Admin/Page.php:590 includes/Admin/Page.php:702
+msgid "Plan"
+msgstr "Plan"
+
+#: includes/Admin/Page.php:591
+msgid "License key"
+msgstr "Lisensiesleutel"
+
+#: includes/Admin/Page.php:592
+msgid "Shared today"
+msgstr "Vandag gedeel"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:595 includes/Admin/Page.php:598
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%1$d van %2$d items"
+
+#: includes/Admin/Page.php:601
+msgid "This site"
+msgstr "Hierdie werf"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site"
+msgstr "Ontkoppel hierdie werf"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "Ontkoppel hierdie werf van SmokyPost? Deling stop totdat jy weer aanmeld."
+
+#: includes/Admin/Page.php:608
+msgid "Yes, disconnect"
+msgstr "Ja, ontkoppel"
+
+#: includes/Admin/Page.php:617
+msgid "How Pro works"
+msgstr "Hoe Pro werk"
+
+#: includes/Admin/Page.php:618
+msgid "Pay securely through Paddle."
+msgstr "Betaal veilig deur Paddle."
+
+#: includes/Admin/Page.php:619
+msgid "Download SmokyPost Pro with the button below."
+msgstr "Laai SmokyPost Pro met die knoppie hieronder af."
+
+#: includes/Admin/Page.php:619
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "Kom terug na hierdie bladsy. ’n Knoppie “Laai SmokyPost Pro af” verskyn, en ons e-pos dieselfde skakel vir jou."
+
+#: includes/Admin/Page.php:620
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "Installeer dit onder Inproppe > Voeg nuwe by > Laai inprop op en aktiveer dit. Jou lisensie word outomaties herken; daar is geen sleutel om in te voer nie."
+
+#: includes/Admin/Page.php:621
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro is ’n tweede inprop wat saam met SmokyPost werk: hou albei aktief. Dit neem ongeveer ’n minuut. Volle terugbetaling binne 14 dae ná jou eerste betaling."
+
+#: includes/Admin/Page.php:635
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "Dit neem langer as gewoonlik voordat jou betaling hier verskyn. Herlaai hierdie bladsy oor ’n paar minute. As jou plan ná ’n uur nog Gratis is, skryf aan info@smokypost.com."
+
+#: includes/Admin/Page.php:639
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "Betaling ontvang. Jou plan sal binnekort aktief wees; hierdie bladsy kontroleer self weer."
+
+#: includes/Admin/Page.php:651
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:654
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s is geïnstalleer en aktief."
+
+#: includes/Admin/Page.php:655
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "Sy instellings is onder SmokyPost > Pro, die kalender onder SmokyPost > Kalender. Dit dateer homself op."
+
+#: includes/Admin/Page.php:662
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro is geïnstalleer maar nie aktief nie. Aktiveer dit op die Inproppe-bladsy."
+
+#: includes/Admin/Page.php:662
+msgid "Open Plugins"
+msgstr "Open Inproppe"
+
+#: includes/Admin/Page.php:667
+msgid "Download SmokyPost Pro"
+msgstr "Laai SmokyPost Pro af"
+
+#: includes/Admin/Page.php:668
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "Die skakel werk ’n uur lank. Jy kan enige tyd hierheen terugkom en ’n nuwe een kry."
+
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1320 includes/Api.php:134
+msgid "Something went wrong. Please try again."
+msgstr "Iets het verkeerd geloop. Probeer asseblief weer."
+
+#: includes/Admin/Page.php:697
+msgid "Plans"
+msgstr "Planne"
+
+#: includes/Admin/Page.php:702
+msgid "Sites"
+msgstr "Werwe"
+
+#: includes/Admin/Page.php:702
+msgid "Items per day"
+msgstr "Items per dag"
+
+#: includes/Admin/Page.php:702
+msgid "Price"
+msgstr "Prys"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:714
+#, php-format
+msgid "%s per year"
+msgstr "%s per jaar"
+
+#: includes/Admin/Page.php:716
+msgid "Current plan"
+msgstr "Huidige plan"
+
+#: includes/Admin/Page.php:719
+msgid "Switch to this plan"
+msgstr "Skakel oor na hierdie plan"
+
+#: includes/Admin/Page.php:719
+msgid "Upgrade"
+msgstr "Gradeer op"
+
+#: includes/Admin/Page.php:724
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "Betalings word veilig deur Paddle hanteer. Pryse is in Amerikaanse dollar; belasting word by betaling bygevoeg waar dit geld."
+
+#: includes/Admin/Page.php:726
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "’n Planverandering geld dadelik. Jy sien die presiese bedrag en bevestig dit voordat enigiets gehef word."
+
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:830
+msgid "Manage subscription"
+msgstr "Bestuur intekening"
+
+#: includes/Admin/Page.php:739
+msgid "Queue and calendar"
+msgstr "Tou en kalender"
+
+#: includes/Admin/Page.php:740
+msgid "Automatic re-sharing"
+msgstr "Outomatiese herdeling"
+
+#: includes/Admin/Page.php:741
+msgid "Different text for each platform"
+msgstr "Ander teks vir elke platform"
+
+#: includes/Admin/Page.php:742
+msgid "Connection links for clients"
+msgstr "Koppelskakels vir kliënte"
+
+#: includes/Admin/Page.php:757
+msgid "Cancel and refund"
+msgstr "Kanselleer en terugbetaling"
+
+#: includes/Admin/Page.php:759
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "Terugbetalings is beskikbaar binne 14 dae ná jou eerste betaling. Jy kan die hernuwing enige tyd by Bestuur intekening stop."
+
+#: includes/Admin/Page.php:760 includes/Admin/Page.php:771
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "Vrae oor ’n betaling? Skryf aan info@smokypost.com."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:766
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "Jy kan tot %s kanselleer en ’n volle terugbetaling kry."
+
+#: includes/Admin/Page.php:768
+msgid "Cancel and get a refund"
+msgstr "Kanselleer en kry ’n terugbetaling"
+
+#: includes/Admin/Page.php:768
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "Kanselleer jou intekening en kry ’n volle terugbetaling? Alles wat jy betaal het, word terugbetaal na die kaart waarmee jy betaal het. Niks word afgetrek vir die dae wat jy gebruik het nie. Jou plan eindig dadelik en hierdie werf gaan terug na Gratis."
+
+#: includes/Admin/Page.php:770
+msgid "Yes, cancel and refund"
+msgstr "Ja, kanselleer en betaal terug"
+
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+msgid "Starter"
+msgstr "Beginner"
+
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:786 includes/Admin/Page.php:870
+msgid "Agency"
+msgstr "Agentskap"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:795
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "Skakel oor na die %s-plan"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:801
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "%1$s sal vandag gehef word op die kaart waarmee jy betaal het (%2$s)."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:804
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "%s sal vandag gehef word op die kaart waarmee jy betaal het."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:809
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "Jou volgende hernuwing bly op %s."
+
+#: includes/Admin/Page.php:812
+msgid "Nothing is charged today."
+msgstr "Niks word vandag gehef nie."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:816
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "Die prysverskil word by jou volgende hernuwing op %s gekrediteer."
+
+#: includes/Admin/Page.php:818
+msgid "The price difference is credited at your next renewal."
+msgstr "Die prysverskil word by jou volgende hernuwing gekrediteer."
+
+#: includes/Admin/Page.php:821
+msgid "Shall we continue?"
+msgstr "Sal ons voortgaan?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:824
+#, php-format
+msgid "Yes, charge %s"
+msgstr "Ja, hef %s"
+
+#: includes/Admin/Page.php:824
+msgid "Yes, switch plan"
+msgstr "Ja, verander plan"
+
+#: includes/Admin/Page.php:828
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "Wil jy met ’n ander kaart betaal? Open Bestuur intekening, werk jou betaalmetode by en verander dan weer van plan."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:856
+#, php-format
+msgid "ending in %s"
+msgstr "wat op %s eindig"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:859
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s wat op %2$s eindig"
+
+#: includes/Admin/Page.php:867
+msgid "Free"
+msgstr "Gratis"
+
+#: includes/Admin/Page.php:885
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "Deling is onderbreek totdat jy jou e-posadres bevestig."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:887
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "Bevestig asseblief jou e-posadres. Andersins word deling oor %d dag onderbreek."
+msgstr[1] "Bevestig asseblief jou e-posadres. Andersins word deling oor %d dae onderbreek."
+
+#: includes/Admin/Page.php:890
+msgid "Send the link again"
+msgstr "Stuur die skakel weer"
+
+#: includes/Admin/Page.php:923
+msgid "Bluesky handle"
+msgstr "Bluesky-gebruikersnaam"
+
+#: includes/Admin/Page.php:924
+msgid "App password"
+msgstr "Toepassingswagwoord"
+
+#: includes/Admin/Page.php:925
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "Gebruik ’n toepassingswagwoord, nie jou hoofwagwoord vir Bluesky nie. Dit kan net deur toepassings soos hierdie een gebruik word en jy kan dit enige tyd in Bluesky skrap."
+
+#: includes/Admin/Page.php:926
+msgid "How do I get an app password?"
+msgstr "Hoe kry ek ’n toepassingswagwoord?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:927
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "Open %s (of Settings > Privacy and security > App passwords in Bluesky)."
+
+#: includes/Admin/Page.php:928
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "Klik \"Add App Password\" en noem dit SmokyPost."
+
+#: includes/Admin/Page.php:929
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Kopieer die wagwoord wat Bluesky wys en plak dit hier."
+
+#: includes/Admin/Page.php:935
+msgid "Your Mastodon server"
+msgstr "Jou Mastodon-bediener"
+
+#: includes/Admin/Page.php:936
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "Die adres van die bediener waarop jou rekening is, byvoorbeeld mastodon.social, of jou volle naam soos @name@mastodon.social. Jy sal SmokyPost op daardie bediener goedkeur."
+
+#: includes/Admin/Page.php:975
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "Aangemeld. Kies nou die rekening waarop hierdie werf deel."
+
+#: includes/Admin/Page.php:977
+msgid "The sign-in was cancelled."
+msgstr "Die aanmelding is gekanselleer."
+
+#: includes/Admin/Page.php:978
+msgid "The sign-in did not work. Please try again."
+msgstr "Die aanmelding het nie gewerk nie. Probeer asseblief weer."
+
+#: includes/Admin/Page.php:994
+msgid "Good to know:"
+msgstr "Goed om te weet:"
+
+#: includes/Admin/Page.php:994
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost deel nuwe plasings outomaties wanneer hulle gepubliseer word, ook plasings wat deur ander inproppe, invoerders of die REST API geskep is. Jy kan outomatiese deling vir elke platform op sy kaart hieronder of onder Instellings aan- of afskakel."
+
+#: includes/Admin/Page.php:996
+msgid "Got it"
+msgstr "Goed so"
+
+#: includes/Admin/Page.php:996
+msgid "Open settings"
+msgstr "Open instellings"
+
+#: includes/Admin/Page.php:1008
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost is amper gereed."
+
+#: includes/Admin/Page.php:1008
+msgid "Connect this site"
+msgstr "Koppel hierdie werf"
+
+#: includes/Admin/Page.php:1021
+msgid "You are not allowed to do this."
+msgstr "Jy mag dit nie doen nie."
+
+#: includes/Admin/Page.php:1067 includes/Admin/Page.php:1135
+msgid "Please enter a valid e-mail address."
+msgstr "Voer asseblief ’n geldige e-posadres in."
+
+#: includes/Admin/Page.php:1069
+msgid "Please enter your password."
+msgstr "Voer asseblief jou wagwoord in."
+
+#: includes/Admin/Page.php:1071
+msgid "Please use a password with at least 8 characters."
+msgstr "Gebruik asseblief ’n wagwoord met minstens 8 karakters."
+
+#: includes/Admin/Page.php:1073
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "Aanvaar asseblief die Diensvoorwaardes en die Privaatheidsbeleid."
+
+#: includes/Admin/Page.php:1096
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "Jou rekening is gereed en hierdie werf is gekoppel. Ons het vir jou ’n e-pos gestuur om jou adres te bevestig."
+
+#: includes/Admin/Page.php:1112
+msgid "Signed in. This site is connected."
+msgstr "Aangemeld. Hierdie werf is gekoppel."
+
+#: includes/Admin/Page.php:1118
+msgid "Please enter your license key."
+msgstr "Voer asseblief jou lisensiesleutel in."
+
+#: includes/Admin/Page.php:1129
+msgid "License activated. This site is connected."
+msgstr "Lisensie geaktiveer. Hierdie werf is gekoppel."
+
+#: includes/Admin/Page.php:1138
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "As daar ’n rekening vir hierdie adres bestaan, het ons ’n skakel gestuur om die wagwoord te herstel."
+
+#: includes/Admin/Page.php:1146
+msgid "This site is disconnected from SmokyPost."
+msgstr "Hierdie werf is van SmokyPost ontkoppel."
+
+#: includes/Admin/Page.php:1171
+msgid "Please choose valid dates."
+msgstr "Kies asseblief geldige datums."
+
+#: includes/Admin/Page.php:1175
+msgid "The first date must be before the last date."
+msgstr "Die eerste datum moet voor die laaste datum wees."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1189
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "%d item uit die geskiedenis verwyder."
+msgstr[1] "%d items uit die geskiedenis verwyder."
+
+#: includes/Admin/Page.php:1189
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "Daar was niks om uit te vee nie. Items wat nog gestuur word, bly in die lys."
+
+#: includes/Admin/Page.php:1197
+msgid "We sent the confirmation link again."
+msgstr "Ons het die bevestigingskakel weer gestuur."
+
+#: includes/Admin/Page.php:1247
+msgid "Connected. Now choose the account this site shares to."
+msgstr "Gekoppel. Kies nou die rekening waarop hierdie werf deel."
+
+#: includes/Admin/Page.php:1282
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "Daardie planverandering het verval. Kies asseblief weer die plan."
+
+#: includes/Admin/Page.php:1294
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "Jou plan word verander. Dit kan ’n minuut neem om hier te verskyn."
+
+#: includes/Admin/Page.php:1311
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "Jou terugbetaling is aangevra en jou intekening is gekanselleer. Paddle betaal die geld terug na die kaart waarmee jy betaal het; dit kan ’n paar dae neem om te verskyn."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1333
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s is nou aan %2$s gekoppel."
+
+#: includes/Admin/Page.php:1349 includes/Admin/Page.php:1359
+msgid "Settings saved."
+msgstr "Instellings gestoor."
+
+#: includes/Admin/Page.php:1367
+msgid "SmokyPost test e-mail"
+msgstr "SmokyPost-toets-e-pos"
+
+#: includes/Admin/Page.php:1368
+msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
+msgstr "Dit is ’n toets-e-pos van SmokyPost. As jy dit kan lees, bereik e-posse van SmokyPost jou."
+
+#. translators: %s: e-mail addresses
+#: includes/Admin/Page.php:1372
+#, php-format
+msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
+msgstr "Die toets-e-pos is na %s gestuur. Kyk in jou inkassie en gemorsposvouer."
+
+#. translators: %s: error from the mail server
+#: includes/Admin/Page.php:1379
+#, php-format
+msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
+msgstr "Die toets-e-pos kon nie gestuur word nie: %s Kontroleer die bediener, poort en enkripsie."
+
+#: includes/Admin/Page.php:1380
+msgid "The test e-mail could not be sent. Check the server, port and encryption."
+msgstr "Die toets-e-pos kon nie gestuur word nie. Kontroleer die bediener, poort en enkripsie."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1395
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "Outomatiese deling op %s is aan."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1397
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "Outomatiese deling op %s is af."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "Nie gedeel nie"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "Deel met SmokyPost"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d item in die tou geplaas om te deel."
+msgstr[1] "%d items in die tou geplaas om te deel."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d item kon nie gedeel word nie; sien die SmokyPost-kolom."
+msgstr[1] "%d items kon nie gedeel word nie; sien die SmokyPost-kolom."
+
+#: includes/Api.php:92
+msgid "This site is not connected to SmokyPost yet."
+msgstr "Hierdie werf is nog nie aan SmokyPost gekoppel nie."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "Prent om te deel"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "Gekies om te deel"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "Kies ’n ander prent"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "Kies ’n prent"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "Gebruik die outomatiese keuse"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "Prente in hierdie item:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "Gebruik hierdie prent"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "As jy hierdie item bywerk, word dit nie weer gedeel nie. Klik “Deel nou” om dit te deel."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "Uitstaande prent"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "Eerste prent in die inhoud (hierdie item het geen uitstaande prent nie)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "Verstekprent uit die SmokyPost-instellings (hierdie item het geen prent nie)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram het ’n prent nodig en hierdie item het nie een nie. Voeg ’n uitstaande prent of ’n prent in die inhoud by, anders word dit nie op Instagram gedeel nie."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "Deel om (opsioneel)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "Formaat: %1$s, in jou werf se tyd (%2$s). Laat leeg om dadelik te deel."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "Dit is nie ’n geldige datum en tyd nie. Gebruik die formaat YYYY-MM-DD HH:MM, byvoorbeeld 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "Skeduleer"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "Kanselleer die geskeduleerde deling"
+
+#: includes/Editor.php:147 includes/Editor.php:477
+msgid "Delete shared posts"
+msgstr "Skrap gedeelde plasings"
+
+#: includes/Editor.php:148 includes/Editor.php:484
+msgid "Yes, delete"
+msgstr "Ja, skrap"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "Stoor die item om die verandering toe te pas."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:542
+msgid "You are not allowed to share this item."
+msgstr "Jy mag nie hierdie item deel nie."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "Niks om te deel nie: kies minstens een gekoppelde platform."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "Stuur tans… Jy kan hierdie bladsy verlaat; deling gaan in die agtergrond voort."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "Geskeduleer vir %s. Jy kan hierdie bladsy verlaat."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "Niks is vir hierdie item geskeduleer nie."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "Die geskeduleerde deling is gekanselleer."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "Niks om te kanselleer nie: dit is reeds gestuur."
+
+#: includes/Editor.php:455
+msgid "Choose where to delete the shared posts. The item itself stays on your site."
+msgstr "Kies waar om die gedeelde plasings te skrap. Die item self bly op jou werf."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:458 includes/Editor.php:522
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "Plasings op %s kan nie van hier af geskrap word nie. Skrap dit self in die toepassing."
+
+#: includes/Editor.php:497
+msgid "You are not allowed to change this item."
+msgstr "Jy mag nie hierdie item verander nie."
+
+#: includes/Editor.php:503
+msgid "There is nothing to delete for this item."
+msgstr "Daar is niks om vir hierdie item te skrap nie."
+
+#: includes/Editor.php:519
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "Skrap tans… Jy kan hierdie bladsy verlaat; dit gaan in die agtergrond voort."
+
+#: includes/Editor.php:562
+msgid "Finished, but something failed. See below."
+msgstr "Klaar, maar iets het misluk. Sien hieronder."
+
+#: includes/Editor.php:562
+msgid "Done."
+msgstr "Klaar."
+
+#. translators: %s: platform name
+#: includes/Notifier.php:92
+#, php-format
+msgid "Connect %s again"
+msgstr "Koppel %s weer"
+
+#. translators: 1: platform name, 2: link
+#: includes/Notifier.php:94
+#, php-format
+msgid "The connection to %1$s has expired, so new items cannot be shared there. Connect it again: %2$s"
+msgstr "Die koppeling met %1$s het verval, dus kan nuwe items nie daar gedeel word nie. Koppel dit weer: %2$s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:107
+#, php-format
+msgid "Could not share: %s"
+msgstr "Kon nie deel nie: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:109
+#, php-format
+msgid "\"%s\" could not be shared everywhere:"
+msgstr "“%s” kon nie oral gedeel word nie:"
+
+#. translators: %s: item title
+#: includes/Notifier.php:113
+#, php-format
+msgid "Shared: %s"
+msgstr "Gedeel: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:115
+#, php-format
+msgid "\"%s\" was shared:"
+msgstr "“%s” is gedeel:"
+
+#: includes/Notifier.php:140
+msgid "SmokyPost: daily limit reached"
+msgstr "SmokyPost: daaglikse limiet bereik"
+
+#: includes/Notifier.php:141
+msgid "The daily limit of your plan is reached. The remaining items are shared after midnight."
+msgstr "Die daaglikse limiet van jou plan is bereik. Die oorblywende items word ná middernag gedeel."
+
+#. translators: %s: link
+#: includes/Notifier.php:191
+#, php-format
+msgid "Open the item: %s"
+msgstr "Open die item: %s"
+
+#. translators: %s: link
+#: includes/Notifier.php:193
+#, php-format
+msgid "History: %s"
+msgstr "Geskiedenis: %s"
+
+#. translators: 1: site name, 2: link
+#: includes/Notifier.php:240
+#, php-format
+msgid "You get this e-mail because SmokyPost notifications are on for %1$s. Change who gets them, or turn them off, here: %2$s"
+msgstr "Jy kry hierdie e-pos omdat SmokyPost-kennisgewings vir %1$s aan is. Verander hier wie dit kry, of skakel dit af: %2$s"
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "Elke 5 minute (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Nie op Instagram gedeel nie: Instagram het ’n prent nodig en hierdie item het nie een nie. Voeg ’n uitstaande prent of ’n prent in die inhoud by."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "Nie gedeel nie: het ’n prent nodig"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "Gedeel (skrap dit self in die toepassing)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "Gedeel"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "Misluk: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "Misluk"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "Gekanselleer"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "Verwyder tans…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "Verwyder"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "Kon nie verwyder word nie: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "Kon nie verwyder word nie"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "Wag: daaglikse limiet bereik, word ná middernag gedeel"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "Wag: bevestig asseblief jou e-posadres"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "Geskeduleer vir %s"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "Probeer binnekort weer"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "In die tou"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "Die koppeling het verval. Koppel weer in SmokyPost."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "Geen bladsy of rekening is vir hierdie platform gekies nie."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "Hierdie werf is nie meer aan SmokyPost gekoppel nie."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "Jou SmokyPost-rekening of -lisensie is nie aktief nie."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "Hierdie platform is nie by jou plan ingesluit nie."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "Die platform het nie die plasing toegelaat nie. Maak seker dat jy steeds ’n admin van die bladsy is en koppel weer."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "Die platform het hierdie plasing geblokkeer."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "Die platform het hierdie plasing as ’n duplikaat geweier."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram het ’n prent nodig. Voeg ’n uitstaande prent by."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "Die platform kon nie die prent gebruik nie. Probeer ’n JPEG- of PNG-prent van minstens 600 pieksels breed."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "Die prent kon nie gelees word nie. Gebruik ’n JPEG-, PNG- of WebP-prent."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "Die prent is te klein. Gebruik ’n prent van minstens 600 pieksels breed."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost kon nie die prent van jou werf aflaai nie."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "Die prent kon nie voorberei word nie."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "Die platform was nie beskikbaar nie. SmokyPost het verskeie kere probeer."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "Die platform kon nie bereik word nie. SmokyPost het verskeie kere probeer."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram het nie die prent betyds aanvaar nie."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "Die platform het die plasing geweier."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "Die rekening wat hierdie plasing gepubliseer het, is nie meer gekoppel nie. Skrap die plasing self op die platform."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "Hierdie plasing kan nie outomaties geskrap word nie. Skrap dit self op die platform."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share"
+msgstr "SmokyPost – Outomatiese deling op sosiale media"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Deel nuwe en ou plasings en bladsye outomaties op jou sosiale media-rekeninge. Geen ontwikkelaarrekeninge of API-sleutels nodig nie."

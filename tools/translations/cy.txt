@@ -1,0 +1,337 @@
+3b6e56|Cysylltwch eich tudalennau i rannu'r eitem hon.
+c27b34|Agor SmokyPost
+bc871d|Yn dal i anfon. Edrychwch ar y tab Hanes ymhen ychydig funudau.
+118c47|Doedd dim modd cyrraedd SmokyPost. Rhowch gynnig arall arni ymhen ychydig funudau.
+b090f4|Rhannu nawr i:
+d5c6d5|Rhannu wrth gyhoeddi i:
+b82400|angen ailgysylltu
+016408|Neges gyfaddas (dewisol)
+06651c|Gadewch yn wag i ddefnyddio eich templed.
+1d6da0|Rhennir i'r llwyfannau a diciwyd pan fyddwch yn cyhoeddi.
+5b18fc|Fe'i rhannwyd yn awtomatig pan gafodd ei gyhoeddi.
+04b478|Rhannu nawr
+f4f707|Gosodiadau
+e2f974|Prynu Pro
+4d01e8|Yn anfon…
+834915|Yn dileu…
+450ae4|Dewiswch o leiaf un llwyfan i ddileu ohono.
+34b1ef|Mae angen fersiwn mwy diweddar o SmokyPost. Diweddarwch yr ategyn.
+ed49a3|Llwyfannau
+16d2b3|Hanes
+a274f4|Hysbysiadau
+08bd40|Cyfrif
+52a76a|Crëwch gyfrif am ddim neu fewngofnodwch yn gyntaf, yna prynwch Pro ar y tab Cyfrif.
+3b6c2b|Telerau Gwasanaeth
+fa2ead|Polisi Preifatrwydd
+777353|Rhannwch eich cofnodion a'ch tudalennau i'ch cyfrifon cyfryngau cymdeithasol yn awtomatig. Crëwch gyfrif am ddim neu fewngofnodwch i gysylltu'r wefan hon.
+e05afd|Pan fyddwch yn cysylltu, mae'r wefan hon yn anfon ei chyfeiriad, ei fersiynau WordPress a PHP, ei hiaith a'i chylchfa amser i wasanaeth SmokyPost (www.smokypost.com). Anfonir cynnwys pob eitem a rannwch pan gaiff ei rhannu.
+8ea211|Creu cyfrif am ddim
+1e884e|E-bost
+6c2c15|Cyfrinair (o leiaf 8 nod)
+9ec73e|Rwy'n derbyn y %1$s a'r %2$s.
+5853d4|Creu cyfrif a chysylltu
+3b2aee|Mae gen i gyfrif yn barod
+dc647e|Cyfrinair
+ac6560|Mewngofnodi a chysylltu
+422172|Defnyddio allwedd trwydded yn lle hynny
+52f88a|Cysylltu gydag allwedd trwydded
+01a569|Wedi anghofio eich cyfrinair?
+733ae3|Anfon dolen ailosod
+0efe04|Cysylltwch bob llwyfan a dewiswch y dudalen neu'r cyfrif y mae'r wefan hon yn rhannu iddo.
+43b540|Heb ei gynnwys yn eich cynllun.
+4e7193|Ddim ar gael dros dro. Rhowch gynnig arall arni yn nes ymlaen.
+b9ba1a|Mae'r cysylltiad wedi dod i ben. Cysylltwch eto i barhau i rannu.
+cf0b67|Cysylltu eto
+f4ec5f|Newid
+1063e3|Tynnu
+7dcd97|Heb gysylltu.
+49ab28|Cysylltu
+2bf7da|Dewis o'ch mewngofnodiad Facebook
+6330d1|Yn postio eich testun a dolen i un o'ch Tudalennau Facebook. Rydych yn mewngofnodi gyda Facebook.
+e33490|Mae angen cyfrif Instagram proffesiynol wedi'i gysylltu â Thudalen Facebook. Rydych yn mewngofnodi gyda Facebook.
+1abbcd|Yn postio eich testun a dolen i un o dudalennau cwmni eich LinkedIn. Rydych yn mewngofnodi gyda LinkedIn.
+328737|Yn postio eich testun, hashnodau a cherdyn dolen gyda'r llun i'ch cyfrif Bluesky. Rydych yn cysylltu gyda'ch enw defnyddiwr a chyfrinair ap.
+9d078b|Yn postio eich testun, hashnodau a dolen i'ch cyfrif Mastodon ar unrhyw weinydd Mastodon. Rydych yn cymeradwyo SmokyPost ar eich gweinydd eich hun.
+b2d2d7|Yn postio eich testun a cherdyn dolen i'ch proffil Threads. Rydych yn mewngofnodi gyda Threads.
+5f2e71|Yn postio eich testun, tagiau a cherdyn dolen gyda'r llun i un o'ch blogiau Tumblr. Rydych yn mewngofnodi gyda Tumblr.
+b4f827|Rhannu awtomatig:
+521c36|Ymlaen
+d15305|I ffwrdd
+8e61d9|Troi i ffwrdd
+d154a5|Troi ymlaen
+647bd1|Rhennir eitemau newydd yma pan gânt eu cyhoeddi.
+7f9833|Dim ond pan gliciwch “Rhannu nawr” y rhennir.
+bb7926|Rydych wedi mewngofnodi, ond doedd dim modd rhestru eich cyfrifon: %s
+f915a9|Ceisio eto
+ea4788|Canslo
+0bfd8d|Cysylltwch eich cyfrif yn gyntaf.
+f85f84|Mewngofnodwch yn gyntaf i weld eich tudalennau.
+f595ba|Ni chafwyd tudalen na chyfrif â hawl postio ar gyfer y mewngofnodiad hwn.
+19c3d3|Gwiriwch fod eich cyfrif Instagram yn gyfrif proffesiynol a'i fod wedi'i gysylltu ag un o'ch Tudalennau Facebook.
+5e5f56|(drwy %s)
+f64a44|Defnyddio'r cyfrif hwn
+6c803a|Tudalen ar goll?
+09a44d|Mewngofnodi gyda chyfrif arall
+04d144|Mathau o gynnwys
+725f6c|Dim ond y mathau hyn a rennir yn awtomatig ac sy'n cael blwch SmokyPost yn y golygydd.
+6b0402|Rhannu awtomatig
+280dc2|Rhannu eitemau newydd yn awtomatig pan gânt eu cyhoeddi i:
+b3b6ce|heb gysylltu
+daf9e6|Dad-diciwch lwyfan i atal rhannu awtomatig iddo. Dad-diciwch bob un i droi rhannu awtomatig i ffwrdd. Gallwch ddal i rannu unrhyw eitem eich hun gyda “Rhannu nawr” yn y golygydd neu yn y rhestr cofnodion, a dad-dicio llwyfan ar gyfer un eitem yn y golygydd.
+be518a|Eitemau a grëwyd yn awtomatig
+766287|Rhannu hefyd eitemau a gyhoeddir gan ategion eraill, mewnforwyr, y REST API neu WP-CLI
+f5c261|Ymlaen yn ddiofyn. Rhennir eitemau a grëwyd gan god (er enghraifft awtoblog neu fewnforiwr ffrydiau) i'r llwyfannau uchod. Trowch hyn i ffwrdd os ydych am rannu dim ond yr hyn a gyhoeddwch yn y golygydd.
+1aaf15|Hepgor eitemau a fewnforiwyd sy'n hŷn na
+73cddd|awr
+29327b|Dileu eitemau
+295b79|Dileu'r cofnodion a rannwyd pan gaiff yr eitem ei dileu
+0d9342|I ffwrdd yn ddiofyn. Pan fyddwch yn symud eitem i'r sbwriel neu'n ei dileu, mae SmokyPost hefyd yn tynnu ei chofnodion o Facebook, LinkedIn, Bluesky, Mastodon, Threads a Tumblr. Nid yw Instagram yn caniatáu i apiau eraill ddileu cofnodion, felly rhaid dileu'r rheini yn ap Instagram. Nid yw adfer eitem o'r sbwriel yn dod â'r cofnodion cymdeithasol yn ôl.
+cb393c|Templed neges
+6c08da|Dalfannau:
+ffe7a1|Ychwanegir y ddolen gan bob llwyfan fel cerdyn rhagolwg; ar Instagram fe'i hychwanegir at ddiwedd y testun.
+caebe1|Troi tagiau'r cofnod yn hashnodau ar gyfer {hashtags}
+f784d5|Delwedd ddiofyn
+b89f80|Fe'i defnyddir pan nad oes gan eitem ddelwedd nodwedd na delwedd yn ei chynnwys. Mae angen delwedd ar Instagram bob amser.
+777ca2|Anfon e-bost ataf pan
+28c682|bydd rhannu'n methu
+ecb9b9|bydd eitem wedi'i rhannu
+8daff7|Cewch un e-bost fesul eitem. Rhoddir gwybod am fethiant ar ôl i SmokyPost roi cynnig arni sawl gwaith, a rhoddir gwybod am yr un broblem ar yr un llwyfan unwaith y dydd. Anfonir e-bost bob amser pan fydd cysylltiad wedi dod i ben.
+ec7339|Anfon e-byst at
+939f28|Gwahanwch sawl cyfeiriad â chomas. Gadewch yn wag i ddefnyddio cyfeiriad gweinyddwr y wefan hon (%s).
+c2239a|SMTP
+00c7c2|Anfon e-byst SmokyPost drwy gyfrif SMTP
+5efbcc|Defnyddiwch hyn pan nad yw e-byst o'ch gwefan yn cyrraedd. Dim ond e-byst SmokyPost sy'n defnyddio'r cyfrif hwn; mae e-byst eraill eich gwefan yn aros fel y maent. Nid oes angen ategyn SMTP ar wahân ar gyfer SmokyPost.
+bdd48f|Gweinydd SMTP
+60aaf4|Porth
+d7f261|Amgryptio
+413acc|TLS (porth 587 fel arfer)
+68b181|SSL (porth 465 fel arfer)
+151adf|Dim amgryptio
+f6039d|Enw defnyddiwr
+c6e6fb|Mae'r cyfrinair wedi'i osod yn wp-config.php.
+0b5899|Mae cyfrinair wedi'i gadw. Gadewch hwn yn wag i'w gadw.
+d7381f|Tynnu'r cyfrinair a gadwyd
+7b710d|Cedwir y cyfrinair wedi'i amgryptio ac ni chaiff ei ddangos eto. Ar gyfer Gmail ac Outlook defnyddiwch gyfrinair ap.
+491147|E-bost yr anfonwr
+7508f2|Mae'r rhan fwyaf o ddarparwyr yn derbyn dim ond cyfeiriad sy'n perthyn i'r cyfrif.
+c3a7ea|Enw'r anfonwr
+f5d604|Cadw newidiadau
+f970b9|Anfon e-bost prawf
+81f545|Mae'r e-bost prawf yn cadw'r gwerthoedd uchod yn gyntaf ac yna'n eu defnyddio.
+ef1486|Rhaniadau'r %d diwrnod diwethaf.
+447497|Dyddiad
+7d74f3|Eitem
+8eea62|Canlyniad
+902952|Dim wedi'i rannu eto.
+5da05b|Clirio'r hanes
+5ca182|Clirio'r hanes ar gyfer y dyddiadau a ddewiswch, neu'r cyfan? Mae'r hyn a rannwyd eisoes yn aros ar eich cyfrifon cymdeithasol. Ni fydd eitemau a gliriwyd yn ymddangos yn y rhestr hon mwyach.
+5da618|O
+e12167|Hyd at
+95b928|Gadewch y dyddiad yn wag i ddechrau gyda'r eitem gyntaf neu i orffen heddiw.
+17cddf|Clirio'r dyddiadau hyn
+808768|Clirio'r holl hanes
+03727a|Diwrnod
+7cbb88|Mis
+537c66|Blwyddyn
+0b6cbd|Cynllun
+a77d15|Allwedd trwydded
+6db829|Rhannwyd heddiw
+b362bb|%1$d o %2$d eitem
+494eb5|Y wefan hon
+efb548|Datgysylltu'r wefan hon
+4fdc17|Datgysylltu'r wefan hon o SmokyPost? Mae rhannu'n dod i ben nes i chi fewngofnodi eto.
+e54633|Ie, datgysylltu
+e2e646|Sut mae Pro yn gweithio
+377a68|Talwch yn ddiogel drwy Paddle.
+fbc905|Lawrlwythwch SmokyPost Pro gyda'r botwm isod.
+7f189b|Dewch yn ôl i'r dudalen hon. Bydd botwm “Lawrlwytho SmokyPost Pro” yn ymddangos, a byddwn yn anfon yr un ddolen atoch drwy e-bost.
+53f719|Gosodwch ef o dan Ategion > Ychwanegu > Llwytho Ategyn i Fyny a'i actifadu. Caiff eich trwydded ei hadnabod yn awtomatig; does dim allwedd i'w rhoi.
+eb475d|Ail ategyn sy'n gweithio gyda SmokyPost yw SmokyPost Pro: cadwch y ddau'n weithredol. Mae'n cymryd tua munud. Ad-daliad llawn o fewn 14 diwrnod i'ch taliad cyntaf.
+9fa65e|Mae eich taliad yn cymryd mwy o amser nag arfer i ymddangos yma. Ail-lwythwch y dudalen hon ymhen ychydig funudau. Os yw eich cynllun yn dal i fod yn Am ddim ar ôl awr, ysgrifennwch at info@smokypost.com.
+bec297|Derbyniwyd y taliad. Bydd eich cynllun yn weithredol cyn bo hir; mae'r dudalen hon yn gwirio eto ar ei phen ei hun.
+2c80f9|SmokyPost Pro
+b81f3c|Mae SmokyPost Pro %s wedi'i osod ac yn weithredol.
+d25d87|Mae ei osodiadau o dan SmokyPost > Pro, a'r calendr o dan SmokyPost > Calendr. Mae'n diweddaru ei hun.
+85e962|Mae SmokyPost Pro wedi'i osod ond nid yw'n weithredol. Actifadwch ef ar y dudalen Ategion.
+a3bd33|Agor Ategion
+386940|Lawrlwytho SmokyPost Pro
+500b65|Mae'r ddolen yn gweithio am awr. Gallwch ddod yn ôl yma a chael un newydd unrhyw bryd.
+e9f36d|Aeth rhywbeth o'i le. Rhowch gynnig arall arni.
+6956cc|Cynlluniau
+3faa64|Gwefannau
+a97de4|Eitemau'r dydd
+360114|Pris
+124864|%s y flwyddyn
+441f54|Cynllun cyfredol
+690969|Newid i'r cynllun hwn
+f68358|Uwchraddio
+5d6316|Caiff taliadau eu trin yn ddiogel gan Paddle. Mae'r prisiau mewn doleri'r UD, ac ychwanegir trethi wrth dalu lle maent yn berthnasol.
+be0482|Mae newid cynllun yn dod i rym ar unwaith. Byddwch yn gweld yr union swm ac yn ei gadarnhau cyn i ddim gael ei godi.
+97788c|Rheoli tanysgrifiad
+ff6ad9|Ciw a chalendr
+c92778|Ailrannu awtomatig
+5c5dba|Testun gwahanol ar gyfer pob llwyfan
+698b5d|Dolenni cysylltu i gleientiaid
+1a7066|Canslo ac ad-dalu
+b2c3ec|Mae ad-daliadau ar gael o fewn 14 diwrnod i'ch taliad cyntaf. Gallwch atal yr adnewyddu unrhyw bryd o Rheoli tanysgrifiad.
+b1c55c|Cwestiynau am daliad? Ysgrifennwch at info@smokypost.com.
+a0d458|Gallwch ganslo a chael ad-daliad llawn tan %s.
+361f28|Canslo a chael ad-daliad
+9b3448|Canslo eich tanysgrifiad a chael ad-daliad llawn? Dychwelir popeth a dalwyd i'r cerdyn y taloch ag ef. Ni thynnir dim am y diwrnodau a ddefnyddiwyd. Daw eich cynllun i ben ar unwaith ac mae'r wefan hon yn mynd yn ôl i Am ddim.
+1e81d7|Ie, canslo ac ad-dalu
+ee6085|Cychwynnol
+abd900|Pro
+75ec3e|Asiantaeth
+0222db|Newid i gynllun %s
+71d986|Codir %1$s arnoch heddiw ar y cerdyn y taloch ag ef (%2$s).
+a503a7|Codir %s arnoch heddiw ar y cerdyn y taloch ag ef.
+237ece|Mae eich adnewyddiad nesaf yn aros ar %s.
+cb540f|Ni chodir dim heddiw.
+1d46af|Caiff y gwahaniaeth pris ei gredydu yn eich adnewyddiad nesaf ar %s.
+937bcf|Caiff y gwahaniaeth pris ei gredydu yn eich adnewyddiad nesaf.
+bd4a14|Ydyn ni'n mynd ymlaen?
+cd1df7|Ie, codi %s
+6abb41|Ie, newid cynllun
+17129e|Am dalu â cherdyn arall? Agorwch Rheoli tanysgrifiad, diweddarwch eich dull talu, yna newidiwch gynllun eto.
+d4192d|yn gorffen gyda %s
+d4fbfe|%1$s yn gorffen gyda %2$s
+b24ce0|Am ddim
+9086fc|Mae rhannu wedi'i oedi nes i chi gadarnhau eich cyfeiriad e-bost.
+dbf504|Cadarnhewch eich cyfeiriad e-bost. Bydd rhannu'n cael ei oedi ymhen %d diwrnod os na wnewch.
+933999|Anfon y ddolen eto
+feb3a3|Enw defnyddiwr Bluesky
+65255b|Cyfrinair ap
+63d12d|Defnyddiwch gyfrinair ap, nid eich prif gyfrinair Bluesky. Dim ond apiau fel hwn all ei ddefnyddio a gallwch ei ddileu yn Bluesky unrhyw bryd.
+4adaf4|Sut mae cael cyfrinair ap?
+5c312e|Agorwch %s (neu Settings > Privacy and security > App passwords yn Bluesky).
+9a01be|Cliciwch "Add App Password" a'i enwi'n SmokyPost.
+61e507|Copïwch y cyfrinair y mae Bluesky yn ei ddangos a'i ludo yma.
+bd4bac|Eich gweinydd Mastodon
+9279eb|Cyfeiriad y gweinydd y mae eich cyfrif arno, er enghraifft mastodon.social, neu eich enw llawn fel @name@mastodon.social. Byddwch yn cymeradwyo SmokyPost ar y gweinydd hwnnw.
+f8b4c2|Wedi mewngofnodi. Nawr dewiswch y cyfrif y mae'r wefan hon yn rhannu iddo.
+5bb110|Cafodd y mewngofnodi ei ganslo.
+262cb9|Ni weithiodd y mewngofnodi. Rhowch gynnig arall arni.
+bcbbc8|Da gwybod:
+914602|Mae SmokyPost yn rhannu cofnodion newydd yn awtomatig pan gânt eu cyhoeddi, gan gynnwys cofnodion a grëwyd gan ategion eraill, mewnforwyr neu'r REST API. Gallwch droi rhannu awtomatig ymlaen neu i ffwrdd ar gyfer pob llwyfan ar ei gerdyn isod neu o dan Gosodiadau.
+78e981|Deall
+bae082|Agor gosodiadau
+8beb61|Mae SmokyPost bron yn barod.
+4f4267|Cysylltu'r wefan hon
+2835b7|Nid oes gennych ganiatâd i wneud hyn.
+811723|Rhowch gyfeiriad e-bost dilys.
+4b52c9|Rhowch eich cyfrinair.
+cacd72|Defnyddiwch gyfrinair ag o leiaf 8 nod.
+270228|Derbyniwch y Telerau Gwasanaeth a'r Polisi Preifatrwydd.
+c570e4|Mae eich cyfrif yn barod ac mae'r wefan hon wedi'i chysylltu. Anfonwyd e-bost atoch i gadarnhau eich cyfeiriad.
+e4912d|Wedi mewngofnodi. Mae'r wefan hon wedi'i chysylltu.
+a41cc2|Rhowch allwedd eich trwydded.
+1448bb|Actifadwyd y drwydded. Mae'r wefan hon wedi'i chysylltu.
+025e69|Os oes cyfrif ar gyfer y cyfeiriad hwn, rydym wedi anfon dolen i ailosod y cyfrinair.
+19d2aa|Mae'r wefan hon wedi'i datgysylltu o SmokyPost.
+ee3077|Dewiswch ddyddiadau dilys.
+12381e|Rhaid i'r dyddiad cyntaf fod cyn y dyddiad olaf.
+fd4f8f|Cliriwyd %d eitem o'r hanes.
+26d353|Doedd dim i'w glirio. Mae eitemau sy'n dal i gael eu hanfon yn aros yn y rhestr.
+b9a702|Anfonwyd y ddolen gadarnhau eto.
+12bb90|Wedi cysylltu. Nawr dewiswch y cyfrif y mae'r wefan hon yn rhannu iddo.
+c4effa|Mae'r newid cynllun hwnnw wedi dod i ben. Dewiswch y cynllun eto.
+5e77be|Mae eich cynllun yn cael ei newid. Gall gymryd munud i ymddangos yma.
+d8d639|Gofynnwyd am eich ad-daliad a chanslwyd eich tanysgrifiad. Mae Paddle yn dychwelyd yr arian i'r cerdyn y taloch ag ef; gall gymryd ychydig ddyddiau i ymddangos.
+82bf3a|Mae %1$s bellach wedi'i gysylltu â %2$s.
+9a7e58|Gosodiadau wedi'u cadw.
+1f2def|E-bost prawf SmokyPost
+2738c4|E-bost prawf gan SmokyPost yw hwn. Os gallwch ei ddarllen, mae e-byst SmokyPost yn eich cyrraedd.
+170c1a|Anfonwyd yr e-bost prawf at %s. Edrychwch yn eich mewnflwch a'ch ffolder sbam.
+15a320|Doedd dim modd anfon yr e-bost prawf: %s Gwiriwch y gweinydd, y porth a'r amgryptio.
+11d6a3|Doedd dim modd anfon yr e-bost prawf. Gwiriwch y gweinydd, y porth a'r amgryptio.
+5677c1|Mae rhannu awtomatig i %s ymlaen.
+fa4524|Mae rhannu awtomatig i %s i ffwrdd.
+0a2f60|Heb ei rannu
+498cc4|Rhannu gyda SmokyPost
+90929c|Rhoddwyd %d eitem yn y ciw i'w rhannu.
+81b7e8|Doedd dim modd rhannu %d eitem; gweler colofn SmokyPost.
+f75f84|Nid yw'r wefan hon wedi'i chysylltu â SmokyPost eto.
+10112f|Delwedd i'w rhannu
+e57b53|Wedi'i dewis i'w rhannu
+85eb5a|Dewis delwedd arall
+7cd243|Dewis delwedd
+f6b9f8|Defnyddio'r dewis awtomatig
+4c8d06|Delweddau yn yr eitem hon:
+4f63a3|Defnyddio'r ddelwedd hon
+e6fce5|Nid yw diweddaru'r eitem hon yn ei rhannu eto. Cliciwch “Rhannu nawr” i'w rhannu.
+52beb6|Delwedd nodwedd
+860133|Y ddelwedd gyntaf yn y cynnwys (does gan yr eitem hon ddim delwedd nodwedd)
+662aa1|Delwedd ddiofyn o osodiadau SmokyPost (does gan yr eitem hon ddim delwedd)
+c28cf8|Mae angen delwedd ar Instagram, ac nid oes gan yr eitem hon un. Ychwanegwch ddelwedd nodwedd neu ddelwedd yn y cynnwys, neu ni chaiff ei rhannu i Instagram.
+1b1025|Rhannu am (dewisol)
+d9c5f4|Fformat: %1$s, yn amser eich gwefan (%2$s). Gadewch yn wag i rannu ar unwaith.
+03f222|Nid yw hwn yn ddyddiad ac amser dilys. Defnyddiwch y fformat YYYY-MM-DD HH:MM, er enghraifft 2026-12-31 18:30.
+25f734|Amserlennu
+fe3b13|Canslo'r rhannu a amserlennwyd
+87b913|Dileu cofnodion a rannwyd
+b21c60|Ie, dileu
+165825|Cadwch yr eitem i roi'r newid ar waith.
+9fb721|Does gennych chi ddim hawl i rannu'r eitem hon.
+d0bfeb|Dim i'w rannu: dewiswch o leiaf un llwyfan wedi'i gysylltu.
+9b3811|Yn anfon… Gallwch adael y dudalen hon; mae'r rhannu'n parhau yn y cefndir.
+6a5c54|Wedi'i amserlennu ar gyfer %s. Gallwch adael y dudalen hon.
+97c806|Does dim wedi'i amserlennu ar gyfer yr eitem hon.
+4e96d7|Canslwyd y rhannu a amserlennwyd.
+2b0bb4|Dim i'w ganslo: fe'i hanfonwyd yn barod.
+c96e4d|Dewiswch o ble i ddileu'r cofnodion a rannwyd. Mae'r eitem ei hun yn aros ar eich gwefan.
+fe2165|Ni ellir dileu cofnodion ar %s o'r fan hon. Dilëwch nhw eich hun yn yr ap.
+0f2121|Does gennych chi ddim hawl i newid yr eitem hon.
+605da5|Does dim i'w ddileu ar gyfer yr eitem hon.
+46dc65|Yn dileu… Gallwch adael y dudalen hon; mae'n parhau yn y cefndir.
+a3787e|Wedi gorffen, ond methodd rhywbeth. Gweler isod.
+f59405|Wedi gorffen.
+eb4da2|Cysylltu %s eto
+97ec08|Mae'r cysylltiad â %1$s wedi dod i ben, felly ni ellir rhannu eitemau newydd yno. Cysylltwch eto: %2$s
+e6a17f|Doedd dim modd rhannu: %s
+4bde81|Doedd dim modd rhannu “%s” ym mhobman:
+f7ca6b|Rhannwyd: %s
+1c747d|Rhannwyd “%s”:
+89ae90|SmokyPost: cyrhaeddwyd y terfyn dyddiol
+8b9f2b|Cyrhaeddwyd terfyn dyddiol eich cynllun. Rhennir yr eitemau sy'n weddill ar ôl hanner nos.
+591804|Agor yr eitem: %s
+f4f486|Hanes: %s
+2396c6|Rydych yn cael yr e-bost hwn am fod hysbysiadau SmokyPost ymlaen ar gyfer %1$s. Newidiwch pwy sy'n eu cael, neu trowch nhw i ffwrdd, yma: %2$s
+50321d|Bob 5 munud (SmokyPost)
+67cfe6|Heb ei rannu i Instagram: mae angen delwedd ar Instagram, ac nid oes gan yr eitem hon un. Ychwanegwch ddelwedd nodwedd neu ddelwedd yn y cynnwys.
+398d9f|Heb ei rannu: angen delwedd
+e44fa2|Rhannwyd (dilëwch ef eich hun yn yr ap)
+a6156e|Rhannwyd
+d98139|Methwyd: %s
+d7c8c8|Methwyd
+a149e8|Canslwyd
+e3f04d|Yn tynnu…
+93f07b|Tynnwyd
+1c5338|Doedd dim modd tynnu: %s
+d581ce|Doedd dim modd tynnu
+6c7650|Yn aros: cyrhaeddwyd y terfyn dyddiol, yn rhannu ar ôl hanner nos
+ccef9c|Yn aros: cadarnhewch eich cyfeiriad e-bost
+a97547|Wedi'i amserlennu ar gyfer %s
+923d48|Yn rhoi cynnig arall arni cyn bo hir
+7b2f31|Yn y ciw
+bc1f89|Mae'r cysylltiad wedi dod i ben. Cysylltwch eto yn SmokyPost.
+a608e9|Does dim tudalen na chyfrif wedi'i ddewis ar gyfer y llwyfan hwn.
+347591|Nid yw'r wefan hon wedi'i chysylltu â SmokyPost mwyach.
+ecd22a|Nid yw eich cyfrif neu'ch trwydded SmokyPost yn weithredol.
+4b472d|Nid yw'r llwyfan hwn wedi'i gynnwys yn eich cynllun.
+852d39|Ni chaniataodd y llwyfan y cofnod. Gwiriwch eich bod yn dal yn weinyddwr y dudalen a chysylltwch eto.
+5e0173|Rhwystrodd y llwyfan y cofnod hwn.
+c939dc|Gwrthododd y llwyfan y cofnod hwn fel un dyblyg.
+b96b3f|Mae angen delwedd ar Instagram. Ychwanegwch ddelwedd nodwedd.
+191240|Ni allai'r llwyfan ddefnyddio'r ddelwedd. Rhowch gynnig ar ddelwedd JPEG neu PNG o leiaf 600 picsel o led.
+28b253|Doedd dim modd darllen y ddelwedd. Defnyddiwch ddelwedd JPEG, PNG neu WebP.
+08c673|Mae'r ddelwedd yn rhy fach. Defnyddiwch ddelwedd o leiaf 600 picsel o led.
+e99a00|Ni allai SmokyPost lawrlwytho'r ddelwedd o'ch gwefan.
+7f8957|Doedd dim modd paratoi'r ddelwedd.
+7fa12c|Nid oedd y llwyfan ar gael. Rhoddodd SmokyPost gynnig arni sawl gwaith.
+bd9611|Doedd dim modd cyrraedd y llwyfan. Rhoddodd SmokyPost gynnig arni sawl gwaith.
+582ab1|Ni dderbyniodd Instagram y ddelwedd mewn pryd.
+c19c4c|Gwrthododd y llwyfan y cofnod.
+8a0741|Nid yw'r cyfrif a gyhoeddodd y cofnod hwn wedi'i gysylltu mwyach. Dilëwch y cofnod ar y llwyfan eich hun.
+ad0394|Ni ellir dileu'r cofnod hwn yn awtomatig. Dilëwch ef ar y llwyfan eich hun.
+72082c|SmokyPost – Rhannu Cymdeithasol Awtomatig
+6b6724|Rhannwch gofnodion a thudalennau hen a newydd yn awtomatig i'ch cyfrifon cyfryngau cymdeithasol. Does dim angen cyfrifon datblygwr nac allweddi API.

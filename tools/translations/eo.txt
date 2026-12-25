@@ -1,0 +1,337 @@
+3b6e56|Konektu viajn paĝojn por kunhavigi ĉi tiun eron.
+c27b34|Malfermi SmokyPost
+bc871d|Ankoraŭ sendata. Kontrolu la langeton Historio post kelkaj minutoj.
+118c47|Ne eblis atingi SmokyPost. Bonvolu reprovi post kelkaj minutoj.
+b090f4|Kunhavigi nun al:
+d5c6d5|Kunhavigi ĉe publikigo al:
+b82400|rekonekto necesas
+016408|Propra mesaĝo (nedeviga)
+06651c|Lasu malplena por uzi vian ŝablonon.
+1d6da0|Kunhavigata al la markitaj platformoj, kiam vi publikigas.
+5b18fc|Aŭtomate kunhavigita, kiam ĝi estis publikigita.
+04b478|Kunhavigi nun
+f4f707|Agordoj
+e2f974|Aĉeti Pro
+4d01e8|Sendado…
+834915|Forigado…
+450ae4|Elektu almenaŭ unu platformon, de kiu forigi.
+34b1ef|Necesas pli nova versio de SmokyPost. Bonvolu ĝisdatigi la kromprogramon.
+ed49a3|Platformoj
+16d2b3|Historio
+a274f4|Sciigoj
+08bd40|Konto
+52a76a|Unue kreu senpagan konton aŭ ensalutu, poste aĉetu Pro en la langeto Konto.
+3b6c2b|Kondiĉoj de uzado
+fa2ead|Privateca politiko
+777353|Aŭtomate kunhavigu viajn afiŝojn kaj paĝojn al viaj kontoj en sociaj retoj. Kreu senpagan konton aŭ ensalutu por konekti ĉi tiun retejon.
+e05afd|Kiam vi konektas, ĉi tiu retejo sendas sian adreson, siajn versiojn de WordPress kaj PHP, lingvon kaj horzonon al la servo SmokyPost (www.smokypost.com). La enhavo de ĉiu ero, kiun vi kunhavigas, estas sendata, kiam ĝi estas kunhavigata.
+8ea211|Krei senpagan konton
+1e884e|Retpoŝto
+6c2c15|Pasvorto (almenaŭ 8 signoj)
+9ec73e|Mi akceptas la %1$s kaj la %2$s.
+5853d4|Krei konton kaj konekti
+3b2aee|Mi jam havas konton
+dc647e|Pasvorto
+ac6560|Ensaluti kaj konekti
+422172|Uzi permesilan ŝlosilon anstataŭe
+52f88a|Konekti per permesila ŝlosilo
+01a569|Ĉu vi forgesis vian pasvorton?
+733ae3|Sendi restarigan ligilon
+0efe04|Konektu ĉiun platformon kaj elektu la paĝon aŭ konton, al kiu ĉi tiu retejo kunhavigas.
+43b540|Ne inkluzivita en via plano.
+4e7193|Dumtempe nedisponebla. Bonvolu reprovi poste.
+b9ba1a|La konekto eksvalidiĝis. Rekonektu por daŭrigi la kunhavigon.
+cf0b67|Rekonekti
+f4ec5f|Ŝanĝi
+1063e3|Forigi
+7dcd97|Ne konektita.
+49ab28|Konekti
+2bf7da|Elekti el via Facebook-ensaluto
+6330d1|Afiŝas vian tekston kaj ligilon al unu el viaj Facebook-paĝoj. Vi ensalutas per Facebook.
+e33490|Bezonas profesian Instagram-konton ligitan al Facebook-paĝo. Vi ensalutas per Facebook.
+1abbcd|Afiŝas vian tekston kaj ligilon al unu el viaj firmaaj paĝoj en LinkedIn. Vi ensalutas per LinkedIn.
+328737|Afiŝas vian tekston, kradvortojn kaj ligilan karton kun la bildo al via Bluesky-konto. Vi konektas per via uzantnomo kaj aplikaĵa pasvorto.
+9d078b|Afiŝas vian tekston, kradvortojn kaj ligilon al via Mastodon-konto en iu ajn Mastodon-servilo. Vi aprobas SmokyPost en via propra servilo.
+b2d2d7|Afiŝas vian tekston kaj ligilan karton al via Threads-profilo. Vi ensalutas per Threads.
+5f2e71|Afiŝas vian tekston, etikedojn kaj ligilan karton kun la bildo al unu el viaj Tumblr-blogoj. Vi ensalutas per Tumblr.
+b4f827|Aŭtomata kunhavigo:
+521c36|Ŝaltita
+d15305|Malŝaltita
+8e61d9|Malŝalti
+d154a5|Ŝalti
+647bd1|Novaj eroj estas kunhavigataj ĉi tie, kiam ili estas publikigitaj.
+7f9833|Kunhavigata nur, kiam vi alklakas “Kunhavigi nun”.
+bb7926|Vi estas ensalutinta, sed ne eblis listigi viajn kontojn: %s
+f915a9|Reprovi
+ea4788|Nuligi
+0bfd8d|Unue konektu vian konton.
+f85f84|Unue ensalutu por vidi viajn paĝojn.
+f595ba|Neniu paĝo aŭ konto kun afiŝaj rajtoj estis trovita por ĉi tiu ensaluto.
+19c3d3|Kontrolu, ke via Instagram-konto estas profesia konto kaj ligita al unu el viaj Facebook-paĝoj.
+5e5f56|(per %s)
+f64a44|Uzi ĉi tiun konton
+6c803a|Ĉu mankas paĝo?
+09a44d|Ensaluti per alia konto
+04d144|Enhavtipoj
+725f6c|Nur ĉi tiuj tipoj estas aŭtomate kunhavigataj kaj ricevas la SmokyPost-skatolon en la redaktilo.
+6b0402|Aŭtomata kunhavigo
+280dc2|Aŭtomate kunhavigi novajn erojn ĉe publikigo al:
+b3b6ce|ne konektita
+daf9e6|Malmarku platformon por ĉesigi aŭtomatan kunhavigon al ĝi. Malmarku ĉiujn por malŝalti la aŭtomatan kunhavigon. Vi ankoraŭ povas mem kunhavigi iun ajn eron per “Kunhavigi nun” en la redaktilo aŭ en la listo de afiŝoj, kaj malmarki platformon por unuopa ero en la redaktilo.
+be518a|Aŭtomate kreitaj eroj
+766287|Ankaŭ kunhavigi erojn publikigitajn de aliaj kromprogramoj, importiloj, la REST API aŭ WP-CLI
+f5c261|Defaŭlte ŝaltita. Eroj kreitaj de kodo (ekzemple aŭtoblogo aŭ importilo de fluoj) estas kunhavigataj al la supraj platformoj. Malŝaltu ĉi tion, se vi volas kunhavigi nur tion, kion vi publikigas en la redaktilo.
+1aaf15|Preterlasi importitajn erojn pli malnovajn ol
+73cddd|horoj
+29327b|Forigo de eroj
+295b79|Forigi la kunhavigitajn afiŝojn, kiam la ero estas forigita
+0d9342|Defaŭlte malŝaltita. Kiam vi movas eron al la rubujo aŭ forigas ĝin, SmokyPost ankaŭ forigas ĝiajn afiŝojn de Facebook, LinkedIn, Bluesky, Mastodon, Threads kaj Tumblr. Instagram ne permesas al aliaj aplikaĵoj forigi afiŝojn, do tiuj devas esti forigitaj en la Instagram-aplikaĵo. Restarigo de ero el la rubujo ne revenigas la sociajn afiŝojn.
+cb393c|Mesaĝa ŝablono
+6c08da|Lokokupiloj:
+ffe7a1|La ligilo estas aldonata de ĉiu platformo kiel antaŭrigarda karto; en Instagram ĝi estas aldonata al la fino de la teksto.
+caebe1|Transformi afiŝajn etikedojn en kradvortojn por {hashtags}
+f784d5|Defaŭlta bildo
+b89f80|Uzata, kiam ero ne havas elstaran bildon nek bildon en sia enhavo. Instagram ĉiam bezonas bildon.
+777ca2|Sendu al mi retmesaĝon, kiam
+28c682|kunhavigo malsukcesas
+ecb9b9|ero estis kunhavigita
+8daff7|Vi ricevas unu retmesaĝon po ero. Malsukcesa kunhavigo estas raportata, post kiam SmokyPost provis plurfoje, kaj la sama problemo en la sama platformo estas raportata unufoje tage. Retmesaĝo pri eksvalidiĝinta konekto estas ĉiam sendata.
+ec7339|Sendi retmesaĝojn al
+939f28|Apartigu plurajn adresojn per komoj. Lasu malplena por uzi la adreson de la administranto de ĉi tiu retejo (%s).
+c2239a|SMTP
+00c7c2|Sendi retmesaĝojn de SmokyPost per SMTP-konto
+5efbcc|Uzu ĉi tion, kiam retmesaĝoj de via retejo ne alvenas. Nur la retmesaĝoj de SmokyPost uzas ĉi tiun konton, aliaj retmesaĝoj de via retejo restas senŝanĝaj. Vi ne bezonas apartan SMTP-kromprogramon por SmokyPost.
+bdd48f|SMTP-servilo
+60aaf4|Pordo
+d7f261|Ĉifrado
+413acc|TLS (kutime pordo 587)
+68b181|SSL (kutime pordo 465)
+151adf|Sen ĉifrado
+f6039d|Uzantnomo
+c6e6fb|La pasvorto estas difinita en wp-config.php.
+0b5899|Pasvorto estas konservita. Lasu ĉi tion malplena por reteni ĝin.
+d7381f|Forigi la konservitan pasvorton
+7b710d|La pasvorto estas konservata ĉifrita kaj neniam plu montrata. Por Gmail kaj Outlook uzu aplikaĵan pasvorton.
+491147|Retadreso de la sendanto
+7508f2|La plej multaj provizantoj akceptas nur adreson, kiu apartenas al la konto.
+c3a7ea|Nomo de la sendanto
+f5d604|Konservi ŝanĝojn
+f970b9|Sendi testan retmesaĝon
+81f545|La testa retmesaĝo unue konservas la suprajn valorojn kaj poste uzas ilin.
+ef1486|Kunhavigoj de la lasta %d tago. ¦ Kunhavigoj de la lastaj %d tagoj.
+447497|Dato
+7d74f3|Ero
+8eea62|Rezulto
+902952|Ankoraŭ nenio kunhavigita.
+5da05b|Viŝi historion
+5ca182|Ĉu viŝi la historion por la elektitaj datoj aŭ la tutan? Kio jam estis kunhavigita, restas en viaj sociaj kontoj. Viŝitaj eroj ne plu aperas en ĉi tiu listo.
+5da618|De
+e12167|Ĝis
+95b928|Lasu la daton malplena por komenci ĉe la unua ero aŭ fini hodiaŭ.
+17cddf|Viŝi ĉi tiujn datojn
+808768|Viŝi la tutan historion
+03727a|Tago
+7cbb88|Monato
+537c66|Jaro
+0b6cbd|Plano
+a77d15|Permesila ŝlosilo
+6db829|Kunhavigita hodiaŭ
+b362bb|%1$d el %2$d eroj
+494eb5|Ĉi tiu retejo
+efb548|Malkonekti ĉi tiun retejon
+4fdc17|Ĉu malkonekti ĉi tiun retejon de SmokyPost? La kunhavigo ĉesas, ĝis vi denove ensalutas.
+e54633|Jes, malkonekti
+e2e646|Kiel funkcias Pro
+377a68|Pagu sekure per Paddle.
+fbc905|Elŝutu SmokyPost Pro per la suba butono.
+7f189b|Revenu al ĉi tiu paĝo. Aperas butono “Elŝuti SmokyPost Pro”, kaj ni sendas al vi la saman ligilon retpoŝte.
+53f719|Instalu ĝin sub Kromprogramoj > Aldoni novan > Alŝuti kromprogramon kaj aktivigu ĝin. Via permesilo estas rekonata aŭtomate; vi ne bezonas enigi ŝlosilon.
+eb475d|SmokyPost Pro estas dua kromprogramo, kiu funkcias kune kun SmokyPost: tenu ambaŭ aktivaj. Tio daŭras ĉirkaŭ minuton. Plena repago ene de 14 tagoj post via unua pago.
+9fa65e|Via pago bezonas pli da tempo ol kutime por aperi ĉi tie. Reŝargu ĉi tiun paĝon post kelkaj minutoj. Se via plano post unu horo ankoraŭ estas Senpaga, skribu al info@smokypost.com.
+bec297|Pago ricevita. Via plano estos aktiva post momento; ĉi tiu paĝo mem kontrolas denove.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s estas instalita kaj aktiva.
+d25d87|Ĝiaj agordoj estas sub SmokyPost > Pro, la kalendaro sub SmokyPost > Kalendaro. Ĝi mem ĝisdatiĝas.
+85e962|SmokyPost Pro estas instalita, sed ne aktiva. Aktivigu ĝin en la paĝo Kromprogramoj.
+a3bd33|Malfermi Kromprogramojn
+386940|Elŝuti SmokyPost Pro
+500b65|La ligilo funkcias dum unu horo. Vi povas reveni ĉi tien kaj ricevi novan iam ajn.
+e9f36d|Io misfunkciis. Bonvolu reprovi.
+6956cc|Planoj
+3faa64|Retejoj
+a97de4|Eroj tage
+360114|Prezo
+124864|%s jare
+441f54|Aktuala plano
+690969|Ŝanĝi al ĉi tiu plano
+f68358|Altgradigi
+5d6316|Pagoj estas sekure traktataj de Paddle. Prezoj estas en usonaj dolaroj; impostoj estas aldonataj ĉe la pago, kie ili validas.
+be0482|Ŝanĝo de plano validas tuj. Vi vidos la ĝustan sumon kaj konfirmos ĝin, antaŭ ol io ajn estos debetita.
+97788c|Mastrumi abonon
+ff6ad9|Atendovico kaj kalendaro
+c92778|Aŭtomata rekunhavigo
+5c5dba|Malsama teksto por ĉiu platformo
+698b5d|Konektaj ligiloj por klientoj
+1a7066|Nuligi kaj repagi
+b2c3ec|Repagoj eblas ene de 14 tagoj post via unua pago. Vi povas ĉesigi la renovigon iam ajn per Mastrumi abonon.
+b1c55c|Demandoj pri pago? Skribu al info@smokypost.com.
+a0d458|Vi povas nuligi kaj ricevi plenan repagon ĝis %s.
+361f28|Nuligi kaj ricevi repagon
+9b3448|Ĉu nuligi vian abonon kaj ricevi plenan repagon? Ĉio, kion vi pagis, estas resendata al la karto, per kiu vi pagis. Nenio estas subtrahata por la uzitaj tagoj. Via plano finiĝas tuj kaj ĉi tiu retejo revenas al Senpaga.
+1e81d7|Jes, nuligi kaj repagi
+ee6085|Komenca
+abd900|Pro
+75ec3e|Agentejo
+0222db|Ŝanĝi al la plano %s
+71d986|%1$s estos debetita hodiaŭ de la karto, per kiu vi pagis (%2$s).
+a503a7|%s estos debetita hodiaŭ de la karto, per kiu vi pagis.
+237ece|Via sekva renovigo restas je %s.
+cb540f|Nenio estas debetita hodiaŭ.
+1d46af|La prezdiferenco estas kreditata ĉe via sekva renovigo je %s.
+937bcf|La prezdiferenco estas kreditata ĉe via sekva renovigo.
+bd4a14|Ĉu ni daŭrigu?
+cd1df7|Jes, debeti %s
+6abb41|Jes, ŝanĝi planon
+17129e|Ĉu vi volas pagi per alia karto? Malfermu Mastrumi abonon, ĝisdatigu vian pagmanieron, poste denove ŝanĝu planon.
+d4192d|finiĝanta per %s
+d4fbfe|%1$s finiĝanta per %2$s
+b24ce0|Senpaga
+9086fc|La kunhavigo estas paŭzigita, ĝis vi konfirmas vian retadreson.
+dbf504|Bonvolu konfirmi vian retadreson. Alie la kunhavigo paŭzos post %d tago. ¦ Bonvolu konfirmi vian retadreson. Alie la kunhavigo paŭzos post %d tagoj.
+933999|Resendi la ligilon
+feb3a3|Bluesky-uzantnomo
+65255b|Aplikaĵa pasvorto
+63d12d|Uzu aplikaĵan pasvorton, ne vian ĉefan Bluesky-pasvorton. Ĝi povas esti uzata nur de aplikaĵoj kiel ĉi tiu, kaj vi povas forigi ĝin en Bluesky iam ajn.
+4adaf4|Kiel mi ricevas aplikaĵan pasvorton?
+5c312e|Malfermu %s (aŭ Settings > Privacy and security > App passwords en Bluesky).
+9a01be|Alklaku "Add App Password" kaj nomu ĝin SmokyPost.
+61e507|Kopiu la pasvorton, kiun Bluesky montras, kaj algluu ĝin ĉi tien.
+bd4bac|Via Mastodon-servilo
+9279eb|La adreso de la servilo, en kiu estas via konto, ekzemple mastodon.social, aŭ via plena nomo kiel @name@mastodon.social. Vi aprobos SmokyPost en tiu servilo.
+f8b4c2|Ensalutinta. Nun elektu la konton, al kiu ĉi tiu retejo kunhavigas.
+5bb110|La ensaluto estis nuligita.
+262cb9|La ensaluto ne funkciis. Bonvolu reprovi.
+bcbbc8|Bone scii:
+914602|SmokyPost aŭtomate kunhavigas novajn afiŝojn, kiam ili estas publikigitaj, ankaŭ afiŝojn kreitajn de aliaj kromprogramoj, importiloj aŭ la REST API. Vi povas ŝalti aŭ malŝalti la aŭtomatan kunhavigon por ĉiu platformo sur ĝia karto malsupre aŭ sub Agordoj.
+78e981|Mi komprenas
+bae082|Malfermi agordojn
+8beb61|SmokyPost estas preskaŭ preta.
+4f4267|Konekti ĉi tiun retejon
+2835b7|Vi ne rajtas fari tion.
+811723|Bonvolu enigi validan retadreson.
+4b52c9|Bonvolu enigi vian pasvorton.
+cacd72|Bonvolu uzi pasvorton kun almenaŭ 8 signoj.
+270228|Bonvolu akcepti la Kondiĉojn de uzado kaj la Privatecan politikon.
+c570e4|Via konto estas preta kaj ĉi tiu retejo estas konektita. Ni sendis al vi retmesaĝon por konfirmi vian adreson.
+e4912d|Ensalutinta. Ĉi tiu retejo estas konektita.
+a41cc2|Enigu vian permesilan ŝlosilon.
+1448bb|Permesilo aktivigita. Ĉi tiu retejo estas konektita.
+025e69|Se ekzistas konto por ĉi tiu adreso, ni sendis ligilon por restarigi la pasvorton.
+19d2aa|Ĉi tiu retejo estas malkonektita de SmokyPost.
+ee3077|Bonvolu elekti validajn datojn.
+12381e|La unua dato devas esti antaŭ la lasta dato.
+fd4f8f|%d ero viŝita el la historio. ¦ %d eroj viŝitaj el la historio.
+26d353|Estis nenio por viŝi. Eroj, kiuj ankoraŭ estas sendataj, restas en la listo.
+b9a702|Ni denove sendis la konfirman ligilon.
+12bb90|Konektita. Nun elektu la konton, al kiu ĉi tiu retejo kunhavigas.
+c4effa|Tiu planŝanĝo eksvalidiĝis. Bonvolu denove elekti la planon.
+5e77be|Via plano estas ŝanĝata. Povas daŭri minuton, ĝis tio aperas ĉi tie.
+d8d639|Via repago estis petita kaj via abono estas nuligita. Paddle resendas la monon al la karto, per kiu vi pagis; povas daŭri kelkajn tagojn, ĝis ĝi aperas.
+82bf3a|%1$s nun estas konektita al %2$s.
+9a7e58|Agordoj konservitaj.
+1f2def|Testa retmesaĝo de SmokyPost
+2738c4|Ĉi tio estas testa retmesaĝo de SmokyPost. Se vi povas legi ĝin, retmesaĝoj de SmokyPost atingas vin.
+170c1a|La testa retmesaĝo estis sendita al %s. Kontrolu vian enirkeston kaj spamdosierujon.
+15a320|Ne eblis sendi la testan retmesaĝon: %s Kontrolu la servilon, pordon kaj ĉifradon.
+11d6a3|Ne eblis sendi la testan retmesaĝon. Kontrolu la servilon, pordon kaj ĉifradon.
+5677c1|Aŭtomata kunhavigo al %s estas ŝaltita.
+fa4524|Aŭtomata kunhavigo al %s estas malŝaltita.
+0a2f60|Ne kunhavigita
+498cc4|Kunhavigi per SmokyPost
+90929c|%d ero envicigita por kunhavigo. ¦ %d eroj envicigitaj por kunhavigo.
+81b7e8|%d ero ne povis esti kunhavigita; vidu la SmokyPost-kolumnon. ¦ %d eroj ne povis esti kunhavigitaj; vidu la SmokyPost-kolumnon.
+f75f84|Ĉi tiu retejo ankoraŭ ne estas konektita al SmokyPost.
+10112f|Bildo por kunhavigi
+e57b53|Elektita por kunhavigo
+85eb5a|Elekti alian bildon
+7cd243|Elekti bildon
+f6b9f8|Uzi la aŭtomatan elekton
+4c8d06|Bildoj en ĉi tiu ero:
+4f63a3|Uzi ĉi tiun bildon
+e6fce5|Ĝisdatigo de ĉi tiu ero ne kunhavigas ĝin denove. Alklaku “Kunhavigi nun” por kunhavigi ĝin.
+52beb6|Elstara bildo
+860133|Unua bildo en la enhavo (ĉi tiu ero ne havas elstaran bildon)
+662aa1|Defaŭlta bildo el la agordoj de SmokyPost (ĉi tiu ero ne havas bildon)
+c28cf8|Instagram bezonas bildon, kaj ĉi tiu ero havas neniun. Aldonu elstaran bildon aŭ bildon en la enhavo, alie ĝi ne estos kunhavigita al Instagram.
+1b1025|Kunhavigi je (nedevige)
+d9c5f4|Formato: %1$s, laŭ via reteja tempo (%2$s). Lasu malplena por tuj kunhavigi.
+03f222|Ĉi tio ne estas valida dato kaj horo. Uzu la formaton YYYY-MM-DD HH:MM, ekzemple 2026-12-31 18:30.
+25f734|Plani
+fe3b13|Nuligi la planitan kunhavigon
+87b913|Forigi kunhavigitajn afiŝojn
+b21c60|Jes, forigi
+165825|Konservu la eron por apliki la ŝanĝon.
+9fb721|Vi ne rajtas kunhavigi ĉi tiun eron.
+d0bfeb|Nenio por kunhavigi: elektu almenaŭ unu konektitan platformon.
+9b3811|Sendado… Vi povas forlasi ĉi tiun paĝon, la kunhavigo daŭras en la fono.
+6a5c54|Planita por %s. Vi povas forlasi ĉi tiun paĝon.
+97c806|Nenio estas planita por ĉi tiu ero.
+4e96d7|La planita kunhavigo estas nuligita.
+2b0bb4|Nenio por nuligi: ĝi jam estis sendita.
+c96e4d|Elektu, de kie forigi la kunhavigitajn afiŝojn. La ero mem restas en via retejo.
+fe2165|Afiŝoj en %s ne povas esti forigitaj de ĉi tie. Forigu ilin mem en la aplikaĵo.
+0f2121|Vi ne rajtas ŝanĝi ĉi tiun eron.
+605da5|Estas nenio por forigi por ĉi tiu ero.
+46dc65|Forigado… Vi povas forlasi ĉi tiun paĝon, ĝi daŭras en la fono.
+a3787e|Finita, sed io malsukcesis. Vidu malsupre.
+f59405|Farite.
+eb4da2|Rekonekti %s
+97ec08|La konekto al %1$s eksvalidiĝis, do novaj eroj ne povas esti kunhavigitaj tie. Rekonektu ĝin: %2$s
+e6a17f|Ne eblis kunhavigi: %s
+4bde81|“%s” ne povis esti kunhavigita ĉie:
+f7ca6b|Kunhavigita: %s
+1c747d|“%s” estis kunhavigita:
+89ae90|SmokyPost: taga limo atingita
+8b9f2b|La taga limo de via plano estas atingita. La ceteraj eroj estos kunhavigitaj post noktomezo.
+591804|Malfermi la eron: %s
+f4f486|Historio: %s
+2396c6|Vi ricevas ĉi tiun retmesaĝon, ĉar sciigoj de SmokyPost estas ŝaltitaj por %1$s. Ŝanĝu, kiu ricevas ilin, aŭ malŝaltu ilin, ĉi tie: %2$s
+50321d|Ĉiujn 5 minutojn (SmokyPost)
+67cfe6|Ne kunhavigita al Instagram: Instagram bezonas bildon, kaj ĉi tiu ero havas neniun. Aldonu elstaran bildon aŭ bildon en la enhavo.
+398d9f|Ne kunhavigita: bezonas bildon
+e44fa2|Kunhavigita (forigu ĝin mem en la aplikaĵo)
+a6156e|Kunhavigita
+d98139|Malsukcesis: %s
+d7c8c8|Malsukcesis
+a149e8|Nuligita
+e3f04d|Forigado…
+93f07b|Forigita
+1c5338|Ne eblis forigi: %s
+d581ce|Ne eblis forigi
+6c7650|Atendas: taga limo atingita, kunhavigos post noktomezo
+ccef9c|Atendas: bonvolu konfirmi vian retadreson
+a97547|Planita por %s
+923d48|Baldaŭ reprovos
+7b2f31|En la vico
+bc1f89|La konekto eksvalidiĝis. Rekonektu en SmokyPost.
+a608e9|Neniu paĝo aŭ konto estas elektita por ĉi tiu platformo.
+347591|Ĉi tiu retejo ne plu estas konektita al SmokyPost.
+ecd22a|Via konto aŭ permesilo de SmokyPost ne estas aktiva.
+4b472d|Ĉi tiu platformo ne estas inkluzivita en via plano.
+852d39|La platformo ne permesis la afiŝon. Kontrolu, ke vi ankoraŭ estas administranto de la paĝo, kaj rekonektu.
+5e0173|La platformo blokis ĉi tiun afiŝon.
+c939dc|La platformo malakceptis ĉi tiun afiŝon kiel duplikaton.
+b96b3f|Instagram bezonas bildon. Aldonu elstaran bildon.
+191240|La platformo ne povis uzi la bildon. Provu JPEG- aŭ PNG-bildon almenaŭ 600 bilderojn larĝan.
+28b253|Ne eblis legi la bildon. Uzu JPEG-, PNG- aŭ WebP-bildon.
+08c673|La bildo estas tro malgranda. Uzu bildon almenaŭ 600 bilderojn larĝan.
+e99a00|SmokyPost ne povis elŝuti la bildon de via retejo.
+7f8957|Ne eblis prepari la bildon.
+7fa12c|La platformo ne estis disponebla. SmokyPost provis plurfoje.
+bd9611|Ne eblis atingi la platformon. SmokyPost provis plurfoje.
+582ab1|Instagram ne akceptis la bildon ĝustatempe.
+c19c4c|La platformo malakceptis la afiŝon.
+8a0741|La konto, kiu publikigis ĉi tiun afiŝon, ne plu estas konektita. Forigu la afiŝon mem en la platformo.
+ad0394|Ĉi tiu afiŝo ne povas esti aŭtomate forigita. Forigu ĝin mem en la platformo.
+72082c|SmokyPost – Aŭtomata socia kunhavigo
+6b6724|Aŭtomate kunhavigu novajn kaj malnovajn afiŝojn kaj paĝojn al viaj kontoj en sociaj retoj. Neniuj programistaj kontoj aŭ API-ŝlosiloj necesas.

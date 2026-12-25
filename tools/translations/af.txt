@@ -1,0 +1,337 @@
+3b6e56|Koppel jou bladsye om hierdie item te deel.
+c27b34|Open SmokyPost
+bc871d|Stuur nog. Kyk oor ’n paar minute in die Geskiedenis-oortjie.
+118c47|SmokyPost kon nie bereik word nie. Probeer asseblief oor ’n paar minute weer.
+b090f4|Deel nou op:
+d5c6d5|Deel by publikasie op:
+b82400|moet weer gekoppel word
+016408|Pasgemaakte boodskap (opsioneel)
+06651c|Laat leeg om jou sjabloon te gebruik.
+1d6da0|Word by publikasie op die gemerkte platforms gedeel.
+5b18fc|Is outomaties gedeel toe dit gepubliseer is.
+04b478|Deel nou
+f4f707|Instellings
+e2f974|Koop Pro
+4d01e8|Besig om te stuur…
+834915|Skrap tans…
+450ae4|Kies minstens een platform om van te skrap.
+34b1ef|’n Nuwer weergawe van SmokyPost word vereis. Dateer asseblief die inprop op.
+ed49a3|Platforms
+16d2b3|Geskiedenis
+a274f4|Kennisgewings
+08bd40|Rekening
+52a76a|Skep eers ’n gratis rekening of meld aan, en koop dan Pro op die Rekening-oortjie.
+3b6c2b|Diensvoorwaardes
+fa2ead|Privaatheidsbeleid
+777353|Deel jou plasings en bladsye outomaties op jou sosiale media-rekeninge. Skep ’n gratis rekening of meld aan om hierdie werf te koppel.
+e05afd|Wanneer jy koppel, stuur hierdie werf sy adres, WordPress- en PHP-weergawe, taal en tydsone na die SmokyPost-diens (www.smokypost.com). Die inhoud van elke item wat jy deel, word gestuur wanneer dit gedeel word.
+8ea211|Skep ’n gratis rekening
+1e884e|E-pos
+6c2c15|Wagwoord (minstens 8 karakters)
+9ec73e|Ek aanvaar die %1$s en die %2$s.
+5853d4|Skep rekening en koppel
+3b2aee|Ek het reeds ’n rekening
+dc647e|Wagwoord
+ac6560|Meld aan en koppel
+422172|Gebruik eerder ’n lisensiesleutel
+52f88a|Koppel met lisensiesleutel
+01a569|Wagwoord vergeet?
+733ae3|Stuur skakel vir herstel
+0efe04|Koppel elke platform en kies die bladsy of rekening waarop hierdie werf deel.
+43b540|Nie by jou plan ingesluit nie.
+4e7193|Tydelik onbeskikbaar. Probeer asseblief later weer.
+b9ba1a|Die koppeling het verval. Koppel weer om aan te hou deel.
+cf0b67|Koppel weer
+f4ec5f|Verander
+1063e3|Verwyder
+7dcd97|Nie gekoppel nie.
+49ab28|Koppel
+2bf7da|Kies uit jou Facebook-aanmelding
+6330d1|Plaas jou teks en ’n skakel op een van jou Facebook-bladsye. Jy meld met Facebook aan.
+e33490|Vereis ’n professionele Instagram-rekening wat aan ’n Facebook-bladsy gekoppel is. Jy meld met Facebook aan.
+1abbcd|Plaas jou teks en ’n skakel op een van jou LinkedIn-maatskappybladsye. Jy meld met LinkedIn aan.
+328737|Plaas jou teks, hutsmerke en ’n skakelkaart met die prent op jou Bluesky-rekening. Jy koppel met jou gebruikersnaam en ’n toepassingswagwoord.
+9d078b|Plaas jou teks, hutsmerke en ’n skakel op jou Mastodon-rekening op enige Mastodon-bediener. Jy keur SmokyPost op jou eie bediener goed.
+b2d2d7|Plaas jou teks en ’n skakelkaart op jou Threads-profiel. Jy meld met Threads aan.
+5f2e71|Plaas jou teks, etikette en ’n skakelkaart met die prent op een van jou Tumblr-blogs. Jy meld met Tumblr aan.
+b4f827|Outomatiese deling:
+521c36|Aan
+d15305|Af
+8e61d9|Skakel af
+d154a5|Skakel aan
+647bd1|Nuwe items word hier gedeel wanneer hulle gepubliseer word.
+7f9833|Word net gedeel wanneer jy “Deel nou” klik.
+bb7926|Jy is aangemeld, maar jou rekeninge kon nie gelys word nie: %s
+f915a9|Probeer weer
+ea4788|Kanselleer
+0bfd8d|Koppel eers jou rekening.
+f85f84|Meld eers aan om jou bladsye te sien.
+f595ba|Geen bladsy of rekening met plaasregte is vir hierdie aanmelding gevind nie.
+19c3d3|Maak seker dat jou Instagram-rekening ’n professionele rekening is en aan een van jou Facebook-bladsye gekoppel is.
+5e5f56|(via %s)
+f64a44|Gebruik hierdie rekening
+6c803a|Kort ’n bladsy?
+09a44d|Meld met ’n ander rekening aan
+04d144|Inhoudtipes
+725f6c|Net hierdie tipes word outomaties gedeel en kry die SmokyPost-kassie in die redigeerder.
+6b0402|Outomatiese deling
+280dc2|Deel nuwe items by publikasie outomaties op:
+b3b6ce|nie gekoppel nie
+daf9e6|Haal die merkie by ’n platform af om outomatiese deling daarop te stop. Haal almal af om outomatiese deling af te skakel. Jy kan steeds enige item self met “Deel nou” in die redigeerder of die plasingslys deel, en ’n platform vir ’n enkele item in die redigeerder uitskakel.
+be518a|Items wat outomaties geskep is
+766287|Deel ook items wat deur ander inproppe, invoerders, die REST API of WP-CLI gepubliseer word
+f5c261|By verstek aan. Items wat deur kode geskep word (byvoorbeeld ’n outoblog of ’n voerinvoerder), word op die platforms hierbo gedeel. Skakel dit af as jy net wil deel wat jy in die redigeerder publiseer.
+1aaf15|Slaan ingevoerde items oor wat ouer is as
+73cddd|uur
+29327b|Items skrap
+295b79|Skrap die gedeelde plasings wanneer die item geskrap word
+0d9342|By verstek af. Wanneer jy ’n item na die asblik skuif of skrap, verwyder SmokyPost ook sy plasings van Facebook, LinkedIn, Bluesky, Mastodon, Threads en Tumblr. Instagram laat nie ander toepassings toe om plasings te skrap nie; dié moet in die Instagram-toepassing geskrap word. As jy ’n item uit die asblik herstel, kom die sosiale plasings nie terug nie.
+cb393c|Boodskapsjabloon
+6c08da|Plekhouers:
+ffe7a1|Elke platform voeg die skakel as ’n voorskoukaart by; op Instagram word dit aan die einde van die teks bygevoeg.
+caebe1|Verander plasingetikette in hutsmerke vir {hashtags}
+f784d5|Verstekprent
+b89f80|Word gebruik wanneer ’n item geen uitstaande prent en geen prent in sy inhoud het nie. Instagram het altyd ’n prent nodig.
+777ca2|Stuur vir my ’n e-pos wanneer
+28c682|’n deling misluk
+ecb9b9|’n item gedeel is
+8daff7|Jy kry een e-pos per item. ’n Mislukte deling word aangemeld nadat SmokyPost dit verskeie kere probeer het, en dieselfde probleem op dieselfde platform word een keer per dag aangemeld. ’n E-pos dat ’n koppeling verval het, word altyd gestuur.
+ec7339|Stuur e-posse na
+939f28|Skei verskeie adresse met kommas. Laat leeg om die administrateuradres van hierdie werf (%s) te gebruik.
+c2239a|SMTP
+00c7c2|Stuur SmokyPost-e-posse deur ’n SMTP-rekening
+5efbcc|Gebruik dit wanneer e-posse van jou werf nie aankom nie. Net die e-posse van SmokyPost gebruik hierdie rekening; ander e-posse van jou werf bly soos hulle is. Jy het nie ’n aparte SMTP-inprop vir SmokyPost nodig nie.
+bdd48f|SMTP-bediener
+60aaf4|Poort
+d7f261|Enkripsie
+413acc|TLS (gewoonlik poort 587)
+68b181|SSL (gewoonlik poort 465)
+151adf|Geen enkripsie nie
+f6039d|Gebruikersnaam
+c6e6fb|Die wagwoord is in wp-config.php gestel.
+0b5899|’n Wagwoord is gestoor. Laat dit leeg om dit te behou.
+d7381f|Verwyder die gestoorde wagwoord
+7b710d|Die wagwoord word geënkripteer gestoor en nooit weer gewys nie. Gebruik ’n toepassingswagwoord vir Gmail en Outlook.
+491147|Afsender-e-pos
+7508f2|Die meeste verskaffers aanvaar net ’n adres wat aan die rekening behoort.
+c3a7ea|Afsendernaam
+f5d604|Stoor veranderinge
+f970b9|Stuur ’n toets-e-pos
+81f545|Die toets-e-pos stoor eers die waardes hierbo en gebruik dit dan.
+ef1486|Delings van die laaste %d dag. ¦ Delings van die laaste %d dae.
+447497|Datum
+7d74f3|Item
+8eea62|Resultaat
+902952|Nog niks gedeel nie.
+5da05b|Vee geskiedenis uit
+5ca182|Vee die geskiedenis uit vir die datums wat jy kies, of alles? Wat reeds gedeel is, bly op jou sosiale rekeninge. Uitgeveede items verskyn nie meer in hierdie lys nie.
+5da618|Van
+e12167|Tot
+95b928|Laat die datum leeg om by die eerste item te begin of vandag te eindig.
+17cddf|Vee hierdie datums uit
+808768|Vee alle geskiedenis uit
+03727a|Dag
+7cbb88|Maand
+537c66|Jaar
+0b6cbd|Plan
+a77d15|Lisensiesleutel
+6db829|Vandag gedeel
+b362bb|%1$d van %2$d items
+494eb5|Hierdie werf
+efb548|Ontkoppel hierdie werf
+4fdc17|Ontkoppel hierdie werf van SmokyPost? Deling stop totdat jy weer aanmeld.
+e54633|Ja, ontkoppel
+e2e646|Hoe Pro werk
+377a68|Betaal veilig deur Paddle.
+fbc905|Laai SmokyPost Pro met die knoppie hieronder af.
+7f189b|Kom terug na hierdie bladsy. ’n Knoppie “Laai SmokyPost Pro af” verskyn, en ons e-pos dieselfde skakel vir jou.
+53f719|Installeer dit onder Inproppe > Voeg nuwe by > Laai inprop op en aktiveer dit. Jou lisensie word outomaties herken; daar is geen sleutel om in te voer nie.
+eb475d|SmokyPost Pro is ’n tweede inprop wat saam met SmokyPost werk: hou albei aktief. Dit neem ongeveer ’n minuut. Volle terugbetaling binne 14 dae ná jou eerste betaling.
+9fa65e|Dit neem langer as gewoonlik voordat jou betaling hier verskyn. Herlaai hierdie bladsy oor ’n paar minute. As jou plan ná ’n uur nog Gratis is, skryf aan info@smokypost.com.
+bec297|Betaling ontvang. Jou plan sal binnekort aktief wees; hierdie bladsy kontroleer self weer.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s is geïnstalleer en aktief.
+d25d87|Sy instellings is onder SmokyPost > Pro, die kalender onder SmokyPost > Kalender. Dit dateer homself op.
+85e962|SmokyPost Pro is geïnstalleer maar nie aktief nie. Aktiveer dit op die Inproppe-bladsy.
+a3bd33|Open Inproppe
+386940|Laai SmokyPost Pro af
+500b65|Die skakel werk ’n uur lank. Jy kan enige tyd hierheen terugkom en ’n nuwe een kry.
+e9f36d|Iets het verkeerd geloop. Probeer asseblief weer.
+6956cc|Planne
+3faa64|Werwe
+a97de4|Items per dag
+360114|Prys
+124864|%s per jaar
+441f54|Huidige plan
+690969|Skakel oor na hierdie plan
+f68358|Gradeer op
+5d6316|Betalings word veilig deur Paddle hanteer. Pryse is in Amerikaanse dollar; belasting word by betaling bygevoeg waar dit geld.
+be0482|’n Planverandering geld dadelik. Jy sien die presiese bedrag en bevestig dit voordat enigiets gehef word.
+97788c|Bestuur intekening
+ff6ad9|Tou en kalender
+c92778|Outomatiese herdeling
+5c5dba|Ander teks vir elke platform
+698b5d|Koppelskakels vir kliënte
+1a7066|Kanselleer en terugbetaling
+b2c3ec|Terugbetalings is beskikbaar binne 14 dae ná jou eerste betaling. Jy kan die hernuwing enige tyd by Bestuur intekening stop.
+b1c55c|Vrae oor ’n betaling? Skryf aan info@smokypost.com.
+a0d458|Jy kan tot %s kanselleer en ’n volle terugbetaling kry.
+361f28|Kanselleer en kry ’n terugbetaling
+9b3448|Kanselleer jou intekening en kry ’n volle terugbetaling? Alles wat jy betaal het, word terugbetaal na die kaart waarmee jy betaal het. Niks word afgetrek vir die dae wat jy gebruik het nie. Jou plan eindig dadelik en hierdie werf gaan terug na Gratis.
+1e81d7|Ja, kanselleer en betaal terug
+ee6085|Beginner
+abd900|Pro
+75ec3e|Agentskap
+0222db|Skakel oor na die %s-plan
+71d986|%1$s sal vandag gehef word op die kaart waarmee jy betaal het (%2$s).
+a503a7|%s sal vandag gehef word op die kaart waarmee jy betaal het.
+237ece|Jou volgende hernuwing bly op %s.
+cb540f|Niks word vandag gehef nie.
+1d46af|Die prysverskil word by jou volgende hernuwing op %s gekrediteer.
+937bcf|Die prysverskil word by jou volgende hernuwing gekrediteer.
+bd4a14|Sal ons voortgaan?
+cd1df7|Ja, hef %s
+6abb41|Ja, verander plan
+17129e|Wil jy met ’n ander kaart betaal? Open Bestuur intekening, werk jou betaalmetode by en verander dan weer van plan.
+d4192d|wat op %s eindig
+d4fbfe|%1$s wat op %2$s eindig
+b24ce0|Gratis
+9086fc|Deling is onderbreek totdat jy jou e-posadres bevestig.
+dbf504|Bevestig asseblief jou e-posadres. Andersins word deling oor %d dag onderbreek. ¦ Bevestig asseblief jou e-posadres. Andersins word deling oor %d dae onderbreek.
+933999|Stuur die skakel weer
+feb3a3|Bluesky-gebruikersnaam
+65255b|Toepassingswagwoord
+63d12d|Gebruik ’n toepassingswagwoord, nie jou hoofwagwoord vir Bluesky nie. Dit kan net deur toepassings soos hierdie een gebruik word en jy kan dit enige tyd in Bluesky skrap.
+4adaf4|Hoe kry ek ’n toepassingswagwoord?
+5c312e|Open %s (of Settings > Privacy and security > App passwords in Bluesky).
+9a01be|Klik "Add App Password" en noem dit SmokyPost.
+61e507|Kopieer die wagwoord wat Bluesky wys en plak dit hier.
+bd4bac|Jou Mastodon-bediener
+9279eb|Die adres van die bediener waarop jou rekening is, byvoorbeeld mastodon.social, of jou volle naam soos @name@mastodon.social. Jy sal SmokyPost op daardie bediener goedkeur.
+f8b4c2|Aangemeld. Kies nou die rekening waarop hierdie werf deel.
+5bb110|Die aanmelding is gekanselleer.
+262cb9|Die aanmelding het nie gewerk nie. Probeer asseblief weer.
+bcbbc8|Goed om te weet:
+914602|SmokyPost deel nuwe plasings outomaties wanneer hulle gepubliseer word, ook plasings wat deur ander inproppe, invoerders of die REST API geskep is. Jy kan outomatiese deling vir elke platform op sy kaart hieronder of onder Instellings aan- of afskakel.
+78e981|Goed so
+bae082|Open instellings
+8beb61|SmokyPost is amper gereed.
+4f4267|Koppel hierdie werf
+2835b7|Jy mag dit nie doen nie.
+811723|Voer asseblief ’n geldige e-posadres in.
+4b52c9|Voer asseblief jou wagwoord in.
+cacd72|Gebruik asseblief ’n wagwoord met minstens 8 karakters.
+270228|Aanvaar asseblief die Diensvoorwaardes en die Privaatheidsbeleid.
+c570e4|Jou rekening is gereed en hierdie werf is gekoppel. Ons het vir jou ’n e-pos gestuur om jou adres te bevestig.
+e4912d|Aangemeld. Hierdie werf is gekoppel.
+a41cc2|Voer asseblief jou lisensiesleutel in.
+1448bb|Lisensie geaktiveer. Hierdie werf is gekoppel.
+025e69|As daar ’n rekening vir hierdie adres bestaan, het ons ’n skakel gestuur om die wagwoord te herstel.
+19d2aa|Hierdie werf is van SmokyPost ontkoppel.
+ee3077|Kies asseblief geldige datums.
+12381e|Die eerste datum moet voor die laaste datum wees.
+fd4f8f|%d item uit die geskiedenis verwyder. ¦ %d items uit die geskiedenis verwyder.
+26d353|Daar was niks om uit te vee nie. Items wat nog gestuur word, bly in die lys.
+b9a702|Ons het die bevestigingskakel weer gestuur.
+12bb90|Gekoppel. Kies nou die rekening waarop hierdie werf deel.
+c4effa|Daardie planverandering het verval. Kies asseblief weer die plan.
+5e77be|Jou plan word verander. Dit kan ’n minuut neem om hier te verskyn.
+d8d639|Jou terugbetaling is aangevra en jou intekening is gekanselleer. Paddle betaal die geld terug na die kaart waarmee jy betaal het; dit kan ’n paar dae neem om te verskyn.
+82bf3a|%1$s is nou aan %2$s gekoppel.
+9a7e58|Instellings gestoor.
+1f2def|SmokyPost-toets-e-pos
+2738c4|Dit is ’n toets-e-pos van SmokyPost. As jy dit kan lees, bereik e-posse van SmokyPost jou.
+170c1a|Die toets-e-pos is na %s gestuur. Kyk in jou inkassie en gemorsposvouer.
+15a320|Die toets-e-pos kon nie gestuur word nie: %s Kontroleer die bediener, poort en enkripsie.
+11d6a3|Die toets-e-pos kon nie gestuur word nie. Kontroleer die bediener, poort en enkripsie.
+5677c1|Outomatiese deling op %s is aan.
+fa4524|Outomatiese deling op %s is af.
+0a2f60|Nie gedeel nie
+498cc4|Deel met SmokyPost
+90929c|%d item in die tou geplaas om te deel. ¦ %d items in die tou geplaas om te deel.
+81b7e8|%d item kon nie gedeel word nie; sien die SmokyPost-kolom. ¦ %d items kon nie gedeel word nie; sien die SmokyPost-kolom.
+f75f84|Hierdie werf is nog nie aan SmokyPost gekoppel nie.
+10112f|Prent om te deel
+e57b53|Gekies om te deel
+85eb5a|Kies ’n ander prent
+7cd243|Kies ’n prent
+f6b9f8|Gebruik die outomatiese keuse
+4c8d06|Prente in hierdie item:
+4f63a3|Gebruik hierdie prent
+e6fce5|As jy hierdie item bywerk, word dit nie weer gedeel nie. Klik “Deel nou” om dit te deel.
+52beb6|Uitstaande prent
+860133|Eerste prent in die inhoud (hierdie item het geen uitstaande prent nie)
+662aa1|Verstekprent uit die SmokyPost-instellings (hierdie item het geen prent nie)
+c28cf8|Instagram het ’n prent nodig en hierdie item het nie een nie. Voeg ’n uitstaande prent of ’n prent in die inhoud by, anders word dit nie op Instagram gedeel nie.
+1b1025|Deel om (opsioneel)
+d9c5f4|Formaat: %1$s, in jou werf se tyd (%2$s). Laat leeg om dadelik te deel.
+03f222|Dit is nie ’n geldige datum en tyd nie. Gebruik die formaat YYYY-MM-DD HH:MM, byvoorbeeld 2026-12-31 18:30.
+25f734|Skeduleer
+fe3b13|Kanselleer die geskeduleerde deling
+87b913|Skrap gedeelde plasings
+b21c60|Ja, skrap
+165825|Stoor die item om die verandering toe te pas.
+9fb721|Jy mag nie hierdie item deel nie.
+d0bfeb|Niks om te deel nie: kies minstens een gekoppelde platform.
+9b3811|Stuur tans… Jy kan hierdie bladsy verlaat; deling gaan in die agtergrond voort.
+6a5c54|Geskeduleer vir %s. Jy kan hierdie bladsy verlaat.
+97c806|Niks is vir hierdie item geskeduleer nie.
+4e96d7|Die geskeduleerde deling is gekanselleer.
+2b0bb4|Niks om te kanselleer nie: dit is reeds gestuur.
+c96e4d|Kies waar om die gedeelde plasings te skrap. Die item self bly op jou werf.
+fe2165|Plasings op %s kan nie van hier af geskrap word nie. Skrap dit self in die toepassing.
+0f2121|Jy mag nie hierdie item verander nie.
+605da5|Daar is niks om vir hierdie item te skrap nie.
+46dc65|Skrap tans… Jy kan hierdie bladsy verlaat; dit gaan in die agtergrond voort.
+a3787e|Klaar, maar iets het misluk. Sien hieronder.
+f59405|Klaar.
+eb4da2|Koppel %s weer
+97ec08|Die koppeling met %1$s het verval, dus kan nuwe items nie daar gedeel word nie. Koppel dit weer: %2$s
+e6a17f|Kon nie deel nie: %s
+4bde81|“%s” kon nie oral gedeel word nie:
+f7ca6b|Gedeel: %s
+1c747d|“%s” is gedeel:
+89ae90|SmokyPost: daaglikse limiet bereik
+8b9f2b|Die daaglikse limiet van jou plan is bereik. Die oorblywende items word ná middernag gedeel.
+591804|Open die item: %s
+f4f486|Geskiedenis: %s
+2396c6|Jy kry hierdie e-pos omdat SmokyPost-kennisgewings vir %1$s aan is. Verander hier wie dit kry, of skakel dit af: %2$s
+50321d|Elke 5 minute (SmokyPost)
+67cfe6|Nie op Instagram gedeel nie: Instagram het ’n prent nodig en hierdie item het nie een nie. Voeg ’n uitstaande prent of ’n prent in die inhoud by.
+398d9f|Nie gedeel nie: het ’n prent nodig
+e44fa2|Gedeel (skrap dit self in die toepassing)
+a6156e|Gedeel
+d98139|Misluk: %s
+d7c8c8|Misluk
+a149e8|Gekanselleer
+e3f04d|Verwyder tans…
+93f07b|Verwyder
+1c5338|Kon nie verwyder word nie: %s
+d581ce|Kon nie verwyder word nie
+6c7650|Wag: daaglikse limiet bereik, word ná middernag gedeel
+ccef9c|Wag: bevestig asseblief jou e-posadres
+a97547|Geskeduleer vir %s
+923d48|Probeer binnekort weer
+7b2f31|In die tou
+bc1f89|Die koppeling het verval. Koppel weer in SmokyPost.
+a608e9|Geen bladsy of rekening is vir hierdie platform gekies nie.
+347591|Hierdie werf is nie meer aan SmokyPost gekoppel nie.
+ecd22a|Jou SmokyPost-rekening of -lisensie is nie aktief nie.
+4b472d|Hierdie platform is nie by jou plan ingesluit nie.
+852d39|Die platform het nie die plasing toegelaat nie. Maak seker dat jy steeds ’n admin van die bladsy is en koppel weer.
+5e0173|Die platform het hierdie plasing geblokkeer.
+c939dc|Die platform het hierdie plasing as ’n duplikaat geweier.
+b96b3f|Instagram het ’n prent nodig. Voeg ’n uitstaande prent by.
+191240|Die platform kon nie die prent gebruik nie. Probeer ’n JPEG- of PNG-prent van minstens 600 pieksels breed.
+28b253|Die prent kon nie gelees word nie. Gebruik ’n JPEG-, PNG- of WebP-prent.
+08c673|Die prent is te klein. Gebruik ’n prent van minstens 600 pieksels breed.
+e99a00|SmokyPost kon nie die prent van jou werf aflaai nie.
+7f8957|Die prent kon nie voorberei word nie.
+7fa12c|Die platform was nie beskikbaar nie. SmokyPost het verskeie kere probeer.
+bd9611|Die platform kon nie bereik word nie. SmokyPost het verskeie kere probeer.
+582ab1|Instagram het nie die prent betyds aanvaar nie.
+c19c4c|Die platform het die plasing geweier.
+8a0741|Die rekening wat hierdie plasing gepubliseer het, is nie meer gekoppel nie. Skrap die plasing self op die platform.
+ad0394|Hierdie plasing kan nie outomaties geskrap word nie. Skrap dit self op die platform.
+72082c|SmokyPost – Outomatiese deling op sosiale media
+6b6724|Deel nuwe en ou plasings en bladsye outomaties op jou sosiale media-rekeninge. Geen ontwikkelaarrekeninge of API-sleutels nodig nie.

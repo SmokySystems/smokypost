@@ -1,0 +1,337 @@
+3b6e56|Keppelje jo siden om dit te dielen.
+c27b34|SmokyPost iepenje
+bc871d|Wurdt noch ferstjoerd. Kontrolearje it ljepblêd Skiednis oer in pear minuten.
+118c47|SmokyPost is net te berikken. Probearje it oer in pear minuten opnij.
+b090f4|No diele op:
+d5c6d5|By it publisearjen diele op:
+b82400|moat opnij keppele wurde
+016408|Eigen berjocht (opsjoneel)
+06651c|Lit leech om jo sjabloan te brûken.
+1d6da0|Wurdt mei de oankrúste platfoarms dield as jo publisearje.
+5b18fc|Automatysk dield doe't it publisearre waard.
+04b478|No diele
+f4f707|Ynstellingen
+e2f974|Pro keapje
+4d01e8|Wurdt ferstjoerd…
+834915|Oan it fuortsmiten…
+450ae4|Kies op syn minst ien platfoarm om fan fuort te smiten.
+34b1ef|Der is in nijere ferzje fan SmokyPost nedich. Wurkje de plugin by.
+ed49a3|Platfoarms
+16d2b3|Skiednis
+a274f4|Meldings
+08bd40|Akkount
+52a76a|Meitsje earst in fergees akkount of meld jo oan, en keapje dan Pro op it ljepblêd Akkount.
+3b6c2b|Gebrûksbetingsten
+fa2ead|Privacybelied
+777353|Diel jo berjochten en siden automatysk op jo akkounts op sosjale media. Meitsje in fergees akkount of meld jo oan om dizze webside te keppeljen.
+e05afd|As jo keppelje, stjoert dizze webside syn adres, WordPress- en PHP-ferzje, taal en tiidsône nei de tsjinst SmokyPost (www.smokypost.com). De ynhâld fan elk ûnderdiel dat jo diele wurdt ferstjoerd as it dield wurdt.
+8ea211|Fergees akkount oanmeitsje
+1e884e|E-mail
+6c2c15|Wachtwurd (op syn minst 8 tekens)
+9ec73e|Ik akseptearje de %1$s en it %2$s.
+5853d4|Akkount oanmeitsje en keppelje
+3b2aee|Ik haw al in akkount
+dc647e|Wachtwurd
+ac6560|Oanmelde en keppelje
+422172|Ynstee in lisinsjekaai brûke
+52f88a|Keppelje mei in lisinsjekaai
+01a569|Jo wachtwurd fergetten?
+733ae3|Weromsetkeppeling ferstjoere
+0efe04|Keppelje elk platfoarm en kies de side of it akkount dêr't dizze webside op dielt.
+43b540|Net yn jo abonnemint opnommen.
+4e7193|Tydlik net beskikber. Probearje it letter opnij.
+b9ba1a|De ferbining is ferrûn. Keppelje opnij om fierder te dielen.
+cf0b67|Opnij keppelje
+f4ec5f|Feroarje
+1063e3|Fuortsmite
+7dcd97|Net keppele.
+49ab28|Keppelje
+2bf7da|Kieze út Facebook-oanmelding
+6330d1|Pleatst jo tekst en keppeling op ien fan jo Facebook-siden. Jo melde jo oan mei Facebook.
+e33490|Hat in profesjoneel Instagram-akkount nedich dat keppele is oan in Facebook-side. Jo melde jo oan mei Facebook.
+1abbcd|Pleatst jo tekst en keppeling op ien fan jo LinkedIn-bedriuwssiden. Jo melde jo oan mei LinkedIn.
+328737|Pleatst jo tekst, hashtags en in keppelingskaart mei de ôfbylding op jo Bluesky-akkount. Jo keppelje mei jo brûkersnamme en in app-wachtwurd.
+9d078b|Pleatst jo tekst, hashtags en keppeling op jo Mastodon-akkount op elke Mastodon-server. Jo jouwe SmokyPost tastimming op jo eigen server.
+b2d2d7|Pleatst jo tekst en in keppelingskaart op jo Threads-profyl. Jo melde jo oan mei Threads.
+5f2e71|Pleatst jo tekst, tags en in keppelingskaart mei de ôfbylding op ien fan jo Tumblr-blogs. Jo melde jo oan mei Tumblr.
+b4f827|Automatysk diele:
+521c36|Oan
+d15305|Ut
+8e61d9|Utsette
+d154a5|Oansette
+647bd1|Nije ynhâld wurdt hjir dield as dy publisearre wurdt.
+7f9833|Wurdt allinnich dield as jo op “No diele” klikke.
+bb7926|Jo binne oanmeld, mar jo akkounts koene net ophelle wurde: %s
+f915a9|Opnij probearje
+ea4788|Annulearje
+0bfd8d|Keppelje earst jo akkount.
+f85f84|Meld jo earst oan om jo siden te sjen.
+f595ba|Foar dizze oanmelding is gjin side of akkount mei pleatsrjochten fûn.
+19c3d3|Kontrolearje oft jo Instagram-akkount in profesjoneel akkount is en keppele is oan ien fan jo Facebook-siden.
+5e5f56|(fia %s)
+f64a44|Dit akkount brûke
+6c803a|Mist der in side?
+09a44d|Oanmelde mei in oar akkount
+04d144|Ynhâldstypen
+725f6c|Allinnich dizze typen wurde automatysk dield en krije it SmokyPost-fak yn de bewurker.
+6b0402|Automatysk diele
+280dc2|Nije ynhâld by it publisearjen automatysk diele op:
+b3b6ce|net keppele
+daf9e6|Helje it finkje by in platfoarm wei om der net mear automatysk op te dielen. Helje alle finkjes wei om automatysk dielen út te setten. Jo kinne noch altyd sels diele mei “No diele” yn de bewurker of yn de list mei berjochten, en yn de bewurker in platfoarm foar ien berjocht úthelje.
+be518a|Automatysk makke ynhâld
+766287|Ek ynhâld diele dy't publisearre is troch oare plugins, ymportprogramma's, de REST API of WP-CLI
+f5c261|Stiet standert oan. Ynhâld dy't troch koade makke wurdt (bygelyks in automatysk blog of in feed-ymport) wurdt op de platfoarms hjirboppe dield. Set dit út as jo allinnich diele wolle wat jo yn de bewurker publisearje.
+1aaf15|Ymportearre ynhâld oerslaan dy't âlder is as
+73cddd|oeren
+29327b|Ynhâld fuortsmite
+295b79|De dielde berjochten fuortsmite as de ynhâld fuortsmiten wurdt
+0d9342|Stiet standert út. As jo wat nei it jiskefet ferpleatse of fuortsmite, smyt SmokyPost ek de berjochten derfan fan Facebook, LinkedIn, Bluesky, Mastodon, Threads en Tumblr fuort. Instagram lit oare apps gjin berjochten fuortsmite, dus dy moatte yn de Instagram-app fuortsmiten wurde. As jo wat út it jiskefet weromsette, komme de sosjale berjochten net werom.
+cb393c|Berjochtsjabloan
+6c08da|Plakhâlders:
+ffe7a1|De keppeling wurdt troch elk platfoarm as foarbyldkaart tafoege; op Instagram komt dy oan de ein fan de tekst.
+caebe1|Tags fan berjochten yn hashtags feroarje foar {hashtags}
+f784d5|Standertôfbylding
+b89f80|Wurdt brûkt as der gjin útljochte ôfbylding en gjin ôfbylding yn de ynhâld is. Instagram hat altyd in ôfbylding nedich.
+777ca2|Stjoer my in e-mail as
+28c682|it dielen mislearret
+ecb9b9|der wat dield is
+8daff7|Jo krije ien e-mail per ûnderdiel. In mislearre dieling wurdt meld neidat SmokyPost it ferskate kearen besocht hat, en itselde probleem op itselde platfoarm wurdt ien kear deis meld. In e-mail oer in ferrûne ferbining wurdt altyd ferstjoerd.
+ec7339|E-mails ferstjoere nei
+939f28|Skied mear adressen mei komma's. Lit leech om it adres fan de behearder fan dizze webside te brûken (%s).
+c2239a|SMTP
+00c7c2|E-mails fan SmokyPost fia in SMTP-akkount ferstjoere
+5efbcc|Brûk dit as e-mails fan jo webside net oankomme. Allinnich de e-mails fan SmokyPost brûke dit akkount, oare e-mails fan jo webside feroarje net. Jo hawwe gjin aparte SMTP-plugin foar SmokyPost nedich.
+bdd48f|SMTP-server
+60aaf4|Poarte
+d7f261|Fersifering
+413acc|TLS (meastal poarte 587)
+68b181|SSL (meastal poarte 465)
+151adf|Gjin fersifering
+f6039d|Brûkersnamme
+c6e6fb|It wachtwurd is ynsteld yn wp-config.php.
+0b5899|Der is in wachtwurd bewarre. Lit leech om it te hâlden.
+d7381f|Bewarre wachtwurd wiskje
+7b710d|It wachtwurd wurdt fersifere bewarre en nea wer toand. Brûk foar Gmail en Outlook in app-wachtwurd.
+491147|E-mailadres fan de ôfstjoerder
+7508f2|De measte oanbieders akseptearje allinnich in adres dat by it akkount heart.
+c3a7ea|Namme fan de ôfstjoerder
+f5d604|Feroarings bewarje
+f970b9|Test-e-mail ferstjoere
+81f545|De test-e-mail bewarret earst de wearden hjirboppe en brûkt se dan.
+ef1486|Dielings fan de lêste %d dei. ¦ Dielings fan de lêste %d dagen.
+447497|Datum
+7d74f3|Underdiel
+8eea62|Resultaat
+902952|Noch neat dield.
+5da05b|Skiednis wiskje
+5ca182|De skiednis foar de keazen datums of alles wiskje? Wat al dield is, bliuwt op jo sosjale akkounts. Wiske ûnderdielen steane net mear yn dizze list.
+5da618|Fan
+e12167|Oant
+95b928|Lit in datum leech om by it earste ûnderdiel te begjinnen of hjoed te einigjen.
+17cddf|Dizze datums wiskje
+808768|Alle skiednis wiskje
+03727a|Dei
+7cbb88|Moanne
+537c66|Jier
+0b6cbd|Abonnemint
+a77d15|Lisinsjekaai
+6db829|Hjoed dield
+b362bb|%1$d fan %2$d ûnderdielen
+494eb5|Dizze webside
+efb548|Dizze webside ûntkeppelje
+4fdc17|Dizze webside fan SmokyPost ûntkeppelje? It dielen stopet oant jo jo wer oanmelde.
+e54633|Ja, ûntkeppelje
+e2e646|Hoe't Pro wurket
+377a68|Betelje feilich fia Paddle.
+fbc905|Helje SmokyPost Pro del mei de knop hjirûnder.
+7f189b|Kom werom nei dizze side. De knop “SmokyPost Pro delhelje” ferskynt, en wy stjoere jo deselde keppeling per e-mail.
+53f719|Ynstallearje it ûnder Plugins > Nije tafoegje > Plugin oplade en aktivearje it. Jo lisinsje wurdt automatysk werkend; jo hoege gjin kaai yn te fieren.
+eb475d|SmokyPost Pro is in twadde plugin dy't tegearre mei SmokyPost wurket: lit beide aktyf. It duorret likernôch ien minút. Folsleine werombetelling binnen 14 dagen nei jo earste betelling.
+9fa65e|It duorret langer as gewoanlik foar't jo betelling hjir ferskynt. Laad dizze side oer in pear minuten opnij. Stiet jo abonnemint nei in oere noch op Fergees, skriuw dan nei info@smokypost.com.
+bec297|Betelling ûntfongen. Jo abonnemint is oer in amerijke aktyf; dizze side kontrolearret it sels opnij.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s is ynstallearre en aktyf.
+d25d87|De ynstellingen steane ûnder SmokyPost > Pro, de kalinder ûnder SmokyPost > Kalinder. It wurket himsels by.
+85e962|SmokyPost Pro is ynstallearre, mar net aktyf. Aktivearje it op de side Plugins.
+a3bd33|Plugins iepenje
+386940|SmokyPost Pro delhelje
+500b65|De keppeling wurket ien oere. Jo kinne hjir altyd weromkomme foar in nije.
+e9f36d|Der gie wat mis. Probearje it opnij.
+6956cc|Abonneminten
+3faa64|Websiden
+a97de4|Underdielen deis
+360114|Priis
+124864|%s per jier
+441f54|Aktueel abonnemint
+690969|Oerstappe nei dit abonnemint
+f68358|Opwurdearje
+5d6316|Betellings wurde feilich ôfhannele troch Paddle. Prizen binne yn Amerikaanske dollars; belesting wurdt by it beteljen tafoege as dy jildt.
+be0482|In feroaring fan abonnemint giet fuortendaliks yn. Jo sjogge it krekte bedrach en befêstigje it foar't der wat ôfskreaun wurdt.
+97788c|Abonnemint beheare
+ff6ad9|Wachtrige en kalinder
+c92778|Automatysk opnij diele
+5c5dba|Oare tekst foar elk platfoarm
+698b5d|Keppelings om klanten te ferbinen
+1a7066|Opsizze en jild werom
+b2c3ec|Jild werom kin binnen 14 dagen nei jo earste betelling. Jo kinne de ferlinging altyd stopje mei Abonnemint beheare.
+b1c55c|Fragen oer in betelling? Skriuw nei info@smokypost.com.
+a0d458|Jo kinne oant %s opsizze en alles werom krije.
+361f28|Opsizze en jild werom krije
+9b3448|Jo abonnemint opsizze en alles werom krije? Alles wat jo betelle hawwe giet werom nei de kaart dêr't jo mei betelle hawwe. Der wurdt neat ôflutsen foar de dagen dat jo it brûkt hawwe. Jo abonnemint einiget fuortendaliks en dizze webside giet werom nei Fergees.
+1e81d7|Ja, opsizze en jild werom
+ee6085|Starter
+abd900|Pro
+75ec3e|Buro
+0222db|Oerstappe nei it abonnemint %s
+71d986|%1$s wurdt hjoed ôfskreaun fan de kaart dêr't jo mei betelle hawwe (%2$s).
+a503a7|%s wurdt hjoed ôfskreaun fan de kaart dêr't jo mei betelle hawwe.
+237ece|Jo folgjende ferlinging bliuwt op %s.
+cb540f|Der wurdt hjoed neat ôfskreaun.
+1d46af|It priisferskil wurdt by jo folgjende ferlinging op %s ferrekkene.
+937bcf|It priisferskil wurdt by jo folgjende ferlinging ferrekkene.
+bd4a14|Trochgean?
+cd1df7|Ja, %s ôfskriuwe
+6abb41|Ja, abonnemint feroarje
+17129e|Wolle jo mei in oare kaart betelje? Iepenje Abonnemint beheare, wurkje jo betelwize by en feroarje dan it abonnemint opnij.
+d4192d|einigjend op %s
+d4fbfe|%1$s einigjend op %2$s
+b24ce0|Fergees
+9086fc|It dielen stiet stil oant jo jo e-mailadres befêstigje.
+dbf504|Befêstigje jo e-mailadres. Oars stopet it dielen oer %d dei. ¦ Befêstigje jo e-mailadres. Oars stopet it dielen oer %d dagen.
+933999|De keppeling opnij ferstjoere
+feb3a3|Bluesky-brûkersnamme
+65255b|App-wachtwurd
+63d12d|Brûk in app-wachtwurd, net jo haadwachtwurd fan Bluesky. It kin allinnich troch apps lykas dizze brûkt wurde, en jo kinne it yn Bluesky altyd fuortsmite.
+4adaf4|Hoe krij ik in app-wachtwurd?
+5c312e|Iepenje %s (of Settings > Privacy and security > App passwords yn Bluesky).
+9a01be|Klik op "Add App Password" en neam it SmokyPost.
+61e507|Kopiearje it wachtwurd dat Bluesky toant en plak it hjir.
+bd4bac|Jo Mastodon-server
+9279eb|It adres fan de server dêr't jo akkount op stiet, bygelyks mastodon.social, of jo folsleine namme lykas @name@mastodon.social. Jo jouwe SmokyPost op dy server tastimming.
+f8b4c2|Oanmeld. Kies no it akkount dêr't dizze webside op dielt.
+5bb110|It oanmelden is annulearre.
+262cb9|It oanmelden slagge net. Probearje it opnij.
+bcbbc8|Goed om te witten:
+914602|SmokyPost dielt nije berjochten automatysk as se publisearre wurde, ek berjochten dy't troch oare plugins, ymportprogramma's of de REST API makke binne. Jo kinne automatysk dielen foar elk platfoarm oan- of útsette op syn kaart hjirûnder of ûnder Ynstellingen.
+78e981|Ik begryp it
+bae082|Ynstellingen iepenje
+8beb61|SmokyPost is hast klear.
+4f4267|Dizze webside keppelje
+2835b7|Jo meie dit net dwaan.
+811723|Fier in jildich e-mailadres yn.
+4b52c9|Fier jo wachtwurd yn.
+cacd72|Brûk in wachtwurd fan op syn minst 8 tekens.
+270228|Akseptearje de Gebrûksbetingsten en it Privacybelied.
+c570e4|Jo akkount is klear en dizze webside is keppele. Wy hawwe jo in e-mail stjoerd om jo adres te befêstigjen.
+e4912d|Oanmeld. Dizze webside is keppele.
+a41cc2|Fier jo lisinsjekaai yn.
+1448bb|Lisinsje aktivearre. Dizze webside is keppele.
+025e69|As der in akkount foar dit adres bestiet, hawwe wy in keppeling stjoerd om it wachtwurd werom te setten.
+19d2aa|Dizze webside is fan SmokyPost ûntkeppele.
+ee3077|Kies jildige datums.
+12381e|De earste datum moat foar de lêste datum lizze.
+fd4f8f|%d ûnderdiel út de skiednis wiske. ¦ %d ûnderdielen út de skiednis wiske.
+26d353|Der wie neat te wiskjen. Underdielen dy't noch ferstjoerd wurde, bliuwe yn de list.
+b9a702|Wy hawwe de befêstigingskeppeling opnij ferstjoerd.
+12bb90|Keppele. Kies no it akkount dêr't dizze webside op dielt.
+c4effa|Dizze feroaring fan abonnemint is ferrûn. Kies it abonnemint opnij.
+5e77be|Jo abonnemint wurdt feroare. It kin in minút duorje foar't jo it hjir sjogge.
+d8d639|Jo werombetelling is oanfrege en jo abonnemint is opsein. Paddle stjoert it jild werom nei de kaart dêr't jo mei betelle hawwe; it kin in pear dagen duorje foar't jo it sjogge.
+82bf3a|%1$s is no keppele oan %2$s.
+9a7e58|Ynstellingen bewarre.
+1f2def|Test-e-mail fan SmokyPost
+2738c4|Dit is in test-e-mail fan SmokyPost. As jo dit lêze kinne, komme e-mails fan SmokyPost by jo oan.
+170c1a|De test-e-mail is nei %s ferstjoerd. Kontrolearje jo postfak en de map mei net-winske post.
+15a320|De test-e-mail koe net ferstjoerd wurde: %s Kontrolearje de server, de poarte en de fersifering.
+11d6a3|De test-e-mail koe net ferstjoerd wurde. Kontrolearje de server, de poarte en de fersifering.
+5677c1|Automatysk dielen op %s stiet oan.
+fa4524|Automatysk dielen op %s stiet út.
+0a2f60|Net dield
+498cc4|Diele mei SmokyPost
+90929c|%d ûnderdiel yn de wachtrige set om te dielen. ¦ %d ûnderdielen yn de wachtrige set om te dielen.
+81b7e8|%d ûnderdiel koe net dield wurde; sjoch de kolom SmokyPost. ¦ %d ûnderdielen koene net dield wurde; sjoch de kolom SmokyPost.
+f75f84|Dizze webside is noch net oan SmokyPost keppele.
+10112f|Ofbylding om te dielen
+e57b53|Keazen om te dielen
+85eb5a|In oare ôfbylding kieze
+7cd243|In ôfbylding kieze
+f6b9f8|De automatyske kar brûke
+4c8d06|Ofbyldings yn dit ûnderdiel:
+4f63a3|Dizze ôfbylding brûke
+e6fce5|As jo dit bywurkje, wurdt it net opnij dield. Klik op “No diele” om it te dielen.
+52beb6|Utljochte ôfbylding
+860133|Earste ôfbylding yn de ynhâld (der is gjin útljochte ôfbylding)
+662aa1|Standertôfbylding út de ynstellingen fan SmokyPost (der is gjin ôfbylding)
+c28cf8|Instagram hat in ôfbylding nedich en dit ûnderdiel hat der gjinien. Foegje in útljochte ôfbylding of in ôfbylding yn de ynhâld ta, oars wurdt it net op Instagram dield.
+1b1025|Diele op (opsjoneel)
+d9c5f4|Notaasje: %1$s, yn de tiid fan jo webside (%2$s). Lit leech om fuortendaliks te dielen.
+03f222|Dit is gjin jildige datum en tiid. Brûk de notaasje YYYY-MM-DD HH:MM, bygelyks 2026-12-31 18:30.
+25f734|Ynplanne
+fe3b13|Plande dieling annulearje
+87b913|Dielde berjochten fuortsmite
+b21c60|Ja, fuortsmite
+165825|Bewarje it ûnderdiel om de feroaring ta te passen.
+9fb721|Jo meie dit ûnderdiel net diele.
+d0bfeb|Neat te dielen: kies op syn minst ien keppele platfoarm.
+9b3811|Wurdt ferstjoerd… Jo kinne dizze side ferlitte, it dielen giet op de eftergrûn troch.
+6a5c54|Pland foar %s. Jo kinne dizze side ferlitte.
+97c806|Foar dit ûnderdiel is neat pland.
+4e96d7|De plande dieling is annulearre.
+2b0bb4|Neat te annulearjen: it is al ferstjoerd.
+c96e4d|Kies wêr't de dielde berjochten fuortsmiten wurde moatte. It ûnderdiel sels bliuwt op jo webside.
+fe2165|Berjochten op %s kinne hjirwei net fuortsmiten wurde. Smyt se sels yn de app fuort.
+0f2121|Jo meie dit ûnderdiel net feroarje.
+605da5|Foar dit ûnderdiel is neat fuort te smiten.
+46dc65|Oan it fuortsmiten… Jo kinne dizze side ferlitte, it giet op de eftergrûn troch.
+a3787e|Klear, mar der gie wat mis. Sjoch hjirûnder.
+f59405|Klear.
+eb4da2|%s opnij keppelje
+97ec08|De ferbining mei %1$s is ferrûn, dus nije ynhâld kin dêr net dield wurde. Keppelje opnij: %2$s
+e6a17f|Net dield: %s
+4bde81|“%s” koe net oeral dield wurde:
+f7ca6b|Dield: %s
+1c747d|“%s” is dield:
+89ae90|SmokyPost: deilimyt berikt
+8b9f2b|De deilimyt fan jo abonnemint is berikt. De oare ûnderdielen wurde nei middernacht dield.
+591804|It ûnderdiel iepenje: %s
+f4f486|Skiednis: %s
+2396c6|Jo krije dizze e-mail om't de meldings fan SmokyPost foar %1$s oan steane. Feroarje wa't se krijt, of set se út: %2$s
+50321d|Elke 5 minuten (SmokyPost)
+67cfe6|Net op Instagram dield: Instagram hat in ôfbylding nedich en dit ûnderdiel hat der gjinien. Foegje in útljochte ôfbylding of in ôfbylding yn de ynhâld ta.
+398d9f|Net dield: hat in ôfbylding nedich
+e44fa2|Dield (smyt it sels yn de app fuort)
+a6156e|Dield
+d98139|Mislearre: %s
+d7c8c8|Mislearre
+a149e8|Annulearre
+e3f04d|Oan it fuortsmiten…
+93f07b|Fuortsmiten
+1c5338|Koe net fuortsmiten wurde: %s
+d581ce|Koe net fuortsmiten wurde
+6c7650|Wachtet: deilimyt berikt, wurdt nei middernacht dield
+ccef9c|Wachtet: befêstigje jo e-mailadres
+a97547|Pland foar %s
+923d48|Wurdt gau opnij besocht
+7b2f31|Yn de wachtrige
+bc1f89|De ferbining is ferrûn. Keppelje opnij yn SmokyPost.
+a608e9|Foar dit platfoarm is gjin side of akkount keazen.
+347591|Dizze webside is net mear oan SmokyPost keppele.
+ecd22a|Jo SmokyPost-akkount of -lisinsje is net aktyf.
+4b472d|Dit platfoarm is net yn jo abonnemint opnommen.
+852d39|It platfoarm liet it berjocht net ta. Kontrolearje oft jo noch behearder fan de side binne en keppelje opnij.
+5e0173|It platfoarm hat dit berjocht blokkearre.
+c939dc|It platfoarm hat dit berjocht wegere, om't it in kopy is.
+b96b3f|Instagram hat in ôfbylding nedich. Foegje in útljochte ôfbylding ta.
+191240|It platfoarm koe de ôfbylding net brûke. Probearje in JPEG- of PNG-ôfbylding fan op syn minst 600 piksels breed.
+28b253|De ôfbylding koe net lêzen wurde. Brûk in JPEG-, PNG- of WebP-ôfbylding.
+08c673|De ôfbylding is te lyts. Brûk in ôfbylding fan op syn minst 600 piksels breed.
+e99a00|SmokyPost koe de ôfbylding net fan jo webside delhelje.
+7f8957|De ôfbylding koe net klearmakke wurde.
+7fa12c|It platfoarm wie net beskikber. SmokyPost hat it ferskate kearen besocht.
+bd9611|It platfoarm wie net te berikken. SmokyPost hat it ferskate kearen besocht.
+582ab1|Instagram hat de ôfbylding net op tiid akseptearre.
+c19c4c|It platfoarm hat it berjocht wegere.
+8a0741|It akkount dat dit berjocht pleatst hat, is net mear keppele. Smyt it berjocht sels op it platfoarm fuort.
+ad0394|Dit berjocht kin net automatysk fuortsmiten wurde. Smyt it sels op it platfoarm fuort.
+72082c|SmokyPost – Automatysk diele op sosjale media
+6b6724|Diel nije en âlde berjochten en siden automatysk op jo akkounts op sosjale media. Gjin ûntwikkeldersakkounts of API-kaaien nedich.
