@@ -27,7 +27,7 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 * **Made for each platform.** Facebook gets a link preview, LinkedIn an article card, and Instagram an image post that is cropped to a size Instagram accepts. Bluesky gets a link card, and Mastodon, Threads and Tumblr get the image with your text and link.
 * **Instagram safety net.** Instagram needs an image. You get a warning in the editor and before publishing, and skipped items are marked in the post list.
 * **Clear status.** See the result for each platform in the editor, FB, IG, LI, BS, MA, TH and TB badges in the post list, and a History tab where you can also delete an item's shared posts, on all platforms or only the ones you choose. Failure reasons are written in plain language.
-* **No lost shares.** If a platform is busy or says no, SmokyPost tries again later, and sends you an e-mail when a connection needs to be renewed.
+* **No lost shares.** If a platform is busy or says no, Smoky Post tries again later, and sends you an e-mail when a connection needs to be renewed.
 * **E-mail notifications.** Get an e-mail when a share fails and, if you like, when an item was shared. Send them to one or more addresses, and use your own SMTP account if the e-mails of your site do not arrive.
 * **Works with automated content.** Posts created by other plugins, importers, autoblogs, the REST API and WP-CLI are shared too. You can turn this off, and old imports are skipped.
 * **Any public post type.** Posts, pages, products and more.
