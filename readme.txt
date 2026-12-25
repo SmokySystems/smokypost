@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, bluesky
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.11
+Stable tag: 0.3.12
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -156,6 +156,9 @@ English is the original. Turkish is written and checked by the author, a native 
 
 == Upgrade Notice ==
 
+= 0.3.12 =
+11 new languages: the plugin now speaks 98.
+
 = 0.3.11 =
 24 new languages: the plugin now speaks 87.
 
@@ -277,6 +280,9 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.3.12 =
+* 11 new languages, 98 in total: Javanese, Occitan, Kurdish (Kurmanji), Kyrgyz, Tatar, Cebuano, Gujarati, Marathi, Telugu, Kannada and Malayalam.
 
 = 0.3.11 =
 * 24 new languages, among them Azerbaijani, Uzbek, Malay, Albanian, Bosnian, Persian, Urdu, Thai, Bengali, Tamil, Georgian and Armenian. The plugin now speaks 87 languages.
