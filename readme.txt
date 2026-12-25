@@ -157,8 +157,7 @@ English is the original. Turkish is written and checked by the author, a native 
 == Upgrade Notice ==
 
 = 0.3.11 =
-* 24 new languages, among them Azerbaijani, Uzbek, Malay, Albanian, Bosnian, Persian, Urdu, Thai, Bengali, Tamil, Georgian and Armenian. The plugin now speaks 87 languages.
-* The plugin always shows in the language of your WordPress site; regional variants use the closest language.
+24 new languages: the plugin now speaks 87.
 
 = 0.3.10 =
 Google Business Profile is now available with SmokyPost Pro.
@@ -280,7 +279,8 @@ New: upgrade to a paid plan from the Account tab.
 == Changelog ==
 
 = 0.3.11 =
-24 new languages: the plugin now speaks 87.
+* 24 new languages, among them Azerbaijani, Uzbek, Malay, Albanian, Bosnian, Persian, Urdu, Thai, Bengali, Tamil, Georgian and Armenian. The plugin now speaks 87 languages.
+* The plugin always shows in the language of your WordPress site; regional variants use the closest language.
 
 = 0.3.10 =
 * Google Business Profile is now available with the SmokyPost Pro add-on, and is listed with the Pro features on the Account tab.
