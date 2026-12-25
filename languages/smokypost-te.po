@@ -1,0 +1,1455 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: te\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "ఈ అంశాన్ని షేర్ చేయడానికి మీ పేజీలను కనెక్ట్ చేయండి."
+
+#: assets/js/editor.js:161 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "SmokyPost ను తెరవండి"
+
+#: assets/js/editor.js:179 includes/Admin/Page.php:97
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "ఇంకా పంపుతోంది. కొన్ని నిమిషాల్లో చరిత్ర ట్యాబ్‌ను చూడండి."
+
+#: assets/js/editor.js:239 assets/js/editor.js:262 assets/js/editor.js:307 includes/Api.php:113
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "SmokyPost ను చేరుకోవడం కుదరలేదు. కొన్ని నిమిషాల తర్వాత మళ్లీ ప్రయత్నించండి."
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "ఇప్పుడే వీటికి షేర్ చేయండి:"
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "ప్రచురించినప్పుడు వీటికి షేర్ చేయండి:"
+
+#: assets/js/editor.js:319
+msgid "reconnect needed"
+msgstr "మళ్లీ కనెక్ట్ చేయాలి"
+
+#: assets/js/editor.js:332 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "అనుకూల సందేశం (ఐచ్ఛికం)"
+
+#: assets/js/editor.js:333
+msgid "Leave empty to use your template."
+msgstr "మీ టెంప్లేట్‌ను ఉపయోగించడానికి ఖాళీగా వదిలేయండి."
+
+#: assets/js/editor.js:352
+msgid "Shared to the ticked platforms when you publish."
+msgstr "మీరు ప్రచురించినప్పుడు టిక్ చేసిన ప్లాట్‌ఫారమ్‌లకు షేర్ అవుతుంది."
+
+#: assets/js/editor.js:355
+msgid "Shared automatically when it was published."
+msgstr "ప్రచురించినప్పుడు ఆటోమేటిక్‌గా షేర్ అయింది."
+
+#: assets/js/editor.js:358 includes/Editor.php:232
+msgid "Share now"
+msgstr "ఇప్పుడే షేర్ చేయండి"
+
+#: includes/Admin/Page.php:45 includes/Admin/Page.php:143
+msgid "Settings"
+msgstr "సెట్టింగ్‌లు"
+
+#: includes/Admin/Page.php:47 includes/Admin/Page.php:153 includes/Admin/Page.php:719
+msgid "Buy Pro"
+msgstr "Pro కొనండి"
+
+#: includes/Admin/Page.php:94 includes/Status.php:87
+msgid "Sending…"
+msgstr "పంపుతోంది…"
+
+#: includes/Admin/Page.php:95 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "తొలగిస్తోంది…"
+
+#: includes/Admin/Page.php:96 includes/Editor.php:512
+msgid "Choose at least one platform to delete from."
+msgstr "తొలగించడానికి కనీసం ఒక ప్లాట్‌ఫారమ్‌ను ఎంచుకోండి."
+
+#: includes/Admin/Page.php:134
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "SmokyPost కొత్త వెర్షన్ అవసరం. ప్లగిన్‌ను అప్‌డేట్ చేయండి."
+
+#: includes/Admin/Page.php:142
+msgid "Platforms"
+msgstr "ప్లాట్‌ఫారమ్‌లు"
+
+#: includes/Admin/Page.php:144
+msgid "History"
+msgstr "చరిత్ర"
+
+#: includes/Admin/Page.php:145
+msgid "Notifications"
+msgstr "నోటిఫికేషన్‌లు"
+
+#: includes/Admin/Page.php:146 includes/Admin/Page.php:589
+msgid "Account"
+msgstr "ఖాతా"
+
+#: includes/Admin/Page.php:157
+msgid "Create a free account or sign in first, then buy Pro on the Account tab."
+msgstr "ముందుగా ఉచిత ఖాతాను సృష్టించండి లేదా సైన్ ఇన్ చేయండి, తర్వాత ఖాతా ట్యాబ్‌లో Pro కొనండి."
+
+#: includes/Admin/Page.php:182
+msgid "Terms of Service"
+msgstr "సేవా నిబంధనలు"
+
+#: includes/Admin/Page.php:183
+msgid "Privacy Policy"
+msgstr "గోప్యతా విధానం"
+
+#: includes/Admin/Page.php:184
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "మీ పోస్ట్‌లు, పేజీలను మీ సోషల్ మీడియా ఖాతాలకు ఆటోమేటిక్‌గా షేర్ చేయండి. ఈ వెబ్‌సైట్‌ను కనెక్ట్ చేయడానికి ఉచిత ఖాతాను సృష్టించండి లేదా సైన్ ఇన్ చేయండి."
+
+#: includes/Admin/Page.php:185
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "మీరు కనెక్ట్ చేసినప్పుడు, ఈ వెబ్‌సైట్ తన చిరునామా, WordPress మరియు PHP వెర్షన్‌లు, భాష, టైమ్ జోన్‌ను SmokyPost సేవకు (www.smokypost.com) పంపుతుంది. మీరు షేర్ చేసే ప్రతి అంశం కంటెంట్ అది షేర్ అయినప్పుడు పంపబడుతుంది."
+
+#: includes/Admin/Page.php:189
+msgid "Create a free account"
+msgstr "ఉచిత ఖాతాను సృష్టించండి"
+
+#: includes/Admin/Page.php:191 includes/Admin/Page.php:200 includes/Admin/Page.php:213
+msgid "E-mail"
+msgstr "ఇమెయిల్"
+
+#: includes/Admin/Page.php:192
+msgid "Password (at least 8 characters)"
+msgstr "పాస్‌వర్డ్ (కనీసం 8 అక్షరాలు)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:194
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "నేను %1$s, %2$s అంగీకరిస్తున్నాను."
+
+#: includes/Admin/Page.php:195
+msgid "Create account and connect"
+msgstr "ఖాతాను సృష్టించి కనెక్ట్ చేయండి"
+
+#: includes/Admin/Page.php:198
+msgid "I already have an account"
+msgstr "నాకు ఇప్పటికే ఖాతా ఉంది"
+
+#: includes/Admin/Page.php:201 includes/Admin/Page.php:471
+msgid "Password"
+msgstr "పాస్‌వర్డ్"
+
+#: includes/Admin/Page.php:202
+msgid "Sign in and connect"
+msgstr "సైన్ ఇన్ చేసి కనెక్ట్ చేయండి"
+
+#: includes/Admin/Page.php:205
+msgid "Use a license key instead"
+msgstr "బదులుగా లైసెన్స్ కీని ఉపయోగించండి"
+
+#: includes/Admin/Page.php:208
+msgid "Connect with license key"
+msgstr "లైసెన్స్ కీతో కనెక్ట్ చేయండి"
+
+#: includes/Admin/Page.php:211
+msgid "Forgot your password?"
+msgstr "మీ పాస్‌వర్డ్ మర్చిపోయారా?"
+
+#: includes/Admin/Page.php:214
+msgid "Send reset link"
+msgstr "రీసెట్ లింక్ పంపండి"
+
+#: includes/Admin/Page.php:233
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "ప్రతి ప్లాట్‌ఫారమ్‌ను కనెక్ట్ చేసి, ఈ వెబ్‌సైట్ షేర్ చేసే పేజీ లేదా ఖాతాను ఎంచుకోండి."
+
+#: includes/Admin/Page.php:248
+msgid "Not included in your plan."
+msgstr "మీ ప్లాన్‌లో లేదు."
+
+#: includes/Admin/Page.php:252
+msgid "Temporarily unavailable. Please try again later."
+msgstr "తాత్కాలికంగా అందుబాటులో లేదు. తర్వాత మళ్లీ ప్రయత్నించండి."
+
+#: includes/Admin/Page.php:263
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "కనెక్షన్ గడువు ముగిసింది. షేర్ చేయడం కొనసాగించడానికి మళ్లీ కనెక్ట్ చేయండి."
+
+#: includes/Admin/Page.php:264
+msgid "Connect again"
+msgstr "మళ్లీ కనెక్ట్ చేయండి"
+
+#: includes/Admin/Page.php:267
+msgid "Change"
+msgstr "మార్చండి"
+
+#: includes/Admin/Page.php:269
+msgid "Remove"
+msgstr "తీసివేయండి"
+
+#: includes/Admin/Page.php:273
+msgid "Not connected."
+msgstr "కనెక్ట్ కాలేదు."
+
+#: includes/Admin/Page.php:275 includes/Admin/Page.php:367
+msgid "Connect"
+msgstr "కనెక్ట్ చేయండి"
+
+#: includes/Admin/Page.php:279
+msgid "Choose from your Facebook login"
+msgstr "మీ Facebook లాగిన్ నుండి ఎంచుకోండి"
+
+#: includes/Admin/Page.php:303
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "మీ Facebook పేజీలలో ఒకదానికి మీ టెక్స్ట్, లింక్ పోస్ట్ చేస్తుంది. మీరు Facebook తో సైన్ ఇన్ చేస్తారు."
+
+#: includes/Admin/Page.php:305
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Facebook పేజీకి లింక్ చేసిన Instagram ప్రొఫెషనల్ ఖాతా అవసరం. మీరు Facebook తో సైన్ ఇన్ చేస్తారు."
+
+#: includes/Admin/Page.php:307
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "మీ LinkedIn కంపెనీ పేజీలలో ఒకదానికి మీ టెక్స్ట్, లింక్ పోస్ట్ చేస్తుంది. మీరు LinkedIn తో సైన్ ఇన్ చేస్తారు."
+
+#: includes/Admin/Page.php:309
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "మీ Bluesky ఖాతాకు మీ టెక్స్ట్, హ్యాష్‌ట్యాగ్‌లు, చిత్రంతో లింక్ కార్డ్ పోస్ట్ చేస్తుంది. మీరు మీ హ్యాండిల్, యాప్ పాస్‌వర్డ్‌తో కనెక్ట్ చేస్తారు."
+
+#: includes/Admin/Page.php:311
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "ఏ Mastodon సర్వర్‌లోనైనా ఉన్న మీ Mastodon ఖాతాకు మీ టెక్స్ట్, హ్యాష్‌ట్యాగ్‌లు, లింక్ పోస్ట్ చేస్తుంది. మీ సొంత సర్వర్‌లో SmokyPost ను మీరు ఆమోదిస్తారు."
+
+#: includes/Admin/Page.php:313
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "మీ Threads ప్రొఫైల్‌కు మీ టెక్స్ట్, లింక్ కార్డ్ పోస్ట్ చేస్తుంది. మీరు Threads తో సైన్ ఇన్ చేస్తారు."
+
+#: includes/Admin/Page.php:315
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "మీ Tumblr బ్లాగ్‌లలో ఒకదానికి మీ టెక్స్ట్, ట్యాగ్‌లు, చిత్రంతో లింక్ కార్డ్ పోస్ట్ చేస్తుంది. మీరు Tumblr తో సైన్ ఇన్ చేస్తారు."
+
+#: includes/Admin/Page.php:330
+msgid "Automatic sharing:"
+msgstr "ఆటోమేటిక్ షేరింగ్:"
+
+#: includes/Admin/Page.php:330
+msgid "On"
+msgstr "ఆన్"
+
+#: includes/Admin/Page.php:330
+msgid "Off"
+msgstr "ఆఫ్"
+
+#: includes/Admin/Page.php:331
+msgid "Turn off"
+msgstr "ఆఫ్ చేయండి"
+
+#: includes/Admin/Page.php:331
+msgid "Turn on"
+msgstr "ఆన్ చేయండి"
+
+#: includes/Admin/Page.php:332
+msgid "New items are shared here when they are published."
+msgstr "కొత్త అంశాలు ప్రచురించినప్పుడు ఇక్కడ షేర్ అవుతాయి."
+
+#: includes/Admin/Page.php:332
+msgid "Only shared when you click \"Share now\"."
+msgstr "మీరు \"ఇప్పుడే షేర్ చేయండి\" క్లిక్ చేసినప్పుడు మాత్రమే షేర్ అవుతుంది."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:348
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "మీరు సైన్ ఇన్ అయ్యారు, కానీ మీ ఖాతాల జాబితా రాలేదు: %s"
+
+#: includes/Admin/Page.php:349
+msgid "Try again"
+msgstr "మళ్లీ ప్రయత్నించండి"
+
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:770 includes/Admin/Page.php:826 includes/Editor.php:149 includes/Editor.php:485
+msgid "Cancel"
+msgstr "రద్దు చేయండి"
+
+#: includes/Admin/Page.php:354
+msgid "Connect your account first."
+msgstr "ముందుగా మీ ఖాతాను కనెక్ట్ చేయండి."
+
+#: includes/Admin/Page.php:354
+msgid "Sign in first to see your pages."
+msgstr "మీ పేజీలను చూడటానికి ముందుగా సైన్ ఇన్ చేయండి."
+
+#: includes/Admin/Page.php:355
+msgid "No page or account with posting rights was found for this login."
+msgstr "ఈ లాగిన్‌కు పోస్ట్ చేసే హక్కు ఉన్న పేజీ లేదా ఖాతా కనబడలేదు."
+
+#: includes/Admin/Page.php:357
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "మీ Instagram ఖాతా ప్రొఫెషనల్ ఖాతా అని, మీ Facebook పేజీలలో ఒకదానికి లింక్ అయి ఉందని చూసుకోండి."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:381
+#, php-format
+msgid "(via %s)"
+msgstr "(%s ద్వారా)"
+
+#: includes/Admin/Page.php:386
+msgid "Use this account"
+msgstr "ఈ ఖాతాను ఉపయోగించండి"
+
+#: includes/Admin/Page.php:389
+msgid "Missing a page?"
+msgstr "పేజీ కనబడటం లేదా?"
+
+#: includes/Admin/Page.php:390
+msgid "Sign in with another account"
+msgstr "మరొక ఖాతాతో సైన్ ఇన్ చేయండి"
+
+#: includes/Admin/Page.php:403
+msgid "Content types"
+msgstr "కంటెంట్ రకాలు"
+
+#: includes/Admin/Page.php:407
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "ఈ రకాలు మాత్రమే ఆటోమేటిక్‌గా షేర్ అవుతాయి, ఎడిటర్‌లో వీటికే SmokyPost పెట్టె కనిపిస్తుంది."
+
+#: includes/Admin/Page.php:409
+msgid "Automatic sharing"
+msgstr "ఆటోమేటిక్ షేరింగ్"
+
+#: includes/Admin/Page.php:410
+msgid "Share new items automatically when they are published to:"
+msgstr "కొత్త అంశాలు ప్రచురించినప్పుడు వీటికి ఆటోమేటిక్‌గా షేర్ చేయండి:"
+
+#: includes/Admin/Page.php:412
+msgid "not connected"
+msgstr "కనెక్ట్ కాలేదు"
+
+#: includes/Admin/Page.php:415
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "ఒక ప్లాట్‌ఫారమ్‌కు ఆటోమేటిక్ షేరింగ్ ఆపడానికి దాని టిక్ తీసివేయండి. ఆటోమేటిక్ షేరింగ్‌ను పూర్తిగా ఆఫ్ చేయడానికి అన్ని టిక్‌లు తీసివేయండి. ఎడిటర్‌లో లేదా పోస్ట్ జాబితాలో \"ఇప్పుడే షేర్ చేయండి\" తో ఏ అంశాన్నైనా మీరే షేర్ చేయవచ్చు, ఎడిటర్‌లో ఒక్క అంశానికి ఒక ప్లాట్‌ఫారమ్ టిక్‌ను తీసివేయవచ్చు."
+
+#: includes/Admin/Page.php:417
+msgid "Automatically created items"
+msgstr "ఆటోమేటిక్‌గా సృష్టించిన అంశాలు"
+
+#: includes/Admin/Page.php:417
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "ఇతర ప్లగిన్‌లు, ఇంపోర్టర్‌లు, REST API లేదా WP-CLI ప్రచురించిన అంశాలను కూడా షేర్ చేయండి"
+
+#: includes/Admin/Page.php:418
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "డిఫాల్ట్‌గా ఆన్‌లో ఉంటుంది. కోడ్ సృష్టించిన అంశాలు (ఉదాహరణకు ఆటో బ్లాగ్ లేదా ఫీడ్ ఇంపోర్టర్) పైన ఉన్న ప్లాట్‌ఫారమ్‌లకు షేర్ అవుతాయి. మీరు ఎడిటర్‌లో ప్రచురించినవి మాత్రమే షేర్ చేయాలనుకుంటే దీన్ని ఆఫ్ చేయండి."
+
+#: includes/Admin/Page.php:419
+msgid "Skip imported items older than"
+msgstr "ఇంతకంటే పాత ఇంపోర్ట్ చేసిన అంశాలను దాటవేయండి"
+
+#: includes/Admin/Page.php:419
+msgid "hours"
+msgstr "గంటలు"
+
+#: includes/Admin/Page.php:421
+msgid "Deleting items"
+msgstr "అంశాలను తొలగించడం"
+
+#: includes/Admin/Page.php:421
+msgid "Delete the shared posts when the item is deleted"
+msgstr "అంశాన్ని తొలగించినప్పుడు షేర్ చేసిన పోస్ట్‌లను తొలగించండి"
+
+#: includes/Admin/Page.php:422
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది. మీరు ఒక అంశాన్ని చెత్తబుట్టకు పంపినప్పుడు లేదా తొలగించినప్పుడు, SmokyPost దాని పోస్ట్‌లను Facebook, LinkedIn, Bluesky, Mastodon, Threads, Tumblr నుండి కూడా తీసివేస్తుంది. పోస్ట్‌లను తొలగించడానికి ఇతర యాప్‌లను Instagram అనుమతించదు, కాబట్టి వాటిని Instagram యాప్‌లో తొలగించాలి. అంశాన్ని చెత్తబుట్ట నుండి పునరుద్ధరిస్తే సోషల్ పోస్ట్‌లు తిరిగి రావు."
+
+#: includes/Admin/Page.php:424
+msgid "Message template"
+msgstr "సందేశం టెంప్లేట్"
+
+#: includes/Admin/Page.php:426
+msgid "Placeholders:"
+msgstr "ప్లేస్‌హోల్డర్‌లు:"
+
+#: includes/Admin/Page.php:426
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "ప్రతి ప్లాట్‌ఫారమ్ లింక్‌ను ప్రివ్యూ కార్డ్‌గా జోడిస్తుంది; Instagram లో అది టెక్స్ట్ చివర జోడించబడుతుంది."
+
+#: includes/Admin/Page.php:427
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "{hashtags} కోసం పోస్ట్ ట్యాగ్‌లను హ్యాష్‌ట్యాగ్‌లుగా మార్చండి"
+
+#: includes/Admin/Page.php:429
+msgid "Default image"
+msgstr "డిఫాల్ట్ చిత్రం"
+
+#: includes/Admin/Page.php:430
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "అంశానికి ఫీచర్డ్ చిత్రం, కంటెంట్‌లో చిత్రం లేనప్పుడు ఉపయోగించబడుతుంది. Instagram కు ఎప్పుడూ చిత్రం అవసరం."
+
+#: includes/Admin/Page.php:444
+msgid "E-mail me when"
+msgstr "ఇలా జరిగినప్పుడు నాకు ఇమెయిల్ పంపండి"
+
+#: includes/Admin/Page.php:445
+msgid "a share fails"
+msgstr "షేర్ విఫలమైనప్పుడు"
+
+#: includes/Admin/Page.php:446
+msgid "an item was shared"
+msgstr "అంశం షేర్ అయినప్పుడు"
+
+#: includes/Admin/Page.php:447
+msgid "You get one e-mail per item. A failed share is reported after SmokyPost has tried several times, and the same problem on the same platform is reported once a day. An e-mail that a connection has expired is always sent."
+msgstr "ప్రతి అంశానికి మీకు ఒక ఇమెయిల్ వస్తుంది. SmokyPost చాలాసార్లు ప్రయత్నించిన తర్వాతే విఫలమైన షేర్‌ను తెలియజేస్తుంది, ఒకే ప్లాట్‌ఫారమ్‌లో అదే సమస్యను రోజుకు ఒకసారి తెలియజేస్తుంది. కనెక్షన్ గడువు ముగిసిందనే ఇమెయిల్ ఎప్పుడూ పంపబడుతుంది."
+
+#: includes/Admin/Page.php:449
+msgid "Send e-mails to"
+msgstr "ఇమెయిల్‌లను వీరికి పంపండి"
+
+#. translators: %s: e-mail address
+#: includes/Admin/Page.php:452
+#, php-format
+msgid "Separate several addresses with commas. Leave empty to use the administrator address of this site (%s)."
+msgstr "అనేక చిరునామాలను కామాలతో వేరు చేయండి. ఈ వెబ్‌సైట్ నిర్వాహకుని చిరునామాను (%s) ఉపయోగించడానికి ఖాళీగా వదిలేయండి."
+
+#: includes/Admin/Page.php:454
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Admin/Page.php:455
+msgid "Send SmokyPost e-mails through an SMTP account"
+msgstr "SmokyPost ఇమెయిల్‌లను SMTP ఖాతా ద్వారా పంపండి"
+
+#: includes/Admin/Page.php:456
+msgid "Use this when e-mails from your site do not arrive. Only the e-mails of SmokyPost use this account, other e-mails of your site stay as they are. You do not need a separate SMTP plugin for SmokyPost."
+msgstr "మీ వెబ్‌సైట్ నుండి ఇమెయిల్‌లు చేరకపోతే దీన్ని ఉపయోగించండి. SmokyPost ఇమెయిల్‌లు మాత్రమే ఈ ఖాతాను ఉపయోగిస్తాయి, మీ వెబ్‌సైట్ ఇతర ఇమెయిల్‌లు ఉన్నట్లే ఉంటాయి. SmokyPost కోసం మీకు వేరే SMTP ప్లగిన్ అవసరం లేదు."
+
+#: includes/Admin/Page.php:458
+msgid "SMTP server"
+msgstr "SMTP సర్వర్"
+
+#: includes/Admin/Page.php:459
+msgid "Port"
+msgstr "పోర్ట్"
+
+#: includes/Admin/Page.php:460
+msgid "Encryption"
+msgstr "ఎన్‌క్రిప్షన్"
+
+#: includes/Admin/Page.php:462
+msgid "TLS (usually port 587)"
+msgstr "TLS (సాధారణంగా పోర్ట్ 587)"
+
+#: includes/Admin/Page.php:463
+msgid "SSL (usually port 465)"
+msgstr "SSL (సాధారణంగా పోర్ట్ 465)"
+
+#: includes/Admin/Page.php:464
+msgid "No encryption"
+msgstr "ఎన్‌క్రిప్షన్ లేదు"
+
+#: includes/Admin/Page.php:469
+msgid "Username"
+msgstr "వినియోగదారు పేరు"
+
+#: includes/Admin/Page.php:473
+msgid "The password is set in wp-config.php."
+msgstr "పాస్‌వర్డ్ wp-config.phpలో సెట్ చేయబడింది."
+
+#: includes/Admin/Page.php:477
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "పాస్‌వర్డ్ సేవ్ అయి ఉంది. అలాగే ఉంచడానికి దీన్ని ఖాళీగా వదిలేయండి."
+
+#: includes/Admin/Page.php:477
+msgid "Remove the saved password"
+msgstr "సేవ్ చేసిన పాస్‌వర్డ్‌ను తీసివేయండి"
+
+#: includes/Admin/Page.php:479
+msgid "The password is stored encrypted and never shown again. For Gmail and Outlook use an app password."
+msgstr "పాస్‌వర్డ్ గుప్తీకరించి నిల్వ చేయబడుతుంది, మళ్లీ ఎప్పుడూ చూపించబడదు. Gmail, Outlook కోసం యాప్ పాస్‌వర్డ్‌ను ఉపయోగించండి."
+
+#: includes/Admin/Page.php:483
+msgid "From e-mail"
+msgstr "పంపినవారి ఇమెయిల్"
+
+#: includes/Admin/Page.php:484
+msgid "Most providers only accept an address that belongs to the account."
+msgstr "చాలా ప్రొవైడర్‌లు ఖాతాకు చెందిన చిరునామాను మాత్రమే అంగీకరిస్తారు."
+
+#: includes/Admin/Page.php:485
+msgid "From name"
+msgstr "పంపినవారి పేరు"
+
+#: includes/Admin/Page.php:488
+msgid "Save Changes"
+msgstr "మార్పులను సేవ్ చేయండి"
+
+#: includes/Admin/Page.php:489
+msgid "Send a test e-mail"
+msgstr "పరీక్ష ఇమెయిల్ పంపండి"
+
+#: includes/Admin/Page.php:490
+msgid "The test e-mail saves the values above first and then uses them."
+msgstr "పరీక్ష ఇమెయిల్ ముందుగా పై విలువలను సేవ్ చేసి, తర్వాత వాటిని ఉపయోగిస్తుంది."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:505
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "గత %d రోజు షేర్‌లు."
+msgstr[1] "గత %d రోజుల షేర్‌లు."
+
+#: includes/Admin/Page.php:517
+msgid "Date"
+msgstr "తేదీ"
+
+#: includes/Admin/Page.php:517
+msgid "Item"
+msgstr "అంశం"
+
+#: includes/Admin/Page.php:517
+msgid "Result"
+msgstr "ఫలితం"
+
+#: includes/Admin/Page.php:538
+msgid "Nothing shared yet."
+msgstr "ఇంకా ఏదీ షేర్ కాలేదు."
+
+#: includes/Admin/Page.php:547
+msgid "Clear history"
+msgstr "చరిత్రను తుడిచివేయండి"
+
+#: includes/Admin/Page.php:547
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "మీరు ఎంచుకున్న తేదీల చరిత్రను తుడిచివేయాలా, లేక మొత్తాన్నా? ఇప్పటికే షేర్ అయినవి మీ సోషల్ ఖాతాల్లో ఉంటాయి. తుడిచివేసిన అంశాలు ఈ జాబితాలో కనిపించవు."
+
+#: includes/Admin/Page.php:549
+msgid "From"
+msgstr "నుండి"
+
+#: includes/Admin/Page.php:551
+msgid "To"
+msgstr "వరకు"
+
+#: includes/Admin/Page.php:554
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "మొదటి అంశం నుండి ప్రారంభించడానికి లేదా ఈరోజుతో ముగించడానికి తేదీని ఖాళీగా వదిలేయండి."
+
+#: includes/Admin/Page.php:555
+msgid "Clear these dates"
+msgstr "ఈ తేదీలను తుడిచివేయండి"
+
+#: includes/Admin/Page.php:555
+msgid "Clear all history"
+msgstr "మొత్తం చరిత్రను తుడిచివేయండి"
+
+#: includes/Admin/Page.php:565 includes/Admin/Page.php:565
+msgid "Day"
+msgstr "రోజు"
+
+#: includes/Admin/Page.php:569 includes/Admin/Page.php:569
+msgid "Month"
+msgstr "నెల"
+
+#: includes/Admin/Page.php:573 includes/Admin/Page.php:573
+msgid "Year"
+msgstr "సంవత్సరం"
+
+#: includes/Admin/Page.php:590 includes/Admin/Page.php:702
+msgid "Plan"
+msgstr "ప్లాన్"
+
+#: includes/Admin/Page.php:591
+msgid "License key"
+msgstr "లైసెన్స్ కీ"
+
+#: includes/Admin/Page.php:592
+msgid "Shared today"
+msgstr "ఈరోజు షేర్ అయినవి"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:595 includes/Admin/Page.php:598
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%2$d అంశాల్లో %1$d"
+
+#: includes/Admin/Page.php:601
+msgid "This site"
+msgstr "ఈ వెబ్‌సైట్"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site"
+msgstr "ఈ వెబ్‌సైట్‌ను డిస్‌కనెక్ట్ చేయండి"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "ఈ వెబ్‌సైట్‌ను SmokyPost నుండి డిస్‌కనెక్ట్ చేయాలా? మీరు మళ్లీ సైన్ ఇన్ చేసే వరకు షేరింగ్ ఆగిపోతుంది."
+
+#: includes/Admin/Page.php:608
+msgid "Yes, disconnect"
+msgstr "అవును, డిస్‌కనెక్ట్ చేయండి"
+
+#: includes/Admin/Page.php:617
+msgid "How Pro works"
+msgstr "Pro ఎలా పనిచేస్తుంది"
+
+#: includes/Admin/Page.php:618
+msgid "Pay securely through Paddle."
+msgstr "Paddle ద్వారా సురక్షితంగా చెల్లించండి."
+
+#: includes/Admin/Page.php:619
+msgid "Download SmokyPost Pro with the button below."
+msgstr "కింది బటన్‌తో SmokyPost Pro ను డౌన్‌లోడ్ చేయండి."
+
+#: includes/Admin/Page.php:619
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "ఈ పేజీకి తిరిగి రండి. \"SmokyPost Pro ను డౌన్‌లోడ్ చేయండి\" బటన్ కనిపిస్తుంది, అదే లింక్‌ను మీకు ఇమెయిల్ కూడా చేస్తాము."
+
+#: includes/Admin/Page.php:620
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "ప్లగిన్‌లు > కొత్తది జోడించండి > ప్లగిన్‌ను అప్‌లోడ్ చేయండి కింద దాన్ని ఇన్‌స్టాల్ చేసి యాక్టివేట్ చేయండి. మీ లైసెన్స్ ఆటోమేటిక్‌గా గుర్తించబడుతుంది, నమోదు చేయాల్సిన కీ ఏదీ లేదు."
+
+#: includes/Admin/Page.php:621
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro అనేది SmokyPost తో కలిసి పనిచేసే రెండవ ప్లగిన్: రెండింటినీ యాక్టివ్‌గా ఉంచండి. దీనికి దాదాపు ఒక నిమిషం పడుతుంది. మీ మొదటి చెల్లింపు నుండి 14 రోజుల్లోపు పూర్తి వాపసు."
+
+#: includes/Admin/Page.php:635
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "మీ చెల్లింపు ఇక్కడ కనిపించడానికి మామూలు కంటే ఎక్కువ సమయం పడుతోంది. కొన్ని నిమిషాల తర్వాత ఈ పేజీని రీలోడ్ చేయండి. ఒక గంట తర్వాత కూడా మీ ప్లాన్ ఉచితంగానే ఉంటే, info@smokypost.com కు రాయండి."
+
+#: includes/Admin/Page.php:639
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "చెల్లింపు అందింది. మీ ప్లాన్ కాసేపట్లో యాక్టివ్ అవుతుంది, ఈ పేజీ తానే మళ్లీ తనిఖీ చేస్తుంది."
+
+#: includes/Admin/Page.php:651
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:654
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s ఇన్‌స్టాల్ అయి యాక్టివ్‌గా ఉంది."
+
+#: includes/Admin/Page.php:655
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "దాని సెట్టింగ్‌లు SmokyPost > Pro కింద, క్యాలెండర్ SmokyPost > క్యాలెండర్ కింద ఉన్నాయి. అది తానే అప్‌డేట్ అవుతుంది."
+
+#: includes/Admin/Page.php:662
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro ఇన్‌స్టాల్ అయింది కానీ యాక్టివ్‌గా లేదు. ప్లగిన్‌ల పేజీలో దాన్ని యాక్టివేట్ చేయండి."
+
+#: includes/Admin/Page.php:662
+msgid "Open Plugins"
+msgstr "ప్లగిన్‌లను తెరవండి"
+
+#: includes/Admin/Page.php:667
+msgid "Download SmokyPost Pro"
+msgstr "SmokyPost Pro ను డౌన్‌లోడ్ చేయండి"
+
+#: includes/Admin/Page.php:668
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "లింక్ ఒక గంట పనిచేస్తుంది. మీరు ఎప్పుడైనా ఇక్కడికి తిరిగి వచ్చి కొత్తది పొందవచ్చు."
+
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1320 includes/Api.php:134
+msgid "Something went wrong. Please try again."
+msgstr "ఏదో తప్పు జరిగింది. మళ్లీ ప్రయత్నించండి."
+
+#: includes/Admin/Page.php:697
+msgid "Plans"
+msgstr "ప్లాన్‌లు"
+
+#: includes/Admin/Page.php:702
+msgid "Sites"
+msgstr "వెబ్‌సైట్‌లు"
+
+#: includes/Admin/Page.php:702
+msgid "Items per day"
+msgstr "రోజుకు అంశాలు"
+
+#: includes/Admin/Page.php:702
+msgid "Price"
+msgstr "ధర"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:714
+#, php-format
+msgid "%s per year"
+msgstr "సంవత్సరానికి %s"
+
+#: includes/Admin/Page.php:716
+msgid "Current plan"
+msgstr "ప్రస్తుత ప్లాన్"
+
+#: includes/Admin/Page.php:719
+msgid "Switch to this plan"
+msgstr "ఈ ప్లాన్‌కు మారండి"
+
+#: includes/Admin/Page.php:719
+msgid "Upgrade"
+msgstr "అప్‌గ్రేడ్ చేయండి"
+
+#: includes/Admin/Page.php:724
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "చెల్లింపులను Paddle సురక్షితంగా నిర్వహిస్తుంది. ధరలు US డాలర్లలో ఉన్నాయి, వర్తించే చోట చెక్‌అవుట్‌లో పన్నులు జోడించబడతాయి."
+
+#: includes/Admin/Page.php:726
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "ప్లాన్ మార్పు వెంటనే అమలవుతుంది. ఏదైనా వసూలు చేసే ముందు మీరు ఖచ్చితమైన మొత్తాన్ని చూసి నిర్ధారిస్తారు."
+
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:830
+msgid "Manage subscription"
+msgstr "సభ్యత్వాన్ని నిర్వహించండి"
+
+#: includes/Admin/Page.php:739
+msgid "Queue and calendar"
+msgstr "వరుస మరియు క్యాలెండర్"
+
+#: includes/Admin/Page.php:740
+msgid "Automatic re-sharing"
+msgstr "ఆటోమేటిక్ మళ్లీ షేరింగ్"
+
+#: includes/Admin/Page.php:741
+msgid "Different text for each platform"
+msgstr "ప్రతి ప్లాట్‌ఫారమ్‌కు వేరే టెక్స్ట్"
+
+#: includes/Admin/Page.php:742
+msgid "Connection links for clients"
+msgstr "క్లయింట్‌ల కోసం కనెక్షన్ లింక్‌లు"
+
+#: includes/Admin/Page.php:757
+msgid "Cancel and refund"
+msgstr "రద్దు చేసి వాపసు పొందండి"
+
+#: includes/Admin/Page.php:759
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "మీ మొదటి చెల్లింపు నుండి 14 రోజుల్లోపు వాపసు లభిస్తుంది. సభ్యత్వాన్ని నిర్వహించండి ద్వారా ఎప్పుడైనా పునరుద్ధరణను ఆపవచ్చు."
+
+#: includes/Admin/Page.php:760 includes/Admin/Page.php:771
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "చెల్లింపు గురించి ప్రశ్నలు ఉన్నాయా? info@smokypost.com కు రాయండి."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:766
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "%s వరకు మీరు రద్దు చేసి పూర్తి వాపసు పొందవచ్చు."
+
+#: includes/Admin/Page.php:768
+msgid "Cancel and get a refund"
+msgstr "రద్దు చేసి వాపసు పొందండి"
+
+#: includes/Admin/Page.php:768
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "మీ సభ్యత్వాన్ని రద్దు చేసి పూర్తి వాపసు పొందాలా? మీరు చెల్లించిన మొత్తం మీరు ఉపయోగించిన కార్డ్‌కు తిరిగి వస్తుంది. మీరు వాడిన రోజులకు ఏమీ తగ్గించరు. మీ ప్లాన్ వెంటనే ముగుస్తుంది, ఈ వెబ్‌సైట్ ఉచిత ప్లాన్‌కు తిరిగి వెళ్తుంది."
+
+#: includes/Admin/Page.php:770
+msgid "Yes, cancel and refund"
+msgstr "అవును, రద్దు చేసి వాపసు ఇవ్వండి"
+
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+msgid "Starter"
+msgstr "స్టార్టర్"
+
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:786 includes/Admin/Page.php:870
+msgid "Agency"
+msgstr "ఏజెన్సీ"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:795
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "%s ప్లాన్‌కు మారండి"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:801
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "మీరు చెల్లించిన కార్డ్ (%2$s) నుండి ఈరోజు %1$s వసూలు చేయబడుతుంది."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:804
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "మీరు చెల్లించిన కార్డ్ నుండి ఈరోజు %s వసూలు చేయబడుతుంది."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:809
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "మీ తదుపరి పునరుద్ధరణ తేదీ %s గానే ఉంటుంది."
+
+#: includes/Admin/Page.php:812
+msgid "Nothing is charged today."
+msgstr "ఈరోజు ఏమీ వసూలు చేయబడదు."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:816
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "ధర తేడా %s న మీ తదుపరి పునరుద్ధరణలో జమ చేయబడుతుంది."
+
+#: includes/Admin/Page.php:818
+msgid "The price difference is credited at your next renewal."
+msgstr "ధర తేడా మీ తదుపరి పునరుద్ధరణలో జమ చేయబడుతుంది."
+
+#: includes/Admin/Page.php:821
+msgid "Shall we continue?"
+msgstr "కొనసాగించాలా?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:824
+#, php-format
+msgid "Yes, charge %s"
+msgstr "అవును, %s వసూలు చేయండి"
+
+#: includes/Admin/Page.php:824
+msgid "Yes, switch plan"
+msgstr "అవును, ప్లాన్ మార్చండి"
+
+#: includes/Admin/Page.php:828
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "వేరే కార్డ్‌తో చెల్లించాలనుకుంటున్నారా? సభ్యత్వాన్ని నిర్వహించండి తెరిచి, మీ చెల్లింపు పద్ధతిని అప్‌డేట్ చేసి, తర్వాత మళ్లీ ప్లాన్‌ను మార్చండి."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:856
+#, php-format
+msgid "ending in %s"
+msgstr "చివరి అంకెలు %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:859
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s, చివరి అంకెలు %2$s"
+
+#: includes/Admin/Page.php:867
+msgid "Free"
+msgstr "ఉచితం"
+
+#: includes/Admin/Page.php:885
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "మీ ఇమెయిల్ చిరునామాను నిర్ధారించే వరకు షేరింగ్ నిలిపివేయబడింది."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:887
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "మీ ఇమెయిల్ చిరునామాను నిర్ధారించండి. లేకపోతే %d రోజులో షేరింగ్ ఆగిపోతుంది."
+msgstr[1] "మీ ఇమెయిల్ చిరునామాను నిర్ధారించండి. లేకపోతే %d రోజుల్లో షేరింగ్ ఆగిపోతుంది."
+
+#: includes/Admin/Page.php:890
+msgid "Send the link again"
+msgstr "లింక్‌ను మళ్లీ పంపండి"
+
+#: includes/Admin/Page.php:923
+msgid "Bluesky handle"
+msgstr "Bluesky హ్యాండిల్"
+
+#: includes/Admin/Page.php:924
+msgid "App password"
+msgstr "యాప్ పాస్‌వర్డ్"
+
+#: includes/Admin/Page.php:925
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "మీ ప్రధాన Bluesky పాస్‌వర్డ్‌ను కాకుండా యాప్ పాస్‌వర్డ్‌ను ఉపయోగించండి. దాన్ని ఇలాంటి యాప్‌లు మాత్రమే ఉపయోగించగలవు, మీరు ఎప్పుడైనా Bluesky లో దాన్ని తొలగించవచ్చు."
+
+#: includes/Admin/Page.php:926
+msgid "How do I get an app password?"
+msgstr "యాప్ పాస్‌వర్డ్‌ను ఎలా పొందాలి?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:927
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "%s తెరవండి (లేదా Bluesky లో Settings > Privacy and security > App passwords)."
+
+#: includes/Admin/Page.php:928
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "\"Add App Password\" క్లిక్ చేసి దానికి SmokyPost అని పేరు పెట్టండి."
+
+#: includes/Admin/Page.php:929
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Bluesky చూపించే పాస్‌వర్డ్‌ను కాపీ చేసి ఇక్కడ పేస్ట్ చేయండి."
+
+#: includes/Admin/Page.php:935
+msgid "Your Mastodon server"
+msgstr "మీ Mastodon సర్వర్"
+
+#: includes/Admin/Page.php:936
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "మీ ఖాతా ఉన్న సర్వర్ చిరునామా, ఉదాహరణకు mastodon.social, లేదా @name@mastodon.social వంటి మీ పూర్తి పేరు. ఆ సర్వర్‌లో మీరు SmokyPost ను ఆమోదిస్తారు."
+
+#: includes/Admin/Page.php:975
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "సైన్ ఇన్ అయ్యారు. ఇప్పుడు ఈ వెబ్‌సైట్ షేర్ చేసే ఖాతాను ఎంచుకోండి."
+
+#: includes/Admin/Page.php:977
+msgid "The sign-in was cancelled."
+msgstr "సైన్ ఇన్ రద్దు చేయబడింది."
+
+#: includes/Admin/Page.php:978
+msgid "The sign-in did not work. Please try again."
+msgstr "సైన్ ఇన్ పనిచేయలేదు. మళ్లీ ప్రయత్నించండి."
+
+#: includes/Admin/Page.php:994
+msgid "Good to know:"
+msgstr "తెలుసుకోవాల్సినది:"
+
+#: includes/Admin/Page.php:994
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost కొత్త పోస్ట్‌లను ప్రచురించినప్పుడు ఆటోమేటిక్‌గా షేర్ చేస్తుంది, ఇతర ప్లగిన్‌లు, ఇంపోర్టర్‌లు లేదా REST API సృష్టించిన పోస్ట్‌లను కూడా. ప్రతి ప్లాట్‌ఫారమ్‌కు ఆటోమేటిక్ షేరింగ్‌ను కింద దాని కార్డ్‌లో లేదా సెట్టింగ్‌లలో ఆన్ లేదా ఆఫ్ చేయవచ్చు."
+
+#: includes/Admin/Page.php:996
+msgid "Got it"
+msgstr "అర్థమైంది"
+
+#: includes/Admin/Page.php:996
+msgid "Open settings"
+msgstr "సెట్టింగ్‌లను తెరవండి"
+
+#: includes/Admin/Page.php:1008
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost దాదాపు సిద్ధంగా ఉంది."
+
+#: includes/Admin/Page.php:1008
+msgid "Connect this site"
+msgstr "ఈ వెబ్‌సైట్‌ను కనెక్ట్ చేయండి"
+
+#: includes/Admin/Page.php:1021
+msgid "You are not allowed to do this."
+msgstr "దీన్ని చేయడానికి మీకు అనుమతి లేదు."
+
+#: includes/Admin/Page.php:1067 includes/Admin/Page.php:1135
+msgid "Please enter a valid e-mail address."
+msgstr "సరైన ఇమెయిల్ చిరునామాను నమోదు చేయండి."
+
+#: includes/Admin/Page.php:1069
+msgid "Please enter your password."
+msgstr "మీ పాస్‌వర్డ్‌ను నమోదు చేయండి."
+
+#: includes/Admin/Page.php:1071
+msgid "Please use a password with at least 8 characters."
+msgstr "కనీసం 8 అక్షరాల పాస్‌వర్డ్‌ను ఉపయోగించండి."
+
+#: includes/Admin/Page.php:1073
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "సేవా నిబంధనలు, గోప్యతా విధానాన్ని అంగీకరించండి."
+
+#: includes/Admin/Page.php:1096
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "మీ ఖాతా సిద్ధంగా ఉంది, ఈ వెబ్‌సైట్ కనెక్ట్ అయింది. మీ చిరునామాను నిర్ధారించడానికి మేము మీకు ఇమెయిల్ పంపాము."
+
+#: includes/Admin/Page.php:1112
+msgid "Signed in. This site is connected."
+msgstr "సైన్ ఇన్ అయ్యారు. ఈ వెబ్‌సైట్ కనెక్ట్ అయింది."
+
+#: includes/Admin/Page.php:1118
+msgid "Please enter your license key."
+msgstr "మీ లైసెన్స్ కీని నమోదు చేయండి."
+
+#: includes/Admin/Page.php:1129
+msgid "License activated. This site is connected."
+msgstr "లైసెన్స్ యాక్టివేట్ అయింది. ఈ వెబ్‌సైట్ కనెక్ట్ అయింది."
+
+#: includes/Admin/Page.php:1138
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "ఈ చిరునామాతో ఖాతా ఉంటే, పాస్‌వర్డ్ రీసెట్ చేయడానికి లింక్ పంపాము."
+
+#: includes/Admin/Page.php:1146
+msgid "This site is disconnected from SmokyPost."
+msgstr "ఈ వెబ్‌సైట్ SmokyPost నుండి డిస్‌కనెక్ట్ అయింది."
+
+#: includes/Admin/Page.php:1171
+msgid "Please choose valid dates."
+msgstr "సరైన తేదీలను ఎంచుకోండి."
+
+#: includes/Admin/Page.php:1175
+msgid "The first date must be before the last date."
+msgstr "మొదటి తేదీ చివరి తేదీ కంటే ముందు ఉండాలి."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1189
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "చరిత్ర నుండి %d అంశం తుడిచివేయబడింది."
+msgstr[1] "చరిత్ర నుండి %d అంశాలు తుడిచివేయబడ్డాయి."
+
+#: includes/Admin/Page.php:1189
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "తుడిచివేయడానికి ఏమీ లేదు. ఇంకా పంపుతున్న అంశాలు జాబితాలో ఉంటాయి."
+
+#: includes/Admin/Page.php:1197
+msgid "We sent the confirmation link again."
+msgstr "నిర్ధారణ లింక్‌ను మళ్లీ పంపాము."
+
+#: includes/Admin/Page.php:1247
+msgid "Connected. Now choose the account this site shares to."
+msgstr "కనెక్ట్ అయింది. ఇప్పుడు ఈ వెబ్‌సైట్ షేర్ చేసే ఖాతాను ఎంచుకోండి."
+
+#: includes/Admin/Page.php:1282
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "ఆ ప్లాన్ మార్పు గడువు ముగిసింది. ప్లాన్‌ను మళ్లీ ఎంచుకోండి."
+
+#: includes/Admin/Page.php:1294
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "మీ ప్లాన్ మారుతోంది. ఇక్కడ కనిపించడానికి ఒక నిమిషం పట్టవచ్చు."
+
+#: includes/Admin/Page.php:1311
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "మీ వాపసు అభ్యర్థించబడింది, మీ సభ్యత్వం రద్దయింది. మీరు చెల్లించిన కార్డ్‌కు Paddle డబ్బును తిరిగి పంపుతుంది; కనిపించడానికి కొన్ని రోజులు పట్టవచ్చు."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1333
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s ఇప్పుడు %2$s కు కనెక్ట్ అయింది."
+
+#: includes/Admin/Page.php:1349 includes/Admin/Page.php:1359
+msgid "Settings saved."
+msgstr "సెట్టింగ్‌లు సేవ్ అయ్యాయి."
+
+#: includes/Admin/Page.php:1367
+msgid "SmokyPost test e-mail"
+msgstr "SmokyPost పరీక్ష ఇమెయిల్"
+
+#: includes/Admin/Page.php:1368
+msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
+msgstr "ఇది SmokyPost నుండి పరీక్ష ఇమెయిల్. మీరు దీన్ని చదవగలిగితే, SmokyPost ఇమెయిల్‌లు మీకు చేరుతున్నాయి."
+
+#. translators: %s: e-mail addresses
+#: includes/Admin/Page.php:1372
+#, php-format
+msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
+msgstr "పరీక్ష ఇమెయిల్ %s కు పంపబడింది. మీ ఇన్‌బాక్స్, స్పామ్ ఫోల్డర్‌ను చూడండి."
+
+#. translators: %s: error from the mail server
+#: includes/Admin/Page.php:1379
+#, php-format
+msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
+msgstr "పరీక్ష ఇమెయిల్‌ను పంపడం కుదరలేదు: %s సర్వర్, పోర్ట్, ఎన్‌క్రిప్షన్‌ను తనిఖీ చేయండి."
+
+#: includes/Admin/Page.php:1380
+msgid "The test e-mail could not be sent. Check the server, port and encryption."
+msgstr "పరీక్ష ఇమెయిల్‌ను పంపడం కుదరలేదు. సర్వర్, పోర్ట్, ఎన్‌క్రిప్షన్‌ను తనిఖీ చేయండి."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1395
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "%s కు ఆటోమేటిక్ షేరింగ్ ఆన్‌లో ఉంది."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1397
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "%s కు ఆటోమేటిక్ షేరింగ్ ఆఫ్‌లో ఉంది."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "షేర్ కాలేదు"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "SmokyPost తో షేర్ చేయండి"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d అంశం షేరింగ్ వరుసలో చేరింది."
+msgstr[1] "%d అంశాలు షేరింగ్ వరుసలో చేరాయి."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d అంశాన్ని షేర్ చేయడం కుదరలేదు; SmokyPost కాలమ్ చూడండి."
+msgstr[1] "%d అంశాలను షేర్ చేయడం కుదరలేదు; SmokyPost కాలమ్ చూడండి."
+
+#: includes/Api.php:92
+msgid "This site is not connected to SmokyPost yet."
+msgstr "ఈ వెబ్‌సైట్ ఇంకా SmokyPost కు కనెక్ట్ కాలేదు."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "షేర్ చేయాల్సిన చిత్రం"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "షేర్ చేయడానికి ఎంచుకున్నది"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "మరొక చిత్రాన్ని ఎంచుకోండి"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "చిత్రాన్ని ఎంచుకోండి"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "ఆటోమేటిక్ ఎంపికను ఉపయోగించండి"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "ఈ అంశంలోని చిత్రాలు:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "ఈ చిత్రాన్ని ఉపయోగించండి"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "ఈ అంశాన్ని అప్‌డేట్ చేస్తే అది మళ్లీ షేర్ కాదు. షేర్ చేయడానికి \"ఇప్పుడే షేర్ చేయండి\" క్లిక్ చేయండి."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "ఫీచర్డ్ చిత్రం"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "కంటెంట్‌లోని మొదటి చిత్రం (ఈ అంశానికి ఫీచర్డ్ చిత్రం లేదు)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "SmokyPost సెట్టింగ్‌లలోని డిఫాల్ట్ చిత్రం (ఈ అంశానికి చిత్రం లేదు)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram కు చిత్రం అవసరం, ఈ అంశానికి చిత్రం లేదు. ఫీచర్డ్ చిత్రాన్ని లేదా కంటెంట్‌లో చిత్రాన్ని జోడించండి, లేకపోతే ఇది Instagram కు షేర్ కాదు."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "షేర్ చేసే సమయం (ఐచ్ఛికం)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "ఫార్మాట్: %1$s, మీ వెబ్‌సైట్ సమయం ప్రకారం (%2$s). వెంటనే షేర్ చేయడానికి ఖాళీగా వదిలేయండి."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "ఇది సరైన తేదీ, సమయం కాదు. YYYY-MM-DD HH:MM ఫార్మాట్‌ను ఉపయోగించండి, ఉదాహరణకు 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "షెడ్యూల్ చేయండి"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "షెడ్యూల్ చేసిన షేర్‌ను రద్దు చేయండి"
+
+#: includes/Editor.php:147 includes/Editor.php:477
+msgid "Delete shared posts"
+msgstr "షేర్ చేసిన పోస్ట్‌లను తొలగించండి"
+
+#: includes/Editor.php:148 includes/Editor.php:484
+msgid "Yes, delete"
+msgstr "అవును, తొలగించండి"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "మార్పు అమలు కావడానికి అంశాన్ని సేవ్ చేయండి."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:542
+msgid "You are not allowed to share this item."
+msgstr "ఈ అంశాన్ని షేర్ చేయడానికి మీకు అనుమతి లేదు."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "షేర్ చేయడానికి ఏమీ లేదు: కనెక్ట్ అయిన ఒక ప్లాట్‌ఫారమ్‌నైనా ఎంచుకోండి."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "పంపుతోంది… మీరు ఈ పేజీని వదిలి వెళ్లవచ్చు, షేరింగ్ నేపథ్యంలో కొనసాగుతుంది."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "%s కు షెడ్యూల్ అయింది. మీరు ఈ పేజీని వదిలి వెళ్లవచ్చు."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "ఈ అంశానికి ఏదీ షెడ్యూల్ కాలేదు."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "షెడ్యూల్ చేసిన షేర్ రద్దయింది."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "రద్దు చేయడానికి ఏమీ లేదు: అది ఇప్పటికే పంపబడింది."
+
+#: includes/Editor.php:455
+msgid "Choose where to delete the shared posts. The item itself stays on your site."
+msgstr "షేర్ చేసిన పోస్ట్‌లను ఎక్కడ తొలగించాలో ఎంచుకోండి. అంశం మాత్రం మీ వెబ్‌సైట్‌లో ఉంటుంది."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:458 includes/Editor.php:522
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "%s లోని పోస్ట్‌లను ఇక్కడి నుండి తొలగించలేరు. వాటిని యాప్‌లో మీరే తొలగించండి."
+
+#: includes/Editor.php:497
+msgid "You are not allowed to change this item."
+msgstr "ఈ అంశాన్ని మార్చడానికి మీకు అనుమతి లేదు."
+
+#: includes/Editor.php:503
+msgid "There is nothing to delete for this item."
+msgstr "ఈ అంశానికి తొలగించడానికి ఏమీ లేదు."
+
+#: includes/Editor.php:519
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "తొలగిస్తోంది… మీరు ఈ పేజీని వదిలి వెళ్లవచ్చు, ఇది నేపథ్యంలో కొనసాగుతుంది."
+
+#: includes/Editor.php:562
+msgid "Finished, but something failed. See below."
+msgstr "పూర్తయింది, కానీ ఏదో విఫలమైంది. కింద చూడండి."
+
+#: includes/Editor.php:562
+msgid "Done."
+msgstr "పూర్తయింది."
+
+#. translators: %s: platform name
+#: includes/Notifier.php:92
+#, php-format
+msgid "Connect %s again"
+msgstr "%s ను మళ్లీ కనెక్ట్ చేయండి"
+
+#. translators: 1: platform name, 2: link
+#: includes/Notifier.php:94
+#, php-format
+msgid "The connection to %1$s has expired, so new items cannot be shared there. Connect it again: %2$s"
+msgstr "%1$s కనెక్షన్ గడువు ముగిసింది, కాబట్టి కొత్త అంశాలను అక్కడ షేర్ చేయలేము. దాన్ని మళ్లీ కనెక్ట్ చేయండి: %2$s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:107
+#, php-format
+msgid "Could not share: %s"
+msgstr "షేర్ చేయడం కుదరలేదు: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:109
+#, php-format
+msgid "\"%s\" could not be shared everywhere:"
+msgstr "\"%s\" ను అన్ని చోట్లా షేర్ చేయడం కుదరలేదు:"
+
+#. translators: %s: item title
+#: includes/Notifier.php:113
+#, php-format
+msgid "Shared: %s"
+msgstr "షేర్ అయింది: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:115
+#, php-format
+msgid "\"%s\" was shared:"
+msgstr "\"%s\" షేర్ అయింది:"
+
+#: includes/Notifier.php:140
+msgid "SmokyPost: daily limit reached"
+msgstr "SmokyPost: రోజువారీ పరిమితి చేరుకుంది"
+
+#: includes/Notifier.php:141
+msgid "The daily limit of your plan is reached. The remaining items are shared after midnight."
+msgstr "మీ ప్లాన్ రోజువారీ పరిమితి చేరుకుంది. మిగిలిన అంశాలు అర్ధరాత్రి తర్వాత షేర్ అవుతాయి."
+
+#. translators: %s: link
+#: includes/Notifier.php:191
+#, php-format
+msgid "Open the item: %s"
+msgstr "అంశాన్ని తెరవండి: %s"
+
+#. translators: %s: link
+#: includes/Notifier.php:193
+#, php-format
+msgid "History: %s"
+msgstr "చరిత్ర: %s"
+
+#. translators: 1: site name, 2: link
+#: includes/Notifier.php:240
+#, php-format
+msgid "You get this e-mail because SmokyPost notifications are on for %1$s. Change who gets them, or turn them off, here: %2$s"
+msgstr "%1$s కు SmokyPost నోటిఫికేషన్‌లు ఆన్‌లో ఉన్నందున మీకు ఈ ఇమెయిల్ వచ్చింది. వాటిని ఎవరు పొందాలో ఇక్కడ మార్చండి లేదా ఆఫ్ చేయండి: %2$s"
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "ప్రతి 5 నిమిషాలకు (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Instagram కు షేర్ కాలేదు: Instagram కు చిత్రం అవసరం, ఈ అంశానికి చిత్రం లేదు. ఫీచర్డ్ చిత్రాన్ని లేదా కంటెంట్‌లో చిత్రాన్ని జోడించండి."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "షేర్ కాలేదు: చిత్రం అవసరం"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "షేర్ అయింది (యాప్‌లో మీరే తొలగించండి)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "షేర్ అయింది"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "విఫలమైంది: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "విఫలమైంది"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "రద్దయింది"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "తీసివేస్తోంది…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "తీసివేయబడింది"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "తీసివేయడం కుదరలేదు: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "తీసివేయడం కుదరలేదు"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "వేచి ఉంది: రోజువారీ పరిమితి చేరుకుంది, అర్ధరాత్రి తర్వాత షేర్ అవుతుంది"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "వేచి ఉంది: మీ ఇమెయిల్ చిరునామాను నిర్ధారించండి"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "%s కు షెడ్యూల్ అయింది"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "త్వరలో మళ్లీ ప్రయత్నిస్తుంది"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "వరుసలో ఉంది"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "కనెక్షన్ గడువు ముగిసింది. SmokyPost లో మళ్లీ కనెక్ట్ చేయండి."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "ఈ ప్లాట్‌ఫారమ్‌కు ఏ పేజీ లేదా ఖాతా ఎంచుకోలేదు."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "ఈ వెబ్‌సైట్ ఇక SmokyPost కు కనెక్ట్ అయి లేదు."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "మీ SmokyPost ఖాతా లేదా లైసెన్స్ యాక్టివ్‌గా లేదు."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "ఈ ప్లాట్‌ఫారమ్ మీ ప్లాన్‌లో లేదు."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "ప్లాట్‌ఫారమ్ పోస్ట్‌ను అనుమతించలేదు. మీరు ఇంకా పేజీ నిర్వాహకులేనా అని చూసి మళ్లీ కనెక్ట్ చేయండి."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "ప్లాట్‌ఫారమ్ ఈ పోస్ట్‌ను నిరోధించింది."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "ప్లాట్‌ఫారమ్ ఈ పోస్ట్‌ను నకలుగా భావించి తిరస్కరించింది."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram కు చిత్రం అవసరం. ఫీచర్డ్ చిత్రాన్ని జోడించండి."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "ప్లాట్‌ఫారమ్ ఈ చిత్రాన్ని ఉపయోగించలేకపోయింది. కనీసం 600 పిక్సెల్‌ల వెడల్పు ఉన్న JPEG లేదా PNG చిత్రంతో ప్రయత్నించండి."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "చిత్రాన్ని చదవడం కుదరలేదు. JPEG, PNG లేదా WebP చిత్రాన్ని ఉపయోగించండి."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "చిత్రం చాలా చిన్నది. కనీసం 600 పిక్సెల్‌ల వెడల్పు ఉన్న చిత్రాన్ని ఉపయోగించండి."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost మీ వెబ్‌సైట్ నుండి చిత్రాన్ని డౌన్‌లోడ్ చేయలేకపోయింది."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "చిత్రాన్ని సిద్ధం చేయడం కుదరలేదు."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "ప్లాట్‌ఫారమ్ అందుబాటులో లేదు. SmokyPost చాలాసార్లు ప్రయత్నించింది."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "ప్లాట్‌ఫారమ్‌ను చేరుకోవడం కుదరలేదు. SmokyPost చాలాసార్లు ప్రయత్నించింది."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram చిత్రాన్ని సమయానికి అంగీకరించలేదు."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "ప్లాట్‌ఫారమ్ పోస్ట్‌ను తిరస్కరించింది."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "ఈ పోస్ట్‌ను ప్రచురించిన ఖాతా ఇప్పుడు కనెక్ట్ అయి లేదు. ప్లాట్‌ఫారమ్‌లో పోస్ట్‌ను మీరే తొలగించండి."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "ఈ పోస్ట్‌ను ఆటోమేటిక్‌గా తొలగించలేము. ప్లాట్‌ఫారమ్‌లో దాన్ని మీరే తొలగించండి."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share"
+msgstr "SmokyPost – సోషల్ ఆటో షేర్"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "కొత్త, పాత పోస్ట్‌లు, పేజీలను మీ సోషల్ మీడియా ఖాతాలకు ఆటోమేటిక్‌గా షేర్ చేయండి. డెవలపర్ ఖాతాలు లేదా API కీలు అవసరం లేదు."
