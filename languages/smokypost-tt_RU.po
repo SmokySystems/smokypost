@@ -1,0 +1,1450 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyPost\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokypost\n"
+"Language: tt_RU\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: assets/js/editor.js:160 includes/Editor.php:199
+msgid "Connect your pages to share this item."
+msgstr "Бу язма белән уртаклашу өчен битләрегезне тоташтырыгыз."
+
+#: assets/js/editor.js:161 includes/Editor.php:199
+msgid "Open SmokyPost"
+msgstr "SmokyPostны ачу"
+
+#: assets/js/editor.js:179 includes/Admin/Page.php:97
+msgid "Still sending. Check the History tab in a few minutes."
+msgstr "Әле җибәрелә. Берничә минуттан Тарих кыстыргычын карагыз."
+
+#: assets/js/editor.js:239 assets/js/editor.js:262 assets/js/editor.js:307 includes/Api.php:113
+msgid "SmokyPost could not be reached. Please try again in a few minutes."
+msgstr "SmokyPost белән элемтәгә кереп булмады. Берничә минуттан кабатлап карагыз."
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share now to:"
+msgstr "Хәзер уртаклашу:"
+
+#: assets/js/editor.js:317 includes/Editor.php:208
+msgid "Share when published to:"
+msgstr "Бастырылганда уртаклашу:"
+
+#: assets/js/editor.js:319
+msgid "reconnect needed"
+msgstr "яңадан тоташтырырга кирәк"
+
+#: assets/js/editor.js:332 includes/Editor.php:214
+msgid "Custom message (optional)"
+msgstr "Махсус хәбәр (мәҗбүри түгел)"
+
+#: assets/js/editor.js:333
+msgid "Leave empty to use your template."
+msgstr "Шаблоныгызны куллану өчен буш калдырыгыз."
+
+#: assets/js/editor.js:352
+msgid "Shared to the ticked platforms when you publish."
+msgstr "Сез бастырганда билгеләнгән платформаларда уртаклашыла."
+
+#: assets/js/editor.js:355
+msgid "Shared automatically when it was published."
+msgstr "Бастырылганда автомат рәвештә уртаклашылды."
+
+#: assets/js/editor.js:358 includes/Editor.php:232
+msgid "Share now"
+msgstr "Хәзер уртаклашу"
+
+#: includes/Admin/Page.php:45 includes/Admin/Page.php:143
+msgid "Settings"
+msgstr "Көйләүләр"
+
+#: includes/Admin/Page.php:47 includes/Admin/Page.php:153 includes/Admin/Page.php:719
+msgid "Buy Pro"
+msgstr "Pro сатып алу"
+
+#: includes/Admin/Page.php:94 includes/Status.php:87
+msgid "Sending…"
+msgstr "Җибәрелә…"
+
+#: includes/Admin/Page.php:95 includes/Editor.php:150
+msgid "Deleting…"
+msgstr "Бетерелә…"
+
+#: includes/Admin/Page.php:96 includes/Editor.php:512
+msgid "Choose at least one platform to delete from."
+msgstr "Бетерү өчен кимендә бер платформа сайлагыз."
+
+#: includes/Admin/Page.php:134
+msgid "A newer version of SmokyPost is required. Please update the plugin."
+msgstr "SmokyPostның яңарак версиясе кирәк. Плагинны яңартыгыз."
+
+#: includes/Admin/Page.php:142
+msgid "Platforms"
+msgstr "Платформалар"
+
+#: includes/Admin/Page.php:144
+msgid "History"
+msgstr "Тарих"
+
+#: includes/Admin/Page.php:145
+msgid "Notifications"
+msgstr "Белдерүләр"
+
+#: includes/Admin/Page.php:146 includes/Admin/Page.php:589
+msgid "Account"
+msgstr "Аккаунт"
+
+#: includes/Admin/Page.php:157
+msgid "Create a free account or sign in first, then buy Pro on the Account tab."
+msgstr "Башта бушлай аккаунт ачыгыз яки керегез, аннары Аккаунт кыстыргычында Pro сатып алыгыз."
+
+#: includes/Admin/Page.php:182
+msgid "Terms of Service"
+msgstr "Куллану шартлары"
+
+#: includes/Admin/Page.php:183
+msgid "Privacy Policy"
+msgstr "Хосусыйлык сәясәте"
+
+#: includes/Admin/Page.php:184
+msgid "Share your posts and pages to your social media accounts automatically. Create a free account or sign in to connect this site."
+msgstr "Язмаларыгыз һәм битләрегез белән социаль челтәрләрдәге аккаунтларыгызда автомат рәвештә уртаклашыгыз. Бу сайтны тоташтыру өчен бушлай аккаунт ачыгыз яки керегез."
+
+#: includes/Admin/Page.php:185
+msgid "When you connect, this site sends its address, WordPress and PHP versions, language and time zone to the SmokyPost service (www.smokypost.com). The content of each item you share is sent when it is shared."
+msgstr "Тоташканда бу сайт үзенең адресын, WordPress һәм PHP версияләрен, телен һәм сәгать поясын SmokyPost хезмәтенә (www.smokypost.com) җибәрә. Сез уртаклашкан һәр язманың эчтәлеге уртаклашу вакытында җибәрелә."
+
+#: includes/Admin/Page.php:189
+msgid "Create a free account"
+msgstr "Бушлай аккаунт ачу"
+
+#: includes/Admin/Page.php:191 includes/Admin/Page.php:200 includes/Admin/Page.php:213
+msgid "E-mail"
+msgstr "Электрон почта"
+
+#: includes/Admin/Page.php:192
+msgid "Password (at least 8 characters)"
+msgstr "Серсүз (кимендә 8 символ)"
+
+#. translators: 1: Terms of Service link, 2: Privacy Policy link
+#: includes/Admin/Page.php:194
+#, php-format
+msgid "I accept the %1$s and the %2$s."
+msgstr "%1$s һәм %2$s белән килешәм."
+
+#: includes/Admin/Page.php:195
+msgid "Create account and connect"
+msgstr "Аккаунт ачып тоташтыру"
+
+#: includes/Admin/Page.php:198
+msgid "I already have an account"
+msgstr "Минем аккаунтым бар"
+
+#: includes/Admin/Page.php:201 includes/Admin/Page.php:471
+msgid "Password"
+msgstr "Серсүз"
+
+#: includes/Admin/Page.php:202
+msgid "Sign in and connect"
+msgstr "Кереп тоташтыру"
+
+#: includes/Admin/Page.php:205
+msgid "Use a license key instead"
+msgstr "Моның урынына лицензия ачкычын куллану"
+
+#: includes/Admin/Page.php:208
+msgid "Connect with license key"
+msgstr "Лицензия ачкычы белән тоташтыру"
+
+#: includes/Admin/Page.php:211
+msgid "Forgot your password?"
+msgstr "Серсүзегезне оныттыгызмы?"
+
+#: includes/Admin/Page.php:214
+msgid "Send reset link"
+msgstr "Торгызу сылтамасын җибәрү"
+
+#: includes/Admin/Page.php:233
+msgid "Connect each platform and choose the page or account this site shares to."
+msgstr "Һәр платформаны тоташтырып, бу сайт уртаклаша торган битне яки аккаунтны сайлагыз."
+
+#: includes/Admin/Page.php:248
+msgid "Not included in your plan."
+msgstr "Тарифыгызга керми."
+
+#: includes/Admin/Page.php:252
+msgid "Temporarily unavailable. Please try again later."
+msgstr "Вакытлыча мөмкин түгел. Соңрак кабатлап карагыз."
+
+#: includes/Admin/Page.php:263
+msgid "The connection has expired. Connect again to keep sharing."
+msgstr "Тоташу вакыты чыккан. Уртаклашуны дәвам итү өчен яңадан тоташтырыгыз."
+
+#: includes/Admin/Page.php:264
+msgid "Connect again"
+msgstr "Яңадан тоташтыру"
+
+#: includes/Admin/Page.php:267
+msgid "Change"
+msgstr "Үзгәртү"
+
+#: includes/Admin/Page.php:269
+msgid "Remove"
+msgstr "Алып ташлау"
+
+#: includes/Admin/Page.php:273
+msgid "Not connected."
+msgstr "Тоташмаган."
+
+#: includes/Admin/Page.php:275 includes/Admin/Page.php:367
+msgid "Connect"
+msgstr "Тоташтыру"
+
+#: includes/Admin/Page.php:279
+msgid "Choose from your Facebook login"
+msgstr "Facebook аккаунтыгыздан сайлау"
+
+#: includes/Admin/Page.php:303
+msgid "Posts your text and a link to one of your Facebook Pages. You sign in with Facebook."
+msgstr "Текстыгызны һәм сылтаманы Facebook битләрегезнең берсендә бастыра. Facebook аша керәсез."
+
+#: includes/Admin/Page.php:305
+msgid "Needs an Instagram professional account linked to a Facebook Page. You sign in with Facebook."
+msgstr "Facebook битенә бәйләнгән профессиональ Instagram аккаунты кирәк. Facebook аша керәсез."
+
+#: includes/Admin/Page.php:307
+msgid "Posts your text and a link to one of your LinkedIn company pages. You sign in with LinkedIn."
+msgstr "Текстыгызны һәм сылтаманы LinkedIn компания битләрегезнең берсендә бастыра. LinkedIn аша керәсез."
+
+#: includes/Admin/Page.php:309
+msgid "Posts your text, hashtags and a link card with the picture to your Bluesky account. You connect with your handle and an app password."
+msgstr "Текстыгызны, хэштегларны һәм рәсемле сылтама карточкасын Bluesky аккаунтыгызда бастыра. Кулланучы исемегез һәм кушымта серсүзе белән тоташасыз."
+
+#: includes/Admin/Page.php:311
+msgid "Posts your text, hashtags and a link to your Mastodon account on any Mastodon server. You approve SmokyPost on your own server."
+msgstr "Текстыгызны, хэштегларны һәм сылтаманы теләсә кайсы Mastodon серверындагы аккаунтыгызда бастыра. SmokyPostка үз серверыгызда рөхсәт бирәсез."
+
+#: includes/Admin/Page.php:313
+msgid "Posts your text and a link card to your Threads profile. You sign in with Threads."
+msgstr "Текстыгызны һәм сылтама карточкасын Threads профилегездә бастыра. Threads аша керәсез."
+
+#: includes/Admin/Page.php:315
+msgid "Posts your text, tags and a link card with the picture to one of your Tumblr blogs. You sign in with Tumblr."
+msgstr "Текстыгызны, тегларны һәм рәсемле сылтама карточкасын Tumblr блогларыгызның берсендә бастыра. Tumblr аша керәсез."
+
+#: includes/Admin/Page.php:330
+msgid "Automatic sharing:"
+msgstr "Автомат уртаклашу:"
+
+#: includes/Admin/Page.php:330
+msgid "On"
+msgstr "Кабызылган"
+
+#: includes/Admin/Page.php:330
+msgid "Off"
+msgstr "Сүндерелгән"
+
+#: includes/Admin/Page.php:331
+msgid "Turn off"
+msgstr "Сүндерү"
+
+#: includes/Admin/Page.php:331
+msgid "Turn on"
+msgstr "Кабызу"
+
+#: includes/Admin/Page.php:332
+msgid "New items are shared here when they are published."
+msgstr "Яңа язмалар бастырылганда монда уртаклашыла."
+
+#: includes/Admin/Page.php:332
+msgid "Only shared when you click \"Share now\"."
+msgstr "\"Хәзер уртаклашу\" төймәсенә басканда гына уртаклашыла."
+
+#. translators: %s: reason
+#: includes/Admin/Page.php:348
+#, php-format
+msgid "You are signed in, but your accounts could not be listed: %s"
+msgstr "Сез кердегез, ләкин аккаунтларыгыз исемлеген алып булмады: %s"
+
+#: includes/Admin/Page.php:349
+msgid "Try again"
+msgstr "Кабатлап карау"
+
+#: includes/Admin/Page.php:349 includes/Admin/Page.php:387 includes/Admin/Page.php:555 includes/Admin/Page.php:608 includes/Admin/Page.php:770 includes/Admin/Page.php:826 includes/Editor.php:149 includes/Editor.php:485
+msgid "Cancel"
+msgstr "Баш тарту"
+
+#: includes/Admin/Page.php:354
+msgid "Connect your account first."
+msgstr "Башта аккаунтыгызны тоташтырыгыз."
+
+#: includes/Admin/Page.php:354
+msgid "Sign in first to see your pages."
+msgstr "Битләрегезне күрү өчен башта керегез."
+
+#: includes/Admin/Page.php:355
+msgid "No page or account with posting rights was found for this login."
+msgstr "Бу аккаунтта бастыру хокукы булган бит яки аккаунт табылмады."
+
+#: includes/Admin/Page.php:357
+msgid "Check that your Instagram account is a professional account and is linked to one of your Facebook Pages."
+msgstr "Instagram аккаунтыгызның профессиональ булуын һәм Facebook битләрегезнең берсенә бәйләнгәнен тикшерегез."
+
+#. translators: %s: name of the person who signed in
+#: includes/Admin/Page.php:381
+#, php-format
+msgid "(via %s)"
+msgstr "(%s аша)"
+
+#: includes/Admin/Page.php:386
+msgid "Use this account"
+msgstr "Бу аккаунтны куллану"
+
+#: includes/Admin/Page.php:389
+msgid "Missing a page?"
+msgstr "Битегез күренмиме?"
+
+#: includes/Admin/Page.php:390
+msgid "Sign in with another account"
+msgstr "Башка аккаунт белән керү"
+
+#: includes/Admin/Page.php:403
+msgid "Content types"
+msgstr "Эчтәлек төрләре"
+
+#: includes/Admin/Page.php:407
+msgid "Only these types are shared automatically and get the SmokyPost box in the editor."
+msgstr "Шушы төрләр генә автомат рәвештә уртаклашыла һәм мөхәррирдә SmokyPost тартмасын ала."
+
+#: includes/Admin/Page.php:409
+msgid "Automatic sharing"
+msgstr "Автомат уртаклашу"
+
+#: includes/Admin/Page.php:410
+msgid "Share new items automatically when they are published to:"
+msgstr "Яңа язмаларны бастырылганда автомат рәвештә уртаклашу:"
+
+#: includes/Admin/Page.php:412
+msgid "not connected"
+msgstr "тоташмаган"
+
+#: includes/Admin/Page.php:415
+msgid "Untick a platform to stop automatic sharing to it. Untick all to turn automatic sharing off. You can still share any item yourself with \"Share now\" in the editor or the post list, and untick a platform for a single item in the editor."
+msgstr "Платформага автомат уртаклашуны туктату өчен аның билгесен алыгыз. Автомат уртаклашуны тулысынча сүндерү өчен барлык билгеләрне алыгыз. Теләсә кайсы язманы мөхәррирдәге яки язмалар исемлегендәге \"Хәзер уртаклашу\" белән үзегез уртаклаша аласыз, ә бер генә язма өчен платформа билгесен мөхәррирдә алып була."
+
+#: includes/Admin/Page.php:417
+msgid "Automatically created items"
+msgstr "Автомат рәвештә ясалган язмалар"
+
+#: includes/Admin/Page.php:417
+msgid "Also share items published by other plugins, importers, the REST API or WP-CLI"
+msgstr "Башка плагиннар, импортлаучылар, REST API яки WP-CLI бастырган язмаларны да уртаклашу"
+
+#: includes/Admin/Page.php:418
+msgid "On by default. Items created by code (for example an autoblog or a feed importer) are shared to the platforms above. Turn this off if you only want to share what you publish in the editor."
+msgstr "Алдан кабызылган. Код белән ясалган язмалар (мәсәлән, автоблог яки тасма импортлаучы) өстәге платформаларда уртаклашыла. Мөхәррирдә бастырганыгызны гына уртаклашырга теләсәгез, моны сүндерегез."
+
+#: includes/Admin/Page.php:419
+msgid "Skip imported items older than"
+msgstr "Моннан иске импортланган язмаларны калдырып китү:"
+
+#: includes/Admin/Page.php:419
+msgid "hours"
+msgstr "сәгать"
+
+#: includes/Admin/Page.php:421
+msgid "Deleting items"
+msgstr "Язмаларны бетерү"
+
+#: includes/Admin/Page.php:421
+msgid "Delete the shared posts when the item is deleted"
+msgstr "Язма бетерелгәндә уртаклашылган постларны да бетерү"
+
+#: includes/Admin/Page.php:422
+msgid "Off by default. When you move an item to the trash or delete it, SmokyPost also removes its posts from Facebook, LinkedIn, Bluesky, Mastodon, Threads and Tumblr. Instagram does not allow other apps to delete posts, so those have to be deleted in the Instagram app. Restoring an item from the trash does not bring the social posts back."
+msgstr "Алдан сүндерелгән. Язманы чүп савытына салганда яки бетергәндә, SmokyPost аның постларын Facebook, LinkedIn, Bluesky, Mastodon, Threads һәм Tumblrдан да алып ташлый. Instagram башка кушымталарга постларны бетерергә рөхсәт итми, шуңа аларны Instagram кушымтасында бетерергә кирәк. Язманы чүп савытыннан торгызу социаль челтәр постларын кире кайтармый."
+
+#: includes/Admin/Page.php:424
+msgid "Message template"
+msgstr "Хәбәр шаблоны"
+
+#: includes/Admin/Page.php:426
+msgid "Placeholders:"
+msgstr "Урын биләүчеләр:"
+
+#: includes/Admin/Page.php:426
+msgid "The link is added by each platform as a preview card; on Instagram it is added to the end of the text."
+msgstr "Сылтаманы һәр платформа алдан карау карточкасы итеп өсти; Instagramда ул текст ахырына өстәлә."
+
+#: includes/Admin/Page.php:427
+msgid "Turn post tags into hashtags for {hashtags}"
+msgstr "{hashtags} өчен язма тегларын хэштегларга әйләндерү"
+
+#: includes/Admin/Page.php:429
+msgid "Default image"
+msgstr "Алдан сайланган рәсем"
+
+#: includes/Admin/Page.php:430
+msgid "Used when an item has no featured image and no image in its content. Instagram always needs an image."
+msgstr "Язманың төп рәсеме дә, эчтәлегендә рәсеме дә булмаганда кулланыла. Instagram өчен һәрвакыт рәсем кирәк."
+
+#: includes/Admin/Page.php:444
+msgid "E-mail me when"
+msgstr "Миңа хат җибәрү:"
+
+#: includes/Admin/Page.php:445
+msgid "a share fails"
+msgstr "уртаклашу уңышсыз булганда"
+
+#: includes/Admin/Page.php:446
+msgid "an item was shared"
+msgstr "язма уртаклашылганда"
+
+#: includes/Admin/Page.php:447
+msgid "You get one e-mail per item. A failed share is reported after SmokyPost has tried several times, and the same problem on the same platform is reported once a day. An e-mail that a connection has expired is always sent."
+msgstr "Һәр язма өчен бер хат аласыз. Уңышсыз уртаклашу турында SmokyPost берничә тапкыр тырышып караганнан соң хәбәр ителә, ә бер үк платформадагы бер үк проблема турында көнгә бер тапкыр. Тоташу вакыты чыгуы турындагы хат һәрвакыт җибәрелә."
+
+#: includes/Admin/Page.php:449
+msgid "Send e-mails to"
+msgstr "Хатларны җибәрү адресы"
+
+#. translators: %s: e-mail address
+#: includes/Admin/Page.php:452
+#, php-format
+msgid "Separate several addresses with commas. Leave empty to use the administrator address of this site (%s)."
+msgstr "Берничә адресны өтер белән аерыгыз. Бу сайт администраторы адресын (%s) куллану өчен буш калдырыгыз."
+
+#: includes/Admin/Page.php:454
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Admin/Page.php:455
+msgid "Send SmokyPost e-mails through an SMTP account"
+msgstr "SmokyPost хатларын SMTP аккаунты аша җибәрү"
+
+#: includes/Admin/Page.php:456
+msgid "Use this when e-mails from your site do not arrive. Only the e-mails of SmokyPost use this account, other e-mails of your site stay as they are. You do not need a separate SMTP plugin for SmokyPost."
+msgstr "Сайтыгыздан хатлар барып җитмәсә, моны кулланыгыз. Бу аккаунтны SmokyPost хатлары гына куллана, сайтыгызның башка хатлары элеккечә кала. SmokyPost өчен аерым SMTP плагины кирәкми."
+
+#: includes/Admin/Page.php:458
+msgid "SMTP server"
+msgstr "SMTP серверы"
+
+#: includes/Admin/Page.php:459
+msgid "Port"
+msgstr "Порт"
+
+#: includes/Admin/Page.php:460
+msgid "Encryption"
+msgstr "Шифрлау"
+
+#: includes/Admin/Page.php:462
+msgid "TLS (usually port 587)"
+msgstr "TLS (гадәттә 587 порты)"
+
+#: includes/Admin/Page.php:463
+msgid "SSL (usually port 465)"
+msgstr "SSL (гадәттә 465 порты)"
+
+#: includes/Admin/Page.php:464
+msgid "No encryption"
+msgstr "Шифрлаусыз"
+
+#: includes/Admin/Page.php:469
+msgid "Username"
+msgstr "Кулланучы исеме"
+
+#: includes/Admin/Page.php:473
+msgid "The password is set in wp-config.php."
+msgstr "Серсүз wp-config.php файлында куелган."
+
+#: includes/Admin/Page.php:477
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "Серсүз сакланган. Калдыру өчен буш калдырыгыз."
+
+#: includes/Admin/Page.php:477
+msgid "Remove the saved password"
+msgstr "Сакланган серсүзне бетерү"
+
+#: includes/Admin/Page.php:479
+msgid "The password is stored encrypted and never shown again. For Gmail and Outlook use an app password."
+msgstr "Серсүз шифрланып саклана һәм башка күрсәтелми. Gmail һәм Outlook өчен кушымта серсүзен кулланыгыз."
+
+#: includes/Admin/Page.php:483
+msgid "From e-mail"
+msgstr "Җибәрүче адресы"
+
+#: includes/Admin/Page.php:484
+msgid "Most providers only accept an address that belongs to the account."
+msgstr "Күпчелек хезмәтләр аккаунтка караган адресны гына кабул итә."
+
+#: includes/Admin/Page.php:485
+msgid "From name"
+msgstr "Җибәрүче исеме"
+
+#: includes/Admin/Page.php:488
+msgid "Save Changes"
+msgstr "Үзгәрешләрне саклау"
+
+#: includes/Admin/Page.php:489
+msgid "Send a test e-mail"
+msgstr "Сынау хаты җибәрү"
+
+#: includes/Admin/Page.php:490
+msgid "The test e-mail saves the values above first and then uses them."
+msgstr "Сынау хаты башта өстәге кыйммәтләрне саклый, аннары аларны куллана."
+
+#. translators: %d: number of days
+#: includes/Admin/Page.php:505
+#, php-format
+msgid "Shares of the last %d day."
+msgid_plural "Shares of the last %d days."
+msgstr[0] "Соңгы %d көндәге уртаклашулар."
+
+#: includes/Admin/Page.php:517
+msgid "Date"
+msgstr "Дата"
+
+#: includes/Admin/Page.php:517
+msgid "Item"
+msgstr "Элемент"
+
+#: includes/Admin/Page.php:517
+msgid "Result"
+msgstr "Нәтиҗә"
+
+#: includes/Admin/Page.php:538
+msgid "Nothing shared yet."
+msgstr "Әлегә берни дә уртаклашылмаган."
+
+#: includes/Admin/Page.php:547
+msgid "Clear history"
+msgstr "Тарихны чистарту"
+
+#: includes/Admin/Page.php:547
+msgid "Clear the history for the dates you choose, or all of it? What was already shared stays on your social accounts. Cleared items no longer show in this list."
+msgstr "Сайланган көннәрнең тарихын чистартыргамы, әллә барысынмы? Инде уртаклашылганнар социаль аккаунтларыгызда кала. Чистартылган язмалар бу исемлектә башка күренми."
+
+#: includes/Admin/Page.php:549
+msgid "From"
+msgstr "Башлап"
+
+#: includes/Admin/Page.php:551
+msgid "To"
+msgstr "Кадәр"
+
+#: includes/Admin/Page.php:554
+msgid "Leave the date empty to start at the first item or end today."
+msgstr "Беренче язмадан башлау яки бүген тәмамлау өчен датаны буш калдырыгыз."
+
+#: includes/Admin/Page.php:555
+msgid "Clear these dates"
+msgstr "Бу көннәрне чистарту"
+
+#: includes/Admin/Page.php:555
+msgid "Clear all history"
+msgstr "Бөтен тарихны чистарту"
+
+#: includes/Admin/Page.php:565 includes/Admin/Page.php:565
+msgid "Day"
+msgstr "Көн"
+
+#: includes/Admin/Page.php:569 includes/Admin/Page.php:569
+msgid "Month"
+msgstr "Ай"
+
+#: includes/Admin/Page.php:573 includes/Admin/Page.php:573
+msgid "Year"
+msgstr "Ел"
+
+#: includes/Admin/Page.php:590 includes/Admin/Page.php:702
+msgid "Plan"
+msgstr "Тариф"
+
+#: includes/Admin/Page.php:591
+msgid "License key"
+msgstr "Лицензия ачкычы"
+
+#: includes/Admin/Page.php:592
+msgid "Shared today"
+msgstr "Бүген уртаклашылды"
+
+#. translators: 1: items used, 2: daily limit
+#: includes/Admin/Page.php:595 includes/Admin/Page.php:598
+#, php-format
+msgid "%1$d of %2$d items"
+msgstr "%2$d язманың %1$d"
+
+#: includes/Admin/Page.php:601
+msgid "This site"
+msgstr "Бу сайт"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site"
+msgstr "Бу сайтны аеру"
+
+#: includes/Admin/Page.php:606
+msgid "Disconnect this site from SmokyPost? Sharing stops until you sign in again."
+msgstr "Бу сайтны SmokyPostтан аерыргамы? Яңадан кергәнче уртаклашу туктый."
+
+#: includes/Admin/Page.php:608
+msgid "Yes, disconnect"
+msgstr "Әйе, аеру"
+
+#: includes/Admin/Page.php:617
+msgid "How Pro works"
+msgstr "Pro ничек эшли"
+
+#: includes/Admin/Page.php:618
+msgid "Pay securely through Paddle."
+msgstr "Paddle аша куркынычсыз түләгез."
+
+#: includes/Admin/Page.php:619
+msgid "Download SmokyPost Pro with the button below."
+msgstr "Астагы төймә белән SmokyPost Pro йөкләп алыгыз."
+
+#: includes/Admin/Page.php:619
+msgid "Come back to this page. A \"Download SmokyPost Pro\" button appears, and we e-mail you the same link."
+msgstr "Бу биткә кире килегез. \"SmokyPost Pro йөкләп алу\" төймәсе пәйда була, шул ук сылтаманы сезгә почта аша да җибәрәбез."
+
+#: includes/Admin/Page.php:620
+msgid "Install it under Plugins > Add New > Upload Plugin and activate it. Your license is picked up automatically, there is no key to enter."
+msgstr "Аны Плагиннар > Яңа өстәү > Плагинны йөкләү бүлегендә урнаштырып, активлаштырыгыз. Лицензиягез автомат рәвештә таныла, ачкыч кертергә кирәкми."
+
+#: includes/Admin/Page.php:621
+msgid "SmokyPost Pro is a second plugin that works together with SmokyPost: keep both active. It takes about a minute. Full refund within 14 days of your first payment."
+msgstr "SmokyPost Pro ул SmokyPost белән бергә эшли торган икенче плагин: икесен дә актив тотыгыз. Бу якынча бер минут ала. Беренче түләүдән соң 14 көн эчендә акча тулысынча кайтарыла."
+
+#: includes/Admin/Page.php:635
+msgid "Your payment is taking longer than usual to show here. Reload this page in a few minutes. If your plan is still Free after an hour, write to info@smokypost.com."
+msgstr "Түләвегез монда күренгәнче гадәттәгедән озаграк вакыт үтә. Берничә минуттан битне яңадан йөкләгез. Бер сәгатьтән соң да тарифыгыз Free булып калса, info@smokypost.com адресына языгыз."
+
+#: includes/Admin/Page.php:639
+msgid "Payment received. Your plan will be active in a moment, this page checks again by itself."
+msgstr "Түләү алынды. Тарифыгыз бераздан активлашачак, бу бит үзе яңадан тикшерә."
+
+#: includes/Admin/Page.php:651
+msgid "SmokyPost Pro"
+msgstr "SmokyPost Pro"
+
+#. translators: %s: version number
+#: includes/Admin/Page.php:654
+#, php-format
+msgid "SmokyPost Pro %s is installed and active."
+msgstr "SmokyPost Pro %s урнаштырылган һәм актив."
+
+#: includes/Admin/Page.php:655
+msgid "Its settings are under SmokyPost > Pro, the calendar under SmokyPost > Calendar. It updates itself."
+msgstr "Аның көйләүләре SmokyPost > Pro бүлегендә, календаре SmokyPost > Календарь бүлегендә. Ул үзе яңара."
+
+#: includes/Admin/Page.php:662
+msgid "SmokyPost Pro is installed but not active. Activate it on the Plugins page."
+msgstr "SmokyPost Pro урнаштырылган, ләкин актив түгел. Аны Плагиннар битендә активлаштырыгыз."
+
+#: includes/Admin/Page.php:662
+msgid "Open Plugins"
+msgstr "Плагиннарны ачу"
+
+#: includes/Admin/Page.php:667
+msgid "Download SmokyPost Pro"
+msgstr "SmokyPost Pro йөкләп алу"
+
+#: includes/Admin/Page.php:668
+msgid "The link works for an hour. You can come back here and get a new one any time."
+msgstr "Сылтама бер сәгать эшли. Теләсә кайчан монда кайтып, яңасын ала аласыз."
+
+#: includes/Admin/Page.php:678 includes/Admin/Page.php:1320 includes/Api.php:134
+msgid "Something went wrong. Please try again."
+msgstr "Нидер килеп чыкмады. Кабатлап карагыз."
+
+#: includes/Admin/Page.php:697
+msgid "Plans"
+msgstr "Тарифлар"
+
+#: includes/Admin/Page.php:702
+msgid "Sites"
+msgstr "Сайтлар"
+
+#: includes/Admin/Page.php:702
+msgid "Items per day"
+msgstr "Көнгә язмалар"
+
+#: includes/Admin/Page.php:702
+msgid "Price"
+msgstr "Бәя"
+
+#. translators: %s: price, for example $39
+#: includes/Admin/Page.php:714
+#, php-format
+msgid "%s per year"
+msgstr "елына %s"
+
+#: includes/Admin/Page.php:716
+msgid "Current plan"
+msgstr "Хәзерге тариф"
+
+#: includes/Admin/Page.php:719
+msgid "Switch to this plan"
+msgstr "Бу тарифка күчү"
+
+#: includes/Admin/Page.php:719
+msgid "Upgrade"
+msgstr "Югарырак тарифка күчү"
+
+#: includes/Admin/Page.php:724
+msgid "Payments are handled securely by Paddle. Prices are in US dollars, taxes are added at checkout where they apply."
+msgstr "Түләүләрне Paddle куркынычсыз эшкәртә. Бәяләр АКШ долларында, салымнар кирәк булганда түләү вакытында өстәлә."
+
+#: includes/Admin/Page.php:726
+msgid "A plan change applies right away. You will see the exact amount and confirm it before anything is charged."
+msgstr "Тарифны үзгәртү шунда ук гамәлгә керә. Акча алынганчы төгәл сумманы күреп раслыйсыз."
+
+#: includes/Admin/Page.php:728 includes/Admin/Page.php:830
+msgid "Manage subscription"
+msgstr "Язылу белән идарә итү"
+
+#: includes/Admin/Page.php:739
+msgid "Queue and calendar"
+msgstr "Чират һәм календарь"
+
+#: includes/Admin/Page.php:740
+msgid "Automatic re-sharing"
+msgstr "Автомат яңадан уртаклашу"
+
+#: includes/Admin/Page.php:741
+msgid "Different text for each platform"
+msgstr "Һәр платформа өчен башка текст"
+
+#: includes/Admin/Page.php:742
+msgid "Connection links for clients"
+msgstr "Клиентлар өчен тоташтыру сылтамалары"
+
+#: includes/Admin/Page.php:757
+msgid "Cancel and refund"
+msgstr "Баш тарту һәм акчаны кайтару"
+
+#: includes/Admin/Page.php:759
+msgid "Refunds are available within 14 days of your first payment. You can stop the renewal at any time from Manage subscription."
+msgstr "Акчаны беренче түләүдән соң 14 көн эчендә кайтарып була. Озайтуны теләсә кайчан Язылу белән идарә итү бүлегендә туктата аласыз."
+
+#: includes/Admin/Page.php:760 includes/Admin/Page.php:771
+msgid "Questions about a payment? Write to info@smokypost.com."
+msgstr "Түләү турында сораулар бармы? info@smokypost.com адресына языгыз."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:766
+#, php-format
+msgid "You can cancel and get a full refund until %s."
+msgstr "%s кадәр баш тартып, акчагызны тулысынча кайтарып ала аласыз."
+
+#: includes/Admin/Page.php:768
+msgid "Cancel and get a refund"
+msgstr "Баш тартып, акчаны кайтарып алу"
+
+#: includes/Admin/Page.php:768
+msgid "Cancel your subscription and get a full refund? Everything you paid is returned to the card you paid with. Nothing is deducted for the days you used. Your plan ends right away and this site goes back to Free."
+msgstr "Язылудан баш тартып, акчагызны тулысынча кайтарып алыргамы? Түләгәнегезнең барысы да түләгән картагызга кайтарыла. Кулланган көннәрегез өчен берни дә тотып калынмый. Тарифыгыз шунда ук тәмамлана һәм бу сайт Free тарифына кайта."
+
+#: includes/Admin/Page.php:770
+msgid "Yes, cancel and refund"
+msgstr "Әйе, баш тартып, акчаны кайтару"
+
+#: includes/Admin/Page.php:784 includes/Admin/Page.php:868
+msgid "Starter"
+msgstr "Starter"
+
+#: includes/Admin/Page.php:785 includes/Admin/Page.php:869
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/Admin/Page.php:786 includes/Admin/Page.php:870
+msgid "Agency"
+msgstr "Agency"
+
+#. translators: %s: plan name
+#: includes/Admin/Page.php:795
+#, php-format
+msgid "Switch to the %s plan"
+msgstr "%s тарифына күчү"
+
+#. translators: 1: amount, for example $30.00, 2: card, for example Visa ending in 4242
+#: includes/Admin/Page.php:801
+#, php-format
+msgid "You will be charged %1$s today on the card you paid with (%2$s)."
+msgstr "Бүген түләгән картагыздан (%2$s) %1$s алыначак."
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:804
+#, php-format
+msgid "You will be charged %s today on the card you paid with."
+msgstr "Бүген түләгән картагыздан %s алыначак."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:809
+#, php-format
+msgid "Your next renewal stays on %s."
+msgstr "Киләсе озайту %s көнендә кала."
+
+#: includes/Admin/Page.php:812
+msgid "Nothing is charged today."
+msgstr "Бүген берни дә алынмый."
+
+#. translators: %s: date
+#: includes/Admin/Page.php:816
+#, php-format
+msgid "The price difference is credited at your next renewal on %s."
+msgstr "Бәя аермасы %s көнендәге киләсе озайтуда исәпкә алына."
+
+#: includes/Admin/Page.php:818
+msgid "The price difference is credited at your next renewal."
+msgstr "Бәя аермасы киләсе озайтуда исәпкә алына."
+
+#: includes/Admin/Page.php:821
+msgid "Shall we continue?"
+msgstr "Дәвам итикме?"
+
+#. translators: %s: amount, for example $30.00
+#: includes/Admin/Page.php:824
+#, php-format
+msgid "Yes, charge %s"
+msgstr "Әйе, %s алу"
+
+#: includes/Admin/Page.php:824
+msgid "Yes, switch plan"
+msgstr "Әйе, тарифны алыштыру"
+
+#: includes/Admin/Page.php:828
+msgid "Want to pay with another card? Open Manage subscription, update your payment method, then switch plans again."
+msgstr "Башка карта белән түләргә телисезме? Язылу белән идарә итү бүлеген ачып, түләү ысулын яңартыгыз, аннары тарифны кабат алыштырыгыз."
+
+#. translators: %s: last four digits of a card
+#: includes/Admin/Page.php:856
+#, php-format
+msgid "ending in %s"
+msgstr "ахыры %s"
+
+#. translators: 1: card brand, for example Visa, 2: last four digits
+#: includes/Admin/Page.php:859
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr "%1$s, ахыры %2$s"
+
+#: includes/Admin/Page.php:867
+msgid "Free"
+msgstr "Бушлай"
+
+#: includes/Admin/Page.php:885
+msgid "Sharing is paused until you confirm your e-mail address."
+msgstr "Электрон почта адресыгызны раслаганчы уртаклашу туктатылды."
+
+#. translators: %d: days left
+#: includes/Admin/Page.php:887
+#, php-format
+msgid "Please confirm your e-mail address. Sharing pauses in %d day if you do not."
+msgid_plural "Please confirm your e-mail address. Sharing pauses in %d days if you do not."
+msgstr[0] "Электрон почта адресыгызны раслагыз. Югыйсә уртаклашу %d көннән туктатыла."
+
+#: includes/Admin/Page.php:890
+msgid "Send the link again"
+msgstr "Сылтаманы яңадан җибәрү"
+
+#: includes/Admin/Page.php:923
+msgid "Bluesky handle"
+msgstr "Bluesky кулланучы исеме"
+
+#: includes/Admin/Page.php:924
+msgid "App password"
+msgstr "Кушымта серсүзе"
+
+#: includes/Admin/Page.php:925
+msgid "Use an app password, not your main Bluesky password. It can only be used by apps like this one and you can delete it in Bluesky at any time."
+msgstr "Төп Bluesky серсүзегезне түгел, кушымта серсүзен кулланыгыз. Аны моның кебек кушымталар гына куллана ала һәм аны Blueskyда теләсә кайчан бетерә аласыз."
+
+#: includes/Admin/Page.php:926
+msgid "How do I get an app password?"
+msgstr "Кушымта серсүзен ничек алырга?"
+
+#. translators: %s: link to the Bluesky app password page
+#: includes/Admin/Page.php:927
+#, php-format
+msgid "Open %s (or Settings > Privacy and security > App passwords in Bluesky)."
+msgstr "%s ачыгыз (яки Blueskyда Settings > Privacy and security > App passwords)."
+
+#: includes/Admin/Page.php:928
+msgid "Click \"Add App Password\" and name it SmokyPost."
+msgstr "\"Add App Password\" төймәсенә басып, аны SmokyPost дип атагыз."
+
+#: includes/Admin/Page.php:929
+msgid "Copy the password Bluesky shows and paste it here."
+msgstr "Bluesky күрсәткән серсүзне күчереп, монда куегыз."
+
+#: includes/Admin/Page.php:935
+msgid "Your Mastodon server"
+msgstr "Mastodon серверыгыз"
+
+#: includes/Admin/Page.php:936
+msgid "The address of the server your account is on, for example mastodon.social, or your full name like @name@mastodon.social. You will approve SmokyPost on that server."
+msgstr "Аккаунтыгыз урнашкан сервер адресы, мәсәлән mastodon.social, яки @name@mastodon.social кебек тулы исемегез. SmokyPostка шул серверда рөхсәт бирәсез."
+
+#: includes/Admin/Page.php:975
+msgid "Signed in. Now choose the account this site shares to."
+msgstr "Кердегез. Хәзер бу сайт уртаклаша торган аккаунтны сайлагыз."
+
+#: includes/Admin/Page.php:977
+msgid "The sign-in was cancelled."
+msgstr "Керүдән баш тартылды."
+
+#: includes/Admin/Page.php:978
+msgid "The sign-in did not work. Please try again."
+msgstr "Керү килеп чыкмады. Кабатлап карагыз."
+
+#: includes/Admin/Page.php:994
+msgid "Good to know:"
+msgstr "Белеп торыгыз:"
+
+#: includes/Admin/Page.php:994
+msgid "SmokyPost shares new posts automatically when they are published, including posts created by other plugins, importers or the REST API. You can turn automatic sharing on or off for each platform on its card below or under Settings."
+msgstr "SmokyPost яңа язмаларны, шул исәптән башка плагиннар, импортлаучылар яки REST API ясаганнарын, бастырылганда автомат рәвештә уртаклаша. Автомат уртаклашуны һәр платформа өчен астагы карточкасында яки Көйләүләр бүлегендә кабыза яки сүндерә аласыз."
+
+#: includes/Admin/Page.php:996
+msgid "Got it"
+msgstr "Аңладым"
+
+#: includes/Admin/Page.php:996
+msgid "Open settings"
+msgstr "Көйләүләрне ачу"
+
+#: includes/Admin/Page.php:1008
+msgid "SmokyPost is almost ready."
+msgstr "SmokyPost әзер диярлек."
+
+#: includes/Admin/Page.php:1008
+msgid "Connect this site"
+msgstr "Бу сайтны тоташтыру"
+
+#: includes/Admin/Page.php:1021
+msgid "You are not allowed to do this."
+msgstr "Сезгә моны эшләргә рөхсәт юк."
+
+#: includes/Admin/Page.php:1067 includes/Admin/Page.php:1135
+msgid "Please enter a valid e-mail address."
+msgstr "Дөрес электрон почта адресын кертегез."
+
+#: includes/Admin/Page.php:1069
+msgid "Please enter your password."
+msgstr "Серсүзегезне кертегез."
+
+#: includes/Admin/Page.php:1071
+msgid "Please use a password with at least 8 characters."
+msgstr "Кимендә 8 символлы серсүз кулланыгыз."
+
+#: includes/Admin/Page.php:1073
+msgid "Please accept the Terms of Service and the Privacy Policy."
+msgstr "Куллану шартларын һәм Хосусыйлык сәясәтен кабул итегез."
+
+#: includes/Admin/Page.php:1096
+msgid "Your account is ready and this site is connected. We sent you an e-mail to confirm your address."
+msgstr "Аккаунтыгыз әзер һәм бу сайт тоташты. Адресыгызны раслау өчен сезгә хат җибәрдек."
+
+#: includes/Admin/Page.php:1112
+msgid "Signed in. This site is connected."
+msgstr "Кердегез. Бу сайт тоташты."
+
+#: includes/Admin/Page.php:1118
+msgid "Please enter your license key."
+msgstr "Лицензия ачкычыгызны кертегез."
+
+#: includes/Admin/Page.php:1129
+msgid "License activated. This site is connected."
+msgstr "Лицензия активлаштырылды. Бу сайт тоташты."
+
+#: includes/Admin/Page.php:1138
+msgid "If an account exists for this address, we sent a link to reset the password."
+msgstr "Бу адреска аккаунт бар икән, серсүзне торгызу сылтамасын җибәрдек."
+
+#: includes/Admin/Page.php:1146
+msgid "This site is disconnected from SmokyPost."
+msgstr "Бу сайт SmokyPostтан аерылды."
+
+#: includes/Admin/Page.php:1171
+msgid "Please choose valid dates."
+msgstr "Дөрес даталар сайлагыз."
+
+#: includes/Admin/Page.php:1175
+msgid "The first date must be before the last date."
+msgstr "Беренче дата соңгысыннан алдарак булырга тиеш."
+
+#. translators: %d: number of items
+#: includes/Admin/Page.php:1189
+#, php-format
+msgid "Cleared %d item from the history."
+msgid_plural "Cleared %d items from the history."
+msgstr[0] "Тарихтан %d язма чистартылды."
+
+#: includes/Admin/Page.php:1189
+msgid "There was nothing to clear. Items that are still being sent stay in the list."
+msgstr "Чистартырлык берни дә юк иде. Әле җибәрелә торган язмалар исемлектә кала."
+
+#: includes/Admin/Page.php:1197
+msgid "We sent the confirmation link again."
+msgstr "Раслау сылтамасын яңадан җибәрдек."
+
+#: includes/Admin/Page.php:1247
+msgid "Connected. Now choose the account this site shares to."
+msgstr "Тоташты. Хәзер бу сайт уртаклаша торган аккаунтны сайлагыз."
+
+#: includes/Admin/Page.php:1282
+msgid "That plan change has expired. Please choose the plan again."
+msgstr "Бу тариф үзгәртүенең вакыты чыкты. Тарифны яңадан сайлагыз."
+
+#: includes/Admin/Page.php:1294
+msgid "Your plan is being changed. It can take a minute to show here."
+msgstr "Тарифыгыз үзгәртелә. Монда күренгәнче бер минут үтәргә мөмкин."
+
+#: includes/Admin/Page.php:1311
+msgid "Your refund has been requested and your subscription is cancelled. Paddle returns the money to the card you paid with; it can take a few days to show."
+msgstr "Акчаны кайтару соралды һәм язылуыгыздан баш тартылды. Paddle акчаны түләгән картагызга кайтара; күренгәнче берничә көн үтәргә мөмкин."
+
+#. translators: 1: page name, 2: platform name
+#: includes/Admin/Page.php:1333
+#, php-format
+msgid "%1$s is now connected to %2$s."
+msgstr "%1$s хәзер %2$s белән тоташты."
+
+#: includes/Admin/Page.php:1349 includes/Admin/Page.php:1359
+msgid "Settings saved."
+msgstr "Көйләүләр сакланды."
+
+#: includes/Admin/Page.php:1367
+msgid "SmokyPost test e-mail"
+msgstr "SmokyPost сынау хаты"
+
+#: includes/Admin/Page.php:1368
+msgid "This is a test e-mail from SmokyPost. If you can read it, e-mails from SmokyPost reach you."
+msgstr "Бу SmokyPost сынау хаты. Аны укый алсагыз, SmokyPost хатлары сезгә барып җитә."
+
+#. translators: %s: e-mail addresses
+#: includes/Admin/Page.php:1372
+#, php-format
+msgid "The test e-mail was sent to %s. Check your inbox and spam folder."
+msgstr "Сынау хаты %s адресына җибәрелде. Керүче хатлар һәм спам папкаларын тикшерегез."
+
+#. translators: %s: error from the mail server
+#: includes/Admin/Page.php:1379
+#, php-format
+msgid "The test e-mail could not be sent: %s Check the server, port and encryption."
+msgstr "Сынау хатын җибәреп булмады: %s Серверны, портны һәм шифрлауны тикшерегез."
+
+#: includes/Admin/Page.php:1380
+msgid "The test e-mail could not be sent. Check the server, port and encryption."
+msgstr "Сынау хатын җибәреп булмады. Серверны, портны һәм шифрлауны тикшерегез."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1395
+#, php-format
+msgid "Automatic sharing to %s is on."
+msgstr "%s өчен автомат уртаклашу кабызылган."
+
+#. translators: %s: platform name
+#: includes/Admin/Page.php:1397
+#, php-format
+msgid "Automatic sharing to %s is off."
+msgstr "%s өчен автомат уртаклашу сүндерелгән."
+
+#: includes/Admin/PostList.php:59 includes/Status.php:60
+msgid "Not shared"
+msgstr "Уртаклашылмаган"
+
+#: includes/Admin/PostList.php:100 includes/Admin/PostList.php:113
+msgid "Share with SmokyPost"
+msgstr "SmokyPost белән уртаклашу"
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:154
+#, php-format
+msgid "%d item queued for sharing."
+msgid_plural "%d items queued for sharing."
+msgstr[0] "%d язма уртаклашу чиратына куелды."
+
+#. translators: %d: number of items
+#: includes/Admin/PostList.php:157
+#, php-format
+msgid "%d item could not be shared; see the SmokyPost column."
+msgid_plural "%d items could not be shared; see the SmokyPost column."
+msgstr[0] "%d язманы уртаклашып булмады; SmokyPost баганасын карагыз."
+
+#: includes/Api.php:92
+msgid "This site is not connected to SmokyPost yet."
+msgstr "Бу сайт әле SmokyPostка тоташмаган."
+
+#: includes/Editor.php:117 includes/Editor.php:124
+msgid "Image to share"
+msgstr "Уртаклашылачак рәсем"
+
+#: includes/Editor.php:118
+msgid "Chosen for sharing"
+msgstr "Уртаклашу өчен сайланды"
+
+#: includes/Editor.php:119
+msgid "Choose another image"
+msgstr "Башка рәсем сайлау"
+
+#: includes/Editor.php:120
+msgid "Choose an image"
+msgstr "Рәсем сайлау"
+
+#: includes/Editor.php:121
+msgid "Use the automatic choice"
+msgstr "Автомат сайлауны куллану"
+
+#: includes/Editor.php:122
+msgid "Images in this item:"
+msgstr "Бу язмадагы рәсемнәр:"
+
+#: includes/Editor.php:123
+msgid "Use this image"
+msgstr "Бу рәсемне куллану"
+
+#: includes/Editor.php:125
+msgid "Updating this item does not share it again. Click \"Share now\" to share it."
+msgstr "Бу язманы яңарту аны яңадан уртаклашмый. Уртаклашу өчен \"Хәзер уртаклашу\" төймәсенә басыгыз."
+
+#: includes/Editor.php:126
+msgid "Featured image"
+msgstr "Төп рәсем"
+
+#: includes/Editor.php:127
+msgid "First image in the content (this item has no featured image)"
+msgstr "Эчтәлектәге беренче рәсем (бу язманың төп рәсеме юк)"
+
+#: includes/Editor.php:128
+msgid "Default image from the SmokyPost settings (this item has no image)"
+msgstr "SmokyPost көйләүләрендәге алдан сайланган рәсем (бу язманың рәсеме юк)"
+
+#: includes/Editor.php:130
+msgid "Instagram needs an image, and this item has none. Add a featured image or an image in the content, otherwise it is not shared to Instagram."
+msgstr "Instagram өчен рәсем кирәк, ә бу язмада ул юк. Төп рәсем яки эчтәлеккә рәсем өстәгез, югыйсә ул Instagramда уртаклашылмый."
+
+#: includes/Editor.php:135
+msgid "Share at (optional)"
+msgstr "Уртаклашу вакыты (мәҗбүри түгел)"
+
+#. translators: 1: example date and time, 2: time zone name
+#: includes/Editor.php:137
+#, php-format
+msgid "Format: %1$s, in your site time (%2$s). Leave empty to share right away."
+msgstr "Формат: %1$s, сайтыгыз вакыты буенча (%2$s). Шунда ук уртаклашу өчен буш калдырыгыз."
+
+#: includes/Editor.php:138
+msgid "This is not a valid date and time. Use the format YYYY-MM-DD HH:MM, for example 2026-12-31 18:30."
+msgstr "Бу дөрес дата һәм вакыт түгел. YYYY-MM-DD HH:MM форматын кулланыгыз, мәсәлән 2026-12-31 18:30."
+
+#: includes/Editor.php:139
+msgid "Schedule"
+msgstr "Планлаштыру"
+
+#: includes/Editor.php:140
+msgid "Cancel the scheduled share"
+msgstr "Планлаштырылган уртаклашудан баш тарту"
+
+#: includes/Editor.php:147 includes/Editor.php:477
+msgid "Delete shared posts"
+msgstr "Уртаклашылган постларны бетерү"
+
+#: includes/Editor.php:148 includes/Editor.php:484
+msgid "Yes, delete"
+msgstr "Әйе, бетерү"
+
+#: includes/Editor.php:266
+msgid "Save the item to apply the change."
+msgstr "Үзгәреш гамәлгә керсен өчен язманы саклагыз."
+
+#: includes/Editor.php:352 includes/Editor.php:415 includes/Editor.php:542
+msgid "You are not allowed to share this item."
+msgstr "Бу язманы уртаклашырга рөхсәтегез юк."
+
+#: includes/Editor.php:378
+msgid "Nothing to share: choose at least one connected platform."
+msgstr "Уртаклашырлык берни дә юк: кимендә бер тоташкан платформа сайлагыз."
+
+#: includes/Editor.php:383
+msgid "Sending… You can leave this page, sharing continues in the background."
+msgstr "Җибәрелә… Бу биттән китә аласыз, уртаклашу фонда дәвам итә."
+
+#. translators: %s: date and time
+#: includes/Editor.php:388
+#, php-format
+msgid "Scheduled for %s. You can leave this page."
+msgstr "%s вакытына планлаштырылды. Бу биттән китә аласыз."
+
+#: includes/Editor.php:419
+msgid "Nothing is scheduled for this item."
+msgstr "Бу язма өчен берни дә планлаштырылмаган."
+
+#: includes/Editor.php:437
+msgid "The scheduled share is cancelled."
+msgstr "Планлаштырылган уртаклашудан баш тартылды."
+
+#: includes/Editor.php:437
+msgid "Nothing to cancel: it was already sent."
+msgstr "Баш тартырлык берни дә юк: ул инде җибәрелгән."
+
+#: includes/Editor.php:455
+msgid "Choose where to delete the shared posts. The item itself stays on your site."
+msgstr "Уртаклашылган постларны кайдан бетерергә икәнен сайлагыз. Язма үзе сайтыгызда кала."
+
+#. translators: %s: platform names, for example "Instagram"
+#: includes/Editor.php:458 includes/Editor.php:522
+#, php-format
+msgid "Posts on %s cannot be deleted from here. Delete them in the app yourself."
+msgstr "%s постларын моннан бетереп булмый. Аларны кушымтада үзегез бетерегез."
+
+#: includes/Editor.php:497
+msgid "You are not allowed to change this item."
+msgstr "Бу язманы үзгәртергә рөхсәтегез юк."
+
+#: includes/Editor.php:503
+msgid "There is nothing to delete for this item."
+msgstr "Бу язма өчен бетерерлек берни дә юк."
+
+#: includes/Editor.php:519
+msgid "Deleting… You can leave this page, it continues in the background."
+msgstr "Бетерелә… Бу биттән китә аласыз, ул фонда дәвам итә."
+
+#: includes/Editor.php:562
+msgid "Finished, but something failed. See below."
+msgstr "Тәмамланды, ләкин нидер килеп чыкмады. Аста карагыз."
+
+#: includes/Editor.php:562
+msgid "Done."
+msgstr "Әзер."
+
+#. translators: %s: platform name
+#: includes/Notifier.php:92
+#, php-format
+msgid "Connect %s again"
+msgstr "%s яңадан тоташтыру"
+
+#. translators: 1: platform name, 2: link
+#: includes/Notifier.php:94
+#, php-format
+msgid "The connection to %1$s has expired, so new items cannot be shared there. Connect it again: %2$s"
+msgstr "%1$s белән тоташу вакыты чыккан, шуңа анда яңа язмаларны уртаклашып булмый. Аны яңадан тоташтырыгыз: %2$s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:107
+#, php-format
+msgid "Could not share: %s"
+msgstr "Уртаклашып булмады: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:109
+#, php-format
+msgid "\"%s\" could not be shared everywhere:"
+msgstr "\"%s\" бар җирдә дә уртаклашылмады:"
+
+#. translators: %s: item title
+#: includes/Notifier.php:113
+#, php-format
+msgid "Shared: %s"
+msgstr "Уртаклашылды: %s"
+
+#. translators: %s: item title
+#: includes/Notifier.php:115
+#, php-format
+msgid "\"%s\" was shared:"
+msgstr "\"%s\" уртаклашылды:"
+
+#: includes/Notifier.php:140
+msgid "SmokyPost: daily limit reached"
+msgstr "SmokyPost: көнлек чиккә җителде"
+
+#: includes/Notifier.php:141
+msgid "The daily limit of your plan is reached. The remaining items are shared after midnight."
+msgstr "Тарифыгызның көнлек чигенә җителде. Калган язмалар төн уртасыннан соң уртаклашыла."
+
+#. translators: %s: link
+#: includes/Notifier.php:191
+#, php-format
+msgid "Open the item: %s"
+msgstr "Язманы ачу: %s"
+
+#. translators: %s: link
+#: includes/Notifier.php:193
+#, php-format
+msgid "History: %s"
+msgstr "Тарих: %s"
+
+#. translators: 1: site name, 2: link
+#: includes/Notifier.php:240
+#, php-format
+msgid "You get this e-mail because SmokyPost notifications are on for %1$s. Change who gets them, or turn them off, here: %2$s"
+msgstr "Бу хатны %1$s өчен SmokyPost белдерүләре кабызылганга аласыз. Аларны кем алуын монда үзгәртегез яки сүндерегез: %2$s"
+
+#: includes/Sharer.php:55
+msgid "Every 5 minutes (SmokyPost)"
+msgstr "Һәр 5 минут саен (SmokyPost)"
+
+#: includes/Sharer.php:494
+msgid "Not shared to Instagram: Instagram needs an image, and this item has none. Add a featured image or an image in the content."
+msgstr "Instagramда уртаклашылмады: Instagram өчен рәсем кирәк, ә бу язмада ул юк. Төп рәсем яки эчтәлеккә рәсем өстәгез."
+
+#: includes/Status.php:60
+msgid "Not shared: needs an image"
+msgstr "Уртаклашылмады: рәсем кирәк"
+
+#: includes/Status.php:74
+msgid "Shared (delete it in the app yourself)"
+msgstr "Уртаклашылды (аны кушымтада үзегез бетерегез)"
+
+#: includes/Status.php:74
+msgid "Shared"
+msgstr "Уртаклашылды"
+
+#. translators: %s: reason
+#: includes/Status.php:76
+#, php-format
+msgid "Failed: %s"
+msgstr "Уңышсыз: %s"
+
+#: includes/Status.php:76
+msgid "Failed"
+msgstr "Уңышсыз"
+
+#: includes/Status.php:78
+msgid "Cancelled"
+msgstr "Баш тартылды"
+
+#: includes/Status.php:81
+msgid "Removing…"
+msgstr "Алып ташлана…"
+
+#: includes/Status.php:83
+msgid "Removed"
+msgstr "Алып ташланды"
+
+#. translators: %s: reason
+#: includes/Status.php:85
+#, php-format
+msgid "Could not be removed: %s"
+msgstr "Алып ташлап булмады: %s"
+
+#: includes/Status.php:85
+msgid "Could not be removed"
+msgstr "Алып ташлап булмады"
+
+#: includes/Status.php:90
+msgid "Waiting: daily limit reached, shares after midnight"
+msgstr "Көтә: көнлек чиккә җителде, төн уртасыннан соң уртаклашыла"
+
+#: includes/Status.php:93
+msgid "Waiting: please confirm your e-mail address"
+msgstr "Көтә: электрон почта адресыгызны раслагыз"
+
+#. translators: %s: date and time
+#: includes/Status.php:98
+#, php-format
+msgid "Scheduled for %s"
+msgstr "%s вакытына планлаштырылды"
+
+#: includes/Status.php:102
+msgid "Retrying soon"
+msgstr "Тиздән кабатлап карый"
+
+#: includes/Status.php:102
+msgid "Queued"
+msgstr "Чиратта"
+
+#: includes/Status.php:114 includes/Status.php:115 includes/Status.php:116
+msgid "The connection has expired. Connect again in SmokyPost."
+msgstr "Тоташу вакыты чыккан. SmokyPostта яңадан тоташтырыгыз."
+
+#: includes/Status.php:117
+msgid "No page or account is selected for this platform."
+msgstr "Бу платформа өчен бит яки аккаунт сайланмаган."
+
+#: includes/Status.php:118
+msgid "This site is no longer connected to SmokyPost."
+msgstr "Бу сайт инде SmokyPostка тоташмаган."
+
+#: includes/Status.php:119
+msgid "Your SmokyPost account or license is not active."
+msgstr "SmokyPost аккаунтыгыз яки лицензиягез актив түгел."
+
+#: includes/Status.php:120
+msgid "This platform is not included in your plan."
+msgstr "Бу платформа тарифыгызга керми."
+
+#: includes/Status.php:121
+msgid "The platform did not allow the post. Check that you are still an admin of the page and connect again."
+msgstr "Платформа постка рөхсәт бирмәде. Битнең администраторы икәнегезне тикшереп, яңадан тоташтырыгыз."
+
+#: includes/Status.php:122
+msgid "The platform blocked this post."
+msgstr "Платформа бу постны блоклады."
+
+#: includes/Status.php:123
+msgid "The platform rejected this post as a duplicate."
+msgstr "Платформа бу постны кабатлау дип кире какты."
+
+#: includes/Status.php:124
+msgid "Instagram needs an image. Add a featured image."
+msgstr "Instagram өчен рәсем кирәк. Төп рәсем өстәгез."
+
+#: includes/Status.php:125
+msgid "The platform could not use the image. Try a JPEG or PNG image at least 600 pixels wide."
+msgstr "Платформа рәсемне куллана алмады. Киңлеге кимендә 600 пиксель булган JPEG яки PNG рәсемен сынап карагыз."
+
+#: includes/Status.php:126
+msgid "The image could not be read. Use a JPEG, PNG or WebP image."
+msgstr "Рәсемне укып булмады. JPEG, PNG яки WebP рәсемен кулланыгыз."
+
+#: includes/Status.php:127
+msgid "The image is too small. Use an image at least 600 pixels wide."
+msgstr "Рәсем артык кечкенә. Киңлеге кимендә 600 пиксель булган рәсем кулланыгыз."
+
+#: includes/Status.php:128
+msgid "SmokyPost could not download the image from your site."
+msgstr "SmokyPost рәсемне сайтыгыздан йөкләп ала алмады."
+
+#: includes/Status.php:129
+msgid "The image could not be prepared."
+msgstr "Рәсемне әзерләп булмады."
+
+#: includes/Status.php:130
+msgid "The platform was not available. SmokyPost tried several times."
+msgstr "Платформа эшләми иде. SmokyPost берничә тапкыр тырышып карады."
+
+#: includes/Status.php:131
+msgid "The platform could not be reached. SmokyPost tried several times."
+msgstr "Платформа белән элемтәгә кереп булмады. SmokyPost берничә тапкыр тырышып карады."
+
+#: includes/Status.php:132
+msgid "Instagram did not accept the image in time."
+msgstr "Instagram рәсемне вакытында кабул итмәде."
+
+#: includes/Status.php:133
+msgid "The platform rejected the post."
+msgstr "Платформа постны кире какты."
+
+#: includes/Status.php:134
+msgid "The account that published this post is no longer connected. Delete the post on the platform yourself."
+msgstr "Бу постны бастырган аккаунт инде тоташмаган. Постны платформада үзегез бетерегез."
+
+#: includes/Status.php:135
+msgid "This post cannot be deleted automatically. Delete it on the platform yourself."
+msgstr "Бу постны автомат рәвештә бетереп булмый. Аны платформада үзегез бетерегез."
+
+#. Name of the plugin
+#: smokypost.php:3
+msgid "SmokyPost – Social Auto Share"
+msgstr "SmokyPost – Социаль челтәрләрдә автомат уртаклашу"
+
+#. Description of the plugin
+#: smokypost.php:5
+msgid "Automatically share new and old posts and pages to your social media accounts. No developer accounts or API keys needed."
+msgstr "Яңа һәм иске язмаларны һәм битләрне социаль челтәр аккаунтларыгызда автомат рәвештә уртаклашыгыз. Эшләүче аккаунтлары яки API ачкычлары кирәкми."
