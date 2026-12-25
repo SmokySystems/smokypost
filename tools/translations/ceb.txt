@@ -1,0 +1,337 @@
+3b6e56|Ikonekta ang imong mga panid aron ma-share kini nga post.
+c27b34|Ablihi ang SmokyPost
+bc871d|Ginapadala pa. Tan-awa ang tab nga Kasaysayan human sa pipila ka minuto.
+118c47|Dili maabot ang SmokyPost. Palihug sulayi pag-usab human sa pipila ka minuto.
+b090f4|I-share karon sa:
+d5c6d5|I-share inig publish sa:
+b82400|kinahanglan ikonekta pag-usab
+016408|Pinasahi nga mensahe (opsyonal)
+06651c|Biyai nga blangko aron gamiton ang imong template.
+1d6da0|I-share sa gi-tsekan nga mga platform inig publish nimo.
+5b18fc|Awtomatikong gi-share sa pag-publish niini.
+04b478|I-share karon
+f4f707|Mga setting
+e2f974|Palita ang Pro
+4d01e8|Ginapadala…
+834915|Ginapapas…
+450ae4|Pagpili og labing menos usa ka platform nga papason.
+34b1ef|Kinahanglan ang mas bag-ong bersyon sa SmokyPost. Palihug i-update ang plugin.
+ed49a3|Mga platform
+16d2b3|Kasaysayan
+a274f4|Mga pahibalo
+08bd40|Account
+52a76a|Paghimo una og libreng account o pag-sign in, dayon palita ang Pro sa tab nga Account.
+3b6c2b|Mga Termino sa Serbisyo
+fa2ead|Polisiya sa Pribasiya
+777353|Awtomatikong i-share ang imong mga post ug panid sa imong mga social media account. Paghimo og libreng account o pag-sign in aron ikonekta kini nga site.
+e05afd|Inig konekta nimo, ipadala niining site ang adres, mga bersyon sa WordPress ug PHP, pinulongan ug time zone niini sa serbisyo sa SmokyPost (www.smokypost.com). Ang sulod sa matag post nga imong i-share ipadala inig share niini.
+8ea211|Paghimo og libreng account
+1e884e|E-mail
+6c2c15|Password (labing menos 8 ka karakter)
+9ec73e|Gidawat nako ang %1$s ug ang %2$s.
+5853d4|Paghimo og account ug ikonekta
+3b2aee|Aduna na koy account
+dc647e|Password
+ac6560|Pag-sign in ug ikonekta
+422172|Gamita hinuon ang license key
+52f88a|Ikonekta gamit ang license key
+01a569|Nakalimtan ang imong password?
+733ae3|Ipadala ang link sa pag-reset
+0efe04|Ikonekta ang matag platform ug pilia ang panid o account diin mo-share kini nga site.
+43b540|Wala maapil sa imong plano.
+4e7193|Dili magamit sa pagkakaron. Palihug sulayi unya.
+b9ba1a|Na-expire na ang koneksyon. Ikonekta pag-usab aron magpadayon sa pag-share.
+cf0b67|Ikonekta pag-usab
+f4ec5f|Usba
+1063e3|Tangtanga
+7dcd97|Dili konektado.
+49ab28|Ikonekta
+2bf7da|Pilia gikan sa imong Facebook login
+6330d1|Mo-post sa imong teksto ug link sa usa sa imong mga Facebook Page. Mo-sign in ka gamit ang Facebook.
+e33490|Kinahanglan ang Instagram professional account nga konektado sa Facebook Page. Mo-sign in ka gamit ang Facebook.
+1abbcd|Mo-post sa imong teksto ug link sa usa sa imong mga company page sa LinkedIn. Mo-sign in ka gamit ang LinkedIn.
+328737|Mo-post sa imong teksto, mga hashtag ug link card nga adunay hulagway sa imong Bluesky account. Mokonekta ka gamit ang imong handle ug app password.
+9d078b|Mo-post sa imong teksto, mga hashtag ug link sa imong Mastodon account sa bisan unsang Mastodon server. Aprobahan nimo ang SmokyPost sa imong kaugalingong server.
+b2d2d7|Mo-post sa imong teksto ug link card sa imong Threads profile. Mo-sign in ka gamit ang Threads.
+5f2e71|Mo-post sa imong teksto, mga tag ug link card nga adunay hulagway sa usa sa imong mga Tumblr blog. Mo-sign in ka gamit ang Tumblr.
+b4f827|Awtomatikong pag-share:
+521c36|Naka-on
+d15305|Naka-off
+8e61d9|I-off
+d154a5|I-on
+647bd1|Ang bag-ong mga post i-share dinhi inig publish niini.
+7f9833|I-share lang kon i-klik nimo ang "I-share karon".
+bb7926|Naka-sign in ka na, apan dili malista ang imong mga account: %s
+f915a9|Sulayi pag-usab
+ea4788|Kanselahon
+0bfd8d|Ikonekta una ang imong account.
+f85f84|Pag-sign in una aron makita ang imong mga panid.
+f595ba|Walay panid o account nga adunay katungod sa pag-post nga nakit-an niining login.
+19c3d3|Susiha nga professional account ang imong Instagram account ug konektado sa usa sa imong mga Facebook Page.
+5e5f56|(pinaagi sa %s)
+f64a44|Gamita kini nga account
+6c803a|Aduna bay nawala nga panid?
+09a44d|Pag-sign in gamit ang laing account
+04d144|Mga tipo sa sulod
+725f6c|Kini ra nga mga tipo ang awtomatikong i-share ug adunay kahon sa SmokyPost sa editor.
+6b0402|Awtomatikong pag-share
+280dc2|Awtomatikong i-share ang bag-ong mga post inig publish niini sa:
+b3b6ce|dili konektado
+daf9e6|Tangtanga ang tsek sa usa ka platform aron mohunong ang awtomatikong pag-share niini. Tangtanga ang tanang tsek aron ma-off ang awtomatikong pag-share. Mahimo gihapon nimong i-share ang bisan unsang post pinaagi sa "I-share karon" sa editor o sa lista sa post, ug tangtangan og tsek ang platform para sa usa ra ka post sa editor.
+be518a|Mga post nga awtomatikong nahimo
+766287|I-share usab ang mga post nga gi-publish sa ubang plugin, importer, REST API o WP-CLI
+f5c261|Naka-on isip default. Ang mga post nga gihimo sa code (pananglitan autoblog o feed importer) i-share sa mga platform sa ibabaw. I-off kini kon gusto nimong i-share lang ang imong gi-publish sa editor.
+1aaf15|Laktawi ang na-import nga mga post nga mas karaan sa
+73cddd|ka oras
+29327b|Pagpapas sa mga post
+295b79|Papasa ang na-share nga mga post kon papason ang orihinal
+0d9342|Naka-off isip default. Kon ibalhin nimo ang post sa basurahan o papason kini, tangtangon usab sa SmokyPost ang mga post niini sa Facebook, LinkedIn, Bluesky, Mastodon, Threads ug Tumblr. Dili motugot ang Instagram nga papason sa ubang app ang mga post, busa kinahanglan kining papason sa Instagram app. Ang pagpabalik sa post gikan sa basurahan dili mobalik sa mga social post.
+cb393c|Template sa mensahe
+6c08da|Mga placeholder:
+ffe7a1|Ang link idugang sa matag platform isip preview card; sa Instagram idugang kini sa katapusan sa teksto.
+caebe1|Himoang hashtag ang mga tag sa post para sa {hashtags}
+f784d5|Default nga hulagway
+b89f80|Gamiton kon ang post walay featured image ug walay hulagway sa sulod niini. Kanunay nga nagkinahanglan og hulagway ang Instagram.
+777ca2|I-email ko kon
+28c682|mapakyas ang pag-share
+ecb9b9|na-share ang post
+8daff7|Makadawat ka og usa ka e-mail kada post. Ang napakyas nga pag-share i-report human makasulay og pipila ka higayon ang SmokyPost, ug ang samang problema sa samang platform i-report kausa sa usa ka adlaw. Kanunay nga ipadala ang e-mail nga na-expire ang koneksyon.
+ec7339|Ipadala ang mga e-mail sa
+939f28|Bulaga ang daghang adres gamit ang koma. Biyai nga blangko aron gamiton ang adres sa administrator niining site (%s).
+c2239a|SMTP
+00c7c2|Ipadala ang mga e-mail sa SmokyPost pinaagi sa SMTP account
+5efbcc|Gamita kini kon dili moabot ang mga e-mail gikan sa imong site. Ang mga e-mail ra sa SmokyPost ang mogamit niini, ang ubang e-mail sa imong site dili mausab. Dili kinahanglan ang lahi nga SMTP plugin para sa SmokyPost.
+bdd48f|SMTP server
+60aaf4|Port
+d7f261|Encryption
+413acc|TLS (kasagaran port 587)
+68b181|SSL (kasagaran port 465)
+151adf|Walay encryption
+f6039d|Username
+c6e6fb|Naka-set ang password sa wp-config.php.
+0b5899|Aduna nay na-save nga password. Biyai nga blangko aron magpabilin.
+d7381f|Papasa ang na-save nga password
+7b710d|Ang password gitipigan nga encrypted ug dili na ipakita pag-usab. Para sa Gmail ug Outlook, gamita ang app password.
+491147|E-mail sa nagpadala
+7508f2|Kadaghanan sa mga provider modawat lang sa adres nga iya sa account.
+c3a7ea|Ngalan sa nagpadala
+f5d604|I-save ang mga kausaban
+f970b9|Ipadala ang test e-mail
+81f545|I-save una sa test e-mail ang mga bili sa ibabaw ug dayon gamiton kini.
+ef1486|Mga share sa miaging %d ka adlaw. ¦ Mga share sa miaging %d ka adlaw.
+447497|Petsa
+7d74f3|Butang
+8eea62|Resulta
+902952|Wala pay na-share.
+5da05b|Papasa ang kasaysayan
+5ca182|Papason ba ang kasaysayan sa mga petsa nga imong gipili, o ang tanan? Ang na-share na magpabilin sa imong mga social account. Ang napapas nga mga butang dili na makita niining lista.
+5da618|Gikan
+e12167|Hangtod
+95b928|Biyai nga blangko ang petsa aron magsugod sa unang butang o matapos karong adlawa.
+17cddf|Papasa kini nga mga petsa
+808768|Papasa ang tanang kasaysayan
+03727a|Adlaw
+7cbb88|Bulan
+537c66|Tuig
+0b6cbd|Plano
+a77d15|License key
+6db829|Na-share karong adlawa
+b362bb|%1$d sa %2$d ka post
+494eb5|Kini nga site
+efb548|Idiskonekta kini nga site
+4fdc17|Idiskonekta ba kini nga site sa SmokyPost? Mohunong ang pag-share hangtod mo-sign in ka pag-usab.
+e54633|Oo, idiskonekta
+e2e646|Giunsa paglihok ang Pro
+377a68|Pagbayad nga luwas pinaagi sa Paddle.
+fbc905|I-download ang SmokyPost Pro gamit ang buton sa ubos.
+7f189b|Balik niining panid. Mogawas ang buton nga "I-download ang SmokyPost Pro", ug i-email namo kanimo ang samang link.
+53f719|I-install kini sa Mga plugin > Pagdugang og bag-o > I-upload ang plugin ug i-activate. Awtomatikong mailhan ang imong lisensya, walay key nga isulod.
+eb475d|Ang SmokyPost Pro ikaduhang plugin nga molihok uban sa SmokyPost: ipabilin nga aktibo ang duha. Mokabat kini og mga usa ka minuto. Tibuok nga refund sulod sa 14 ka adlaw human sa imong unang bayad.
+9fa65e|Mas dugay kaysa naandan ang pagpakita sa imong bayad dinhi. I-reload kini nga panid human sa pipila ka minuto. Kon Free gihapon ang imong plano human sa usa ka oras, sulat sa info@smokypost.com.
+bec297|Nadawat ang bayad. Aktibo na ang imong plano sa dili madugay, kini nga panid mosusi pag-usab nga kaugalingon.
+2c80f9|SmokyPost Pro
+b81f3c|Na-install ug aktibo ang SmokyPost Pro %s.
+d25d87|Naa ang mga setting niini sa SmokyPost > Pro, ug ang kalendaryo sa SmokyPost > Kalendaryo. Mo-update kini nga kaugalingon.
+85e962|Na-install ang SmokyPost Pro apan dili aktibo. I-activate kini sa panid nga Mga plugin.
+a3bd33|Ablihi ang Mga plugin
+386940|I-download ang SmokyPost Pro
+500b65|Molihok ang link sulod sa usa ka oras. Mahimo kang mobalik dinhi bisan kanus-a aron mokuha og bag-o.
+e9f36d|Adunay sayop nga nahitabo. Palihug sulayi pag-usab.
+6956cc|Mga plano
+3faa64|Mga site
+a97de4|Mga post kada adlaw
+360114|Presyo
+124864|%s kada tuig
+441f54|Kasamtangang plano
+690969|Balhin niining plano
+f68358|I-upgrade
+5d6316|Ang mga bayad luwas nga gidumala sa Paddle. Ang mga presyo sa US dollar, ug ang buhis idugang sa checkout kon angay.
+be0482|Ang pag-usab sa plano mosugod dayon. Makita nimo ang eksaktong kantidad ug kumpirmahon kini sa dili pa ka masingil.
+97788c|Dumalaha ang subscription
+ff6ad9|Pila ug kalendaryo
+c92778|Awtomatikong pag-share pag-usab
+5c5dba|Lahi nga teksto sa matag platform
+698b5d|Mga link sa koneksyon para sa mga kliyente
+1a7066|Kanselasyon ug refund
+b2c3ec|Ang refund mahimo sulod sa 14 ka adlaw human sa imong unang bayad. Mahimo nimong ihunong ang renewal bisan kanus-a sa Dumalaha ang subscription.
+b1c55c|Aduna bay pangutana bahin sa bayad? Sulat sa info@smokypost.com.
+a0d458|Mahimo kang mokansela ug makakuha og tibuok refund hangtod sa %s.
+361f28|Kanselaha ug pagkuha og refund
+9b3448|Kanselahon ang imong subscription ug kuhaon ang tibuok refund? Ang tanan nimong gibayad iuli sa kard nga imong gigamit. Walay ibawas para sa mga adlaw nga nagamit nimo. Matapos dayon ang imong plano ug mobalik kini nga site sa Free.
+1e81d7|Oo, kanselaha ug i-refund
+ee6085|Starter
+abd900|Pro
+75ec3e|Agency
+0222db|Balhin sa planong %s
+71d986|Singilon ka og %1$s karong adlawa sa kard nga imong gigamit (%2$s).
+a503a7|Singilon ka og %s karong adlawa sa kard nga imong gigamit.
+237ece|Ang imong sunod nga renewal magpabilin sa %s.
+cb540f|Walay singilon karong adlawa.
+1d46af|Ang kalainan sa presyo i-credit sa imong sunod nga renewal sa %s.
+937bcf|Ang kalainan sa presyo i-credit sa imong sunod nga renewal.
+bd4a14|Magpadayon ba ta?
+cd1df7|Oo, singila og %s
+6abb41|Oo, balhini ang plano
+17129e|Gusto ba kang mobayad gamit ang laing kard? Ablihi ang Dumalaha ang subscription, usba ang imong paagi sa pagbayad, dayon balhini pag-usab ang plano.
+d4192d|nga natapos sa %s
+d4fbfe|%1$s nga natapos sa %2$s
+b24ce0|Libre
+9086fc|Gipahunong una ang pag-share hangtod imong makumpirma ang imong e-mail.
+dbf504|Palihug kumpirmaha ang imong e-mail. Mohunong ang pag-share sulod sa %d ka adlaw kon dili. ¦ Palihug kumpirmaha ang imong e-mail. Mohunong ang pag-share sulod sa %d ka adlaw kon dili.
+933999|Ipadala pag-usab ang link
+feb3a3|Handle sa Bluesky
+65255b|App password
+63d12d|Gamita ang app password, dili ang imong pangunang password sa Bluesky. Magamit ra kini sa mga app sama niini ug mahimo nimong papason sa Bluesky bisan kanus-a.
+4adaf4|Unsaon nako pagkuha og app password?
+5c312e|Ablihi ang %s (o Settings > Privacy and security > App passwords sa Bluesky).
+9a01be|I-klik ang "Add App Password" ug nganli kini og SmokyPost.
+61e507|Kopyaha ang password nga gipakita sa Bluesky ug i-paste dinhi.
+bd4bac|Imong Mastodon server
+9279eb|Ang adres sa server diin naa ang imong account, pananglitan mastodon.social, o ang imong tibuok ngalan sama sa @name@mastodon.social. Aprobahan nimo ang SmokyPost niadtong server.
+f8b4c2|Naka-sign in na. Karon pilia ang account diin mo-share kini nga site.
+5bb110|Gikansela ang pag-sign in.
+262cb9|Wala molampos ang pag-sign in. Palihug sulayi pag-usab.
+bcbbc8|Maayong mahibaloan:
+914602|Awtomatikong i-share sa SmokyPost ang bag-ong mga post inig publish niini, apil ang mga post nga gihimo sa ubang plugin, importer o REST API. Mahimo nimong i-on o i-off ang awtomatikong pag-share sa matag platform sa kard niini sa ubos o sa Mga setting.
+78e981|Sige
+bae082|Ablihi ang mga setting
+8beb61|Hapit na andam ang SmokyPost.
+4f4267|Ikonekta kini nga site
+2835b7|Dili ka gitugotan sa pagbuhat niini.
+811723|Palihug isulod ang saktong e-mail.
+4b52c9|Palihug isulod ang imong password.
+cacd72|Palihug gamita ang password nga labing menos 8 ka karakter.
+270228|Palihug dawata ang Mga Termino sa Serbisyo ug ang Polisiya sa Pribasiya.
+c570e4|Andam na ang imong account ug konektado na kini nga site. Gipadalhan ka namo og e-mail aron kumpirmahon ang imong adres.
+e4912d|Naka-sign in na. Konektado na kini nga site.
+a41cc2|Palihug isulod ang imong license key.
+1448bb|Na-activate ang lisensya. Konektado na kini nga site.
+025e69|Kon adunay account niining adres, gipadala na namo ang link sa pag-reset sa password.
+19d2aa|Nadiskonekta na kini nga site sa SmokyPost.
+ee3077|Palihug pagpili og saktong mga petsa.
+12381e|Ang unang petsa kinahanglan nga mas sayo sa kataposang petsa.
+fd4f8f|Napapas ang %d ka butang sa kasaysayan. ¦ Napapas ang %d ka butang sa kasaysayan.
+26d353|Walay papason. Ang mga butang nga ginapadala pa magpabilin sa lista.
+b9a702|Gipadala namo pag-usab ang link sa kumpirmasyon.
+12bb90|Konektado na. Karon pilia ang account diin mo-share kini nga site.
+c4effa|Na-expire na kadtong pag-usab sa plano. Palihug pilia pag-usab ang plano.
+5e77be|Ginausab ang imong plano. Mahimong mokabat og usa ka minuto sa dili pa makita dinhi.
+d8d639|Gihangyo na ang imong refund ug nakansela ang imong subscription. Iuli sa Paddle ang kwarta sa kard nga imong gigamit; mahimong mokabat og pipila ka adlaw sa dili pa makita.
+82bf3a|Ang %1$s konektado na sa %2$s.
+9a7e58|Na-save ang mga setting.
+1f2def|Test e-mail sa SmokyPost
+2738c4|Kini usa ka test e-mail gikan sa SmokyPost. Kon mabasa nimo kini, moabot kanimo ang mga e-mail sa SmokyPost.
+170c1a|Gipadala ang test e-mail sa %s. Susiha ang imong inbox ug spam folder.
+15a320|Dili mapadala ang test e-mail: %s Susiha ang server, port ug encryption.
+11d6a3|Dili mapadala ang test e-mail. Susiha ang server, port ug encryption.
+5677c1|Naka-on ang awtomatikong pag-share sa %s.
+fa4524|Naka-off ang awtomatikong pag-share sa %s.
+0a2f60|Wala ma-share
+498cc4|I-share gamit ang SmokyPost
+90929c|%d ka post ang gipila aron i-share. ¦ %d ka post ang gipila aron i-share.
+81b7e8|%d ka post ang dili ma-share; tan-awa ang kolum sa SmokyPost. ¦ %d ka post ang dili ma-share; tan-awa ang kolum sa SmokyPost.
+f75f84|Wala pa makonekta kini nga site sa SmokyPost.
+10112f|Hulagway nga i-share
+e57b53|Gipili para i-share
+85eb5a|Pagpili og laing hulagway
+7cd243|Pagpili og hulagway
+f6b9f8|Gamita ang awtomatikong pagpili
+4c8d06|Mga hulagway niining post:
+4f63a3|Gamita kini nga hulagway
+e6fce5|Ang pag-update niining post dili mo-share niini pag-usab. I-klik ang "I-share karon" aron i-share kini.
+52beb6|Featured image
+860133|Unang hulagway sa sulod (kini nga post walay featured image)
+662aa1|Default nga hulagway gikan sa mga setting sa SmokyPost (kini nga post walay hulagway)
+c28cf8|Kinahanglan sa Instagram ang hulagway, ug kini nga post walay hulagway. Pagdugang og featured image o hulagway sa sulod, kay kon dili, dili kini ma-share sa Instagram.
+1b1025|I-share sa oras nga (opsyonal)
+d9c5f4|Format: %1$s, sa oras sa imong site (%2$s). Biyai nga blangko aron i-share dayon.
+03f222|Dili kini saktong petsa ug oras. Gamita ang format nga YYYY-MM-DD HH:MM, pananglitan 2026-12-31 18:30.
+25f734|I-iskedyul
+fe3b13|Kanselaha ang na-iskedyul nga share
+87b913|Papasa ang na-share nga mga post
+b21c60|Oo, papasa
+165825|I-save ang post aron mosugod ang kausaban.
+9fb721|Wala kay pagtugot sa pag-share niining post.
+d0bfeb|Walay i-share: pagpili og labing menos usa ka konektado nga platform.
+9b3811|Ginapadala… Mahimo nimong biyaan kini nga panid, magpadayon ang pag-share sa luyo.
+6a5c54|Na-iskedyul sa %s. Mahimo nimong biyaan kini nga panid.
+97c806|Walay na-iskedyul para niining post.
+4e96d7|Nakansela ang na-iskedyul nga share.
+2b0bb4|Walay kanselahon: napadala na kini.
+c96e4d|Pilia kon asa papason ang na-share nga mga post. Ang post mismo magpabilin sa imong site.
+fe2165|Ang mga post sa %s dili mapapas gikan dinhi. Ikaw mismo ang mopapas niini sa app.
+0f2121|Wala kay pagtugot sa pag-usab niining post.
+605da5|Walay papason para niining post.
+46dc65|Ginapapas… Mahimo nimong biyaan kini nga panid, magpadayon kini sa luyo.
+a3787e|Nahuman, apan adunay napakyas. Tan-awa sa ubos.
+f59405|Nahuman.
+eb4da2|Ikonekta pag-usab ang %s
+97ec08|Na-expire na ang koneksyon sa %1$s, busa dili ma-share didto ang bag-ong mga post. Ikonekta kini pag-usab: %2$s
+e6a17f|Dili ma-share: %s
+4bde81|Ang "%s" dili ma-share sa tanang dapit:
+f7ca6b|Na-share: %s
+1c747d|Na-share ang "%s":
+89ae90|SmokyPost: naabot ang limit sa adlaw
+8b9f2b|Naabot ang limit sa adlaw sa imong plano. Ang nahibilin nga mga post i-share human sa tungang gabii.
+591804|Ablihi ang post: %s
+f4f486|Kasaysayan: %s
+2396c6|Nadawat nimo kini nga e-mail kay naka-on ang mga pahibalo sa SmokyPost para sa %1$s. Usba kon kinsay makadawat niini, o i-off, dinhi: %2$s
+50321d|Kada 5 ka minuto (SmokyPost)
+67cfe6|Wala ma-share sa Instagram: kinahanglan sa Instagram ang hulagway, ug kini nga post walay hulagway. Pagdugang og featured image o hulagway sa sulod.
+398d9f|Wala ma-share: kinahanglan og hulagway
+e44fa2|Na-share (ikaw mismo ang mopapas niini sa app)
+a6156e|Na-share
+d98139|Napakyas: %s
+d7c8c8|Napakyas
+a149e8|Nakansela
+e3f04d|Ginatangtang…
+93f07b|Natangtang
+1c5338|Dili matangtang: %s
+d581ce|Dili matangtang
+6c7650|Naghulat: naabot ang limit sa adlaw, i-share human sa tungang gabii
+ccef9c|Naghulat: palihug kumpirmaha ang imong e-mail
+a97547|Na-iskedyul sa %s
+923d48|Mosulay pag-usab sa dili madugay
+7b2f31|Naa sa pila
+bc1f89|Na-expire na ang koneksyon. Ikonekta pag-usab sa SmokyPost.
+a608e9|Walay panid o account nga gipili para niining platform.
+347591|Dili na konektado kini nga site sa SmokyPost.
+ecd22a|Dili aktibo ang imong SmokyPost account o lisensya.
+4b472d|Wala maapil sa imong plano kini nga platform.
+852d39|Wala tugoti sa platform ang post. Susiha nga admin ka gihapon sa panid ug ikonekta pag-usab.
+5e0173|Gibabagan sa platform kini nga post.
+c939dc|Gisalikway sa platform kini nga post isip doble.
+b96b3f|Kinahanglan sa Instagram ang hulagway. Pagdugang og featured image.
+191240|Dili magamit sa platform ang hulagway. Sulayi ang JPEG o PNG nga labing menos 600 ka pixel ang gilapdon.
+28b253|Dili mabasa ang hulagway. Gamita ang JPEG, PNG o WebP.
+08c673|Gamay ra kaayo ang hulagway. Gamita ang hulagway nga labing menos 600 ka pixel ang gilapdon.
+e99a00|Dili ma-download sa SmokyPost ang hulagway gikan sa imong site.
+7f8957|Dili maandam ang hulagway.
+7fa12c|Dili magamit ang platform. Pipila ka higayon nga misulay ang SmokyPost.
+bd9611|Dili maabot ang platform. Pipila ka higayon nga misulay ang SmokyPost.
+582ab1|Wala dawata sa Instagram ang hulagway sa saktong oras.
+c19c4c|Gisalikway sa platform ang post.
+8a0741|Dili na konektado ang account nga nag-publish niining post. Ikaw mismo ang mopapas sa post sa platform.
+ad0394|Dili awtomatikong mapapas kini nga post. Ikaw mismo ang mopapas niini sa platform.
+72082c|SmokyPost – Awtomatikong Pag-share sa Social Media
+6b6724|Awtomatikong i-share ang bag-o ug karaang mga post ug panid sa imong mga social media account. Dili kinahanglan ang developer account o API key.
