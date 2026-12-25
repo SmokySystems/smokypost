@@ -4,7 +4,7 @@ Tags: auto post, social sharing, facebook, instagram, bluesky
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.10
+Stable tag: 0.3.11
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -32,7 +32,7 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 * **Works with automated content.** Posts created by other plugins, importers, autoblogs, the REST API and WP-CLI are shared too. You can turn this off, and old imports are skipped.
 * **Any public post type.** Posts, pages, products and more.
 * **Editors and page builders.** Works with the block editor and the classic editor. SmokyPost reads your content the way visitors see it, so shortcodes, page builder content and lazy-loaded images are found.
-* **Your language.** English by default, it follows your site language. 63 languages are included and every text can be translated.
+* **Your language.** English by default, it follows your site language. More than 80 languages are included and every text can be translated.
 
 = How it works =
 
@@ -140,7 +140,7 @@ See the External service section above for exactly what is sent and when.
 
 = Which languages does it support? =
 
-The plugin is translated into 63 languages and shows itself in your WordPress site language. Support is in English only: please write to us in English.
+The plugin is translated into more than 80 languages and shows itself in your WordPress site language. Support is in English only: please write to us in English.
 
 = Who translated the plugin? Can I help? =
 
@@ -155,6 +155,10 @@ English is the original. Turkish is written and checked by the author, a native 
 5. Settings: content types, message template, hashtags, default image and rules for automatically created items.
 
 == Upgrade Notice ==
+
+= 0.3.11 =
+* 24 new languages, among them Azerbaijani, Uzbek, Malay, Albanian, Bosnian, Persian, Urdu, Thai, Bengali, Tamil, Georgian and Armenian. The plugin now speaks 87 languages.
+* The plugin always shows in the language of your WordPress site; regional variants use the closest language.
 
 = 0.3.10 =
 Google Business Profile is now available with SmokyPost Pro.
@@ -274,6 +278,9 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.3.11 =
+24 new languages: the plugin now speaks 87.
 
 = 0.3.10 =
 * Google Business Profile is now available with the SmokyPost Pro add-on, and is listed with the Pro features on the Account tab.
