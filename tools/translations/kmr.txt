@@ -1,0 +1,337 @@
+3b6e56|Ji bo parvekirina vê hêmanê rûpelên xwe girê bidin.
+c27b34|SmokyPost veke
+bc871d|Hê tê şandin. Piştî çend deqeyan li hilpekîna Dîrok binêrin.
+118c47|SmokyPost nehat gihîştin. Ji kerema xwe piştî çend deqeyan dîsa biceribînin.
+b090f4|Niha parve bike li:
+d5c6d5|Dema hat weşandin parve bike li:
+b82400|divê ji nû ve were girêdan
+016408|Peyama taybet (ne mecbûrî)
+06651c|Ji bo bikaranîna şablona xwe vala bihêlin.
+1d6da0|Dema hûn biweşînin li platformên nîşankirî tê parvekirin.
+5b18fc|Dema hat weşandin bixweber hat parvekirin.
+04b478|Niha parve bike
+f4f707|Mîheng
+e2f974|Pro bikire
+4d01e8|Tê şandin…
+834915|Tê jêbirin…
+450ae4|Herî kêm platformekê hilbijêrin ku jê were jêbirin.
+34b1ef|Guhertoyeke nûtir a SmokyPost pêwîst e. Ji kerema xwe pêvekê rojane bikin.
+ed49a3|Platform
+16d2b3|Dîrok
+a274f4|Agahdarî
+08bd40|Hesab
+52a76a|Pêşî hesabekî belaş çêkin an têkevin, paşê di hilpekîna Hesab de Pro bikirin.
+3b6c2b|Mercên karûbarê
+fa2ead|Siyaseta nepeniyê
+777353|Nivîsar û rûpelên xwe bixweber li hesabên xwe yên medyaya civakî parve bikin. Ji bo girêdana vê malperê hesabekî belaş çêkin an têkevin.
+e05afd|Dema hûn girê didin, ev malper navnîşana xwe, guhertoyên WordPress û PHP, ziman û qada demê ji karûbarê SmokyPost (www.smokypost.com) re dişîne. Naveroka her hêmana ku hûn parve dikin dema parvekirinê tê şandin.
+8ea211|Hesabekî belaş çêke
+1e884e|E-name
+6c2c15|Şîfre (herî kêm 8 tîp)
+9ec73e|Ez %1$s û %2$s qebûl dikim.
+5853d4|Hesab çêke û girê bide
+3b2aee|Jixwe hesabê min heye
+dc647e|Şîfre
+ac6560|Têkeve û girê bide
+422172|Li şûna wê mifteya lîsansê bi kar bîne
+52f88a|Bi mifteya lîsansê girê bide
+01a569|We şîfreya xwe ji bîr kir?
+733ae3|Girêdana nûkirinê bişîne
+0efe04|Her platformê girê bidin û rûpel an hesabê ku ev malper lê parve dike hilbijêrin.
+43b540|Di plana we de tune ye.
+4e7193|Niha ne berdest e. Ji kerema xwe paşê dîsa biceribînin.
+b9ba1a|Dema girêdanê qediya. Ji bo domandina parvekirinê dîsa girê bidin.
+cf0b67|Dîsa girê bide
+f4ec5f|Biguherîne
+1063e3|Rake
+7dcd97|Negirêdayî.
+49ab28|Girê bide
+2bf7da|Ji têketina xwe ya Facebookê hilbijêrin
+6330d1|Nivîsa we û girêdanekê li yek ji rûpelên we yên Facebookê diweşîne. Hûn bi Facebookê têdikevin.
+e33490|Hesabekî profesyonel ê Instagramê yê bi rûpeleke Facebookê ve girêdayî pêwîst e. Hûn bi Facebookê têdikevin.
+1abbcd|Nivîsa we û girêdanekê li yek ji rûpelên şirketa we yên LinkedInê diweşîne. Hûn bi LinkedInê têdikevin.
+328737|Nivîsa we, hashtagan û karteke girêdanê ya bi wêne li hesabê we yê Blueskyê diweşîne. Hûn bi navê xwe yê bikarhêner û şîfreyeke sepanê girê didin.
+9d078b|Nivîsa we, hashtagan û girêdanekê li hesabê we yê Mastodonê li ser her pêşkêşkera Mastodonê diweşîne. Hûn SmokyPostê li ser pêşkêşkera xwe pejirînin.
+b2d2d7|Nivîsa we û karteke girêdanê li profîla we ya Threadsê diweşîne. Hûn bi Threadsê têdikevin.
+5f2e71|Nivîsa we, etîketan û karteke girêdanê ya bi wêne li yek ji blogên we yên Tumblrê diweşîne. Hûn bi Tumblrê têdikevin.
+b4f827|Parvekirina bixweber:
+521c36|Vekirî
+d15305|Girtî
+8e61d9|Bigire
+d154a5|Veke
+647bd1|Hêmanên nû dema tên weşandin li vir tên parvekirin.
+7f9833|Tenê dema hûn li "Niha parve bike" bitikînin tê parvekirin.
+bb7926|Hûn têketine, lê hesabên we nehatin rêzkirin: %s
+f915a9|Dîsa biceribîne
+ea4788|Betal bike
+0bfd8d|Pêşî hesabê xwe girê bidin.
+f85f84|Ji bo dîtina rûpelên xwe pêşî têkevin.
+f595ba|Ji bo vê têketinê rûpel an hesabekî bi mafê weşandinê nehat dîtin.
+19c3d3|Kontrol bikin ku hesabê we yê Instagramê hesabekî profesyonel e û bi yek ji rûpelên we yên Facebookê ve girêdayî ye.
+5e5f56|(bi riya %s)
+f64a44|Vî hesabî bi kar bîne
+6c803a|Rûpelek kêm e?
+09a44d|Bi hesabekî din têkeve
+04d144|Cureyên naverokê
+725f6c|Tenê ev cure bixweber tên parvekirin û di edîtorê de qutiya SmokyPost distînin.
+6b0402|Parvekirina bixweber
+280dc2|Hêmanên nû dema tên weşandin bixweber parve bike li:
+b3b6ce|negirêdayî
+daf9e6|Ji bo rawestandina parvekirina bixweber nîşana platformê rakin. Ji bo girtina parvekirina bixweber hemû nîşanan rakin. Hûn dîsa jî dikarin her hêmanê bi "Niha parve bike" di edîtorê an lîsteya nivîsaran de bi xwe parve bikin, û ji bo hêmanekê nîşana platformekê di edîtorê de rakin.
+be518a|Hêmanên bixweber çêkirî
+766287|Hêmanên ku pêvekên din, hawirdekar, REST API an WP-CLI diweşînin jî parve bike
+f5c261|Bi awayê jixweber vekirî ye. Hêmanên ku bi kodê hatine çêkirin (wek mînak autoblog an hawirdekara feedan) li platformên jorîn tên parvekirin. Heke hûn tenê dixwazin tiştên ku di edîtorê de diweşînin parve bikin, vê bigirin.
+1aaf15|Hêmanên hawirdekirî yên kevintir ji viya derbas bike:
+73cddd|saet
+29327b|Jêbirina hêmanan
+295b79|Dema hêman hat jêbirin nivîsarên parvekirî jê bibe
+0d9342|Bi awayê jixweber girtî ye. Dema hûn hêmanekê bavêjin sergoyê an jê bibin, SmokyPost nivîsarên wê ji Facebook, LinkedIn, Bluesky, Mastodon, Threads û Tumblrê jî radike. Instagram nahêle ku sepanên din nivîsaran jê bibin, ji ber vê yekê divê ew di sepana Instagramê de werin jêbirin. Vegerandina hêmanekê ji sergoyê nivîsarên civakî venagerîne.
+cb393c|Şablona peyamê
+6c08da|Cihgir:
+ffe7a1|Girêdan ji aliyê her platformê ve wek karta pêşdîtinê tê zêdekirin; li Instagramê li dawiya nivîsê tê zêdekirin.
+caebe1|Ji bo {hashtags} etîketên nivîsarê bike hashtag
+f784d5|Wêneyê jixweber
+b89f80|Dema hêmanek wêneyê sereke û di naveroka xwe de wêne nebe tê bikaranîn. Instagram her tim wêneyekî dixwaze.
+777ca2|Ji min re e-name bişîne dema ku
+28c682|parvekirinek bi ser nekeve
+ecb9b9|hêmanek hat parvekirin
+8daff7|Hûn ji bo her hêmanê e-nameyekê distînin. Parvekirina biserneketî piştî ku SmokyPost çend caran biceribîne tê ragihandin, û heman pirsgirêk li heman platformê rojê carekê tê ragihandin. E-nameya ku dibêje dema girêdanekê qediya her tim tê şandin.
+ec7339|E-nameyan bişîne
+939f28|Çend navnîşanan bi bêhnokê ji hev cuda bikin. Ji bo bikaranîna navnîşana rêveberê vê malperê (%s) vala bihêlin.
+c2239a|SMTP
+00c7c2|E-nameyên SmokyPost bi hesabekî SMTP bişîne
+5efbcc|Dema e-nameyên malpera we nagihîjin vê bi kar bînin. Tenê e-nameyên SmokyPost vî hesabî bi kar tînin, e-nameyên din ên malpera we wek xwe dimînin. Ji bo SmokyPost pêveka SMTP ya cuda ne pêwîst e.
+bdd48f|Pêşkêşkera SMTP
+60aaf4|Port
+d7f261|Şîfrekirin
+413acc|TLS (bi gelemperî port 587)
+68b181|SSL (bi gelemperî port 465)
+151adf|Bê şîfrekirin
+f6039d|Navê bikarhêner
+c6e6fb|Şîfre di wp-config.php de hatiye danîn.
+0b5899|Şîfreyek tomarkirî ye. Ji bo parastinê vala bihêlin.
+d7381f|Şîfreya tomarkirî rake
+7b710d|Şîfre bi şîfrekirî tê tomarkirin û careke din nayê nîşandan. Ji bo Gmail û Outlookê şîfreya sepanê bi kar bînin.
+491147|E-nameya şander
+7508f2|Piraniya dabînkeran tenê navnîşana ku aîdî hesabê ye qebûl dikin.
+c3a7ea|Navê şander
+f5d604|Guhertinan tomar bike
+f970b9|E-nameyeke ceribandinê bişîne
+81f545|E-nameya ceribandinê pêşî nirxên jorîn tomar dike û paşê wan bi kar tîne.
+ef1486|Parvekirinên %d roja dawî. ¦ Parvekirinên %d rojên dawî.
+447497|Dîrok
+7d74f3|Hêman
+8eea62|Encam
+902952|Hê tiştek nehatiye parvekirin.
+5da05b|Dîrokê paqij bike
+5ca182|Dîrok ji bo rojên hilbijartî, an bi tevahî were paqijkirin? Tiştên ku hatine parvekirin li ser hesabên we yên civakî dimînin. Hêmanên paqijkirî êdî di vê lîsteyê de nayên nîşandan.
+5da618|Ji
+e12167|Heta
+95b928|Ji bo destpêkirina ji hêmana yekem an qedandina îro, dîrokê vala bihêlin.
+17cddf|Van dîrokan paqij bike
+808768|Hemû dîrokê paqij bike
+03727a|Roj
+7cbb88|Meh
+537c66|Sal
+0b6cbd|Plan
+a77d15|Mifteya lîsansê
+6db829|Îro hatin parvekirin
+b362bb|%1$d ji %2$d hêmanan
+494eb5|Ev malper
+efb548|Girêdana vê malperê qut bike
+4fdc17|Girêdana vê malperê ji SmokyPostê were qutkirin? Parvekirin heta ku hûn dîsa têkevin radiweste.
+e54633|Erê, qut bike
+e2e646|Pro çawa dixebite
+377a68|Bi riya Paddleyê bi ewlehî bidin.
+fbc905|SmokyPost Pro bi bişkoka jêrîn daxînin.
+7f189b|Vegerin vê rûpelê. Bişkoka "SmokyPost Pro daxîne" xuya dibe, û em heman girêdanê bi e-nameyê ji we re dişînin.
+53f719|Wê di Pêvek > Add New > Upload Plugin de saz bikin û çalak bikin. Lîsansa we bixweber tê naskirin, tu mifte nayê nivîsandin.
+eb475d|SmokyPost Pro pêveka duyem e ku bi SmokyPostê re dixebite: herduyan jî çalak bihêlin. Nêzîkî deqeyekê digire. Di nav 14 rojên piştî dayîna yekem de hemû pere vedigere.
+9fa65e|Dayîna we ji asayî dirêjtir digire ku li vir xuya bibe. Piştî çend deqeyan vê rûpelê ji nû ve bar bikin. Heke piştî saetekê plana we hê jî Belaş be, ji info@smokypost.com re binivîsin.
+bec297|Dayîn hat stendin. Plana we di demeke kurt de çalak dibe, ev rûpel bi xwe dîsa kontrol dike.
+2c80f9|SmokyPost Pro
+b81f3c|SmokyPost Pro %s sazkirî û çalak e.
+d25d87|Mîhengên wê di SmokyPost > Pro de, salname jî di SmokyPost > Salname de ye. Ew xwe bi xwe rojane dike.
+85e962|SmokyPost Pro sazkirî ye lê ne çalak e. Wê li rûpela Pêvekan çalak bikin.
+a3bd33|Pêvekan veke
+386940|SmokyPost Pro daxîne
+500b65|Girêdan saetekê dixebite. Hûn dikarin her gav vegerin vir û yeka nû bistînin.
+e9f36d|Tiştek çewt çû. Ji kerema xwe dîsa biceribînin.
+6956cc|Plan
+3faa64|Malper
+a97de4|Hêman rojê
+360114|Biha
+124864|%s salê
+441f54|Plana niha
+690969|Derbasî vê planê bibe
+f68358|Bilind bike
+5d6316|Dayîn ji aliyê Paddleyê ve bi ewlehî tên birêvebirin. Biha bi dolarê Amerîkî ne, bac li cihê ku pêwîst be di dema dayînê de tê zêdekirin.
+be0482|Guhertina planê yekser dikeve meriyetê. Beriya ku tiştek were standin hûn ê mîqdara rast bibînin û bipejirînin.
+97788c|Abonetiyê bi rê ve bibe
+ff6ad9|Dor û salname
+c92778|Dîsa parvekirina bixweber
+5c5dba|Nivîsa cuda ji bo her platformê
+698b5d|Girêdanên têkildanê ji bo muşteriyan
+1a7066|Betalkirin û vegerandina pere
+b2c3ec|Vegerandina pere di nav 14 rojên piştî dayîna yekem de gengaz e. Hûn dikarin her gav nûkirinê ji Abonetiyê bi rê ve bibe rawestînin.
+b1c55c|Pirsên we li ser dayînekê hene? Ji info@smokypost.com re binivîsin.
+a0d458|Hûn dikarin heta %s betal bikin û hemû pereyê xwe vegerînin.
+361f28|Betal bike û pere vegerîne
+9b3448|Abonetî were betalkirin û hemû pere vegere? Her tiştê ku we daye li karta ku we pê daye vedigere. Ji bo rojên bikaranî tiştek nayê birîn. Plana we yekser diqede û ev malper vedigere Belaş.
+1e81d7|Erê, betal bike û pere vegerîne
+ee6085|Starter
+abd900|Pro
+75ec3e|Agency
+0222db|Derbasî plana %s bibe
+71d986|Îro %1$s ji karta ku we pê daye (%2$s) tê standin.
+a503a7|Îro %s ji karta ku we pê daye tê standin.
+237ece|Nûkirina we ya din di %s de dimîne.
+cb540f|Îro tiştek nayê standin.
+1d46af|Cudahiya bihayê di nûkirina din a %s de wek krediyê tê hesibandin.
+937bcf|Cudahiya bihayê di nûkirina din de wek krediyê tê hesibandin.
+bd4a14|Em bidomînin?
+cd1df7|Erê, %s bistîne
+6abb41|Erê, planê biguherîne
+17129e|Hûn dixwazin bi karteke din bidin? Abonetiyê bi rê ve bibe vekin, rêbaza dayînê rojane bikin, paşê planê dîsa biguherînin.
+d4192d|bi %s diqede
+d4fbfe|%1$s bi %2$s diqede
+b24ce0|Belaş
+9086fc|Parvekirin heta ku hûn navnîşana e-nameya xwe bipejirînin rawestiyayî ye.
+dbf504|Ji kerema xwe navnîşana e-nameya xwe bipejirînin. Heke na, parvekirin piştî %d rojê radiweste. ¦ Ji kerema xwe navnîşana e-nameya xwe bipejirînin. Heke na, parvekirin piştî %d rojan radiweste.
+933999|Girêdanê dîsa bişîne
+feb3a3|Navê bikarhêner ê Blueskyê
+65255b|Şîfreya sepanê
+63d12d|Şîfreyeke sepanê bi kar bînin, ne şîfreya xwe ya sereke ya Blueskyê. Ew tenê ji aliyê sepanên wek vê ve tê bikaranîn û hûn dikarin her gav di Blueskyê de wê jê bibin.
+4adaf4|Ez çawa şîfreya sepanê bistînim?
+5c312e|%s vekin (an di Blueskyê de Settings > Privacy and security > App passwords).
+9a01be|Li "Add App Password" bitikînin û navê wê SmokyPost deynin.
+61e507|Şîfreya ku Bluesky nîşan dide kopî bikin û li vir pêve bikin.
+bd4bac|Pêşkêşkera we ya Mastodonê
+9279eb|Navnîşana pêşkêşkera ku hesabê we li ser e, wek mînak mastodon.social, an navê we yê tevahî wek @name@mastodon.social. Hûn ê SmokyPostê li ser wê pêşkêşkerê bipejirînin.
+f8b4c2|Hûn têketin. Niha hesabê ku ev malper lê parve dike hilbijêrin.
+5bb110|Têketin hat betalkirin.
+262cb9|Têketin bi ser neket. Ji kerema xwe dîsa biceribînin.
+bcbbc8|Baş e ku hûn bizanin:
+914602|SmokyPost nivîsarên nû dema tên weşandin bixweber parve dike, yên ku pêvekên din, hawirdekar an REST API çêkirine jî tê de. Hûn dikarin parvekirina bixweber ji bo her platformê li ser karta wê ya jêrîn an di Mîhengan de vekin an bigirin.
+78e981|Min fêm kir
+bae082|Mîhengan veke
+8beb61|SmokyPost hema hema amade ye.
+4f4267|Vê malperê girê bide
+2835b7|Destûra we ji bo vê yekê tune ye.
+811723|Ji kerema xwe navnîşaneke e-nameyê ya derbasdar binivîsin.
+4b52c9|Ji kerema xwe şîfreya xwe binivîsin.
+cacd72|Ji kerema xwe şîfreyeke herî kêm 8 tîpan bi kar bînin.
+270228|Ji kerema xwe Mercên karûbarê û Siyaseta nepeniyê qebûl bikin.
+c570e4|Hesabê we amade ye û ev malper girêdayî ye. Me ji bo pejirandina navnîşana we e-nameyek şand.
+e4912d|Hûn têketin. Ev malper girêdayî ye.
+a41cc2|Ji kerema xwe mifteya lîsansa xwe binivîsin.
+1448bb|Lîsans çalak bû. Ev malper girêdayî ye.
+025e69|Heke ji bo vê navnîşanê hesabek hebe, me girêdaneke nûkirina şîfreyê şand.
+19d2aa|Girêdana vê malperê ji SmokyPostê hat qutkirin.
+ee3077|Ji kerema xwe dîrokên derbasdar hilbijêrin.
+12381e|Divê dîroka yekem beriya dîroka dawî be.
+fd4f8f|%d hêman ji dîrokê hat paqijkirin. ¦ %d hêman ji dîrokê hatin paqijkirin.
+26d353|Tiştek ji bo paqijkirinê tune bû. Hêmanên ku hê tên şandin di lîsteyê de dimînin.
+b9a702|Me girêdana pejirandinê dîsa şand.
+12bb90|Girêdayî. Niha hesabê ku ev malper lê parve dike hilbijêrin.
+c4effa|Dema wê guhertina planê qediya. Ji kerema xwe planê dîsa hilbijêrin.
+5e77be|Plana we tê guhertin. Dibe ku deqeyekê bigire heta li vir xuya bibe.
+d8d639|Vegerandina pereyê we hat xwestin û abonetiya we hat betalkirin. Paddle pere li karta ku we pê daye vedigerîne; dibe ku çend rojan bigire.
+82bf3a|%1$s niha bi %2$s ve girêdayî ye.
+9a7e58|Mîheng hatin tomarkirin.
+1f2def|E-nameya ceribandinê ya SmokyPost
+2738c4|Ev e-nameyeke ceribandinê ya SmokyPost e. Heke hûn dikarin wê bixwînin, e-nameyên SmokyPost digihîjin we.
+170c1a|E-nameya ceribandinê ji %s re hat şandin. Li qutiya hatiyan û peldanka spamê binêrin.
+15a320|E-nameya ceribandinê nehat şandin: %s Pêşkêşker, port û şîfrekirinê kontrol bikin.
+11d6a3|E-nameya ceribandinê nehat şandin. Pêşkêşker, port û şîfrekirinê kontrol bikin.
+5677c1|Parvekirina bixweber ji bo %s vekirî ye.
+fa4524|Parvekirina bixweber ji bo %s girtî ye.
+0a2f60|Nehatiye parvekirin
+498cc4|Bi SmokyPost parve bike
+90929c|%d hêman ji bo parvekirinê ket dorê. ¦ %d hêman ji bo parvekirinê ketin dorê.
+81b7e8|%d hêman nehat parvekirin; li stûna SmokyPost binêrin. ¦ %d hêman nehatin parvekirin; li stûna SmokyPost binêrin.
+f75f84|Ev malper hê bi SmokyPostê ve negirêdayî ye.
+10112f|Wêneyê ji bo parvekirinê
+e57b53|Ji bo parvekirinê hat hilbijartin
+85eb5a|Wêneyekî din hilbijêre
+7cd243|Wêneyekî hilbijêre
+f6b9f8|Hilbijartina bixweber bi kar bîne
+4c8d06|Wêneyên di vê hêmanê de:
+4f63a3|Vî wêneyî bi kar bîne
+e6fce5|Rojanekirina vê hêmanê wê dîsa parve nake. Ji bo parvekirinê li "Niha parve bike" bitikînin.
+52beb6|Wêneyê sereke
+860133|Wêneyê yekem ê naverokê (wêneyê sereke yê vê hêmanê tune ye)
+662aa1|Wêneyê jixweber ji mîhengên SmokyPost (wêneyê vê hêmanê tune ye)
+c28cf8|Instagram wêneyekî dixwaze û yê vê hêmanê tune ye. Wêneyekî sereke an wêneyekî di naverokê de zêde bikin, wekî din li Instagramê nayê parvekirin.
+1b1025|Parve bike di (ne mecbûrî)
+d9c5f4|Format: %1$s, li gorî dema malpera we (%2$s). Ji bo yekser parvekirinê vala bihêlin.
+03f222|Ev dîrok û demeke derbasdar nîne. Formata YYYY-MM-DD HH:MM bi kar bînin, wek mînak 2026-12-31 18:30.
+25f734|Bernameyê deyne
+fe3b13|Parvekirina bernamekirî betal bike
+87b913|Nivîsarên parvekirî jê bibe
+b21c60|Erê, jê bibe
+165825|Ji bo sepandina guhertinê hêmanê tomar bikin.
+9fb721|Destûra we ya parvekirina vê hêmanê tune ye.
+d0bfeb|Tiştek ji bo parvekirinê tune ye: herî kêm platformeke girêdayî hilbijêrin.
+9b3811|Tê şandin… Hûn dikarin ji vê rûpelê derkevin, parvekirin di paşxaneyê de didome.
+6a5c54|Ji bo %s hat bernamekirin. Hûn dikarin ji vê rûpelê derkevin.
+97c806|Ji bo vê hêmanê tiştek nehatiye bernamekirin.
+4e96d7|Parvekirina bernamekirî hat betalkirin.
+2b0bb4|Tiştek ji bo betalkirinê tune ye: jixwe hatiye şandin.
+c96e4d|Hilbijêrin ku nivîsarên parvekirî ji ku werin jêbirin. Hêman bi xwe li ser malpera we dimîne.
+fe2165|Nivîsarên li ser %s ji vir nayên jêbirin. Wan di sepanê de bi xwe jê bibin.
+0f2121|Destûra we ya guhertina vê hêmanê tune ye.
+605da5|Ji bo vê hêmanê tiştek ji bo jêbirinê tune ye.
+46dc65|Tê jêbirin… Hûn dikarin ji vê rûpelê derkevin, di paşxaneyê de didome.
+a3787e|Qediya, lê tiştek bi ser neket. Li jêr binêrin.
+f59405|Qediya.
+eb4da2|%s dîsa girê bide
+97ec08|Dema girêdana bi %1$s re qediya, ji ber vê yekê hêmanên nû li wir nayên parvekirin. Wê dîsa girê bidin: %2$s
+e6a17f|Nehat parvekirin: %s
+4bde81|"%s" li her derê nehat parvekirin:
+f7ca6b|Hat parvekirin: %s
+1c747d|"%s" hat parvekirin:
+89ae90|SmokyPost: sînorê rojane temam bû
+8b9f2b|Sînorê rojane yê plana we temam bû. Hêmanên mayî piştî nîvê şevê tên parvekirin.
+591804|Hêmanê veke: %s
+f4f486|Dîrok: %s
+2396c6|Hûn vê e-nameyê distînin ji ber ku agahdariyên SmokyPost ji bo %1$s vekirî ne. Li vir biguherînin kî wan distîne, an wan bigirin: %2$s
+50321d|Her 5 deqeyan (SmokyPost)
+67cfe6|Li Instagramê nehat parvekirin: Instagram wêneyekî dixwaze û yê vê hêmanê tune ye. Wêneyekî sereke an wêneyekî di naverokê de zêde bikin.
+398d9f|Nehat parvekirin: wêneyek pêwîst e
+e44fa2|Hat parvekirin (di sepanê de bi xwe jê bibin)
+a6156e|Hat parvekirin
+d98139|Bi ser neket: %s
+d7c8c8|Bi ser neket
+a149e8|Hat betalkirin
+e3f04d|Tê rakirin…
+93f07b|Hat rakirin
+1c5338|Nehat rakirin: %s
+d581ce|Nehat rakirin
+6c7650|Li bendê ye: sînorê rojane temam bû, piştî nîvê şevê tê parvekirin
+ccef9c|Li bendê ye: ji kerema xwe navnîşana e-nameya xwe bipejirînin
+a97547|Ji bo %s hat bernamekirin
+923d48|Di nêz de dîsa tê ceribandin
+7b2f31|Di dorê de
+bc1f89|Dema girêdanê qediya. Di SmokyPostê de dîsa girê bidin.
+a608e9|Ji bo vê platformê rûpel an hesab nehatiye hilbijartin.
+347591|Ev malper êdî bi SmokyPostê ve ne girêdayî ye.
+ecd22a|Hesab an lîsansa we ya SmokyPost ne çalak e.
+4b472d|Ev platform di plana we de tune ye.
+852d39|Platformê destûr neda vê nivîsarê. Kontrol bikin ku hûn hê rêveberê rûpelê ne û dîsa girê bidin.
+5e0173|Platformê ev nivîsar asteng kir.
+c939dc|Platformê ev nivîsar wek dubare red kir.
+b96b3f|Instagram wêneyekî dixwaze. Wêneyekî sereke zêde bikin.
+191240|Platformê nikarîbû wêneyî bi kar bîne. Wêneyekî JPEG an PNG yê herî kêm 600 pîksel fireh biceribînin.
+28b253|Wêne nehat xwendin. Wêneyekî JPEG, PNG an WebP bi kar bînin.
+08c673|Wêne pir biçûk e. Wêneyekî herî kêm 600 pîksel fireh bi kar bînin.
+e99a00|SmokyPost nikarîbû wêneyî ji malpera we daxîne.
+7f8957|Wêne nehat amadekirin.
+7fa12c|Platform ne berdest bû. SmokyPost çend caran ceriband.
+bd9611|Platform nehat gihîştin. SmokyPost çend caran ceriband.
+582ab1|Instagram wêne di dema xwe de qebûl nekir.
+c19c4c|Platformê nivîsar red kir.
+8a0741|Hesabê ku ev nivîsar weşandiye êdî ne girêdayî ye. Nivîsarê li ser platformê bi xwe jê bibin.
+ad0394|Ev nivîsar bixweber nayê jêbirin. Li ser platformê bi xwe jê bibin.
+72082c|SmokyPost – Parvekirina Civakî ya Bixweber
+6b6724|Nivîsar û rûpelên nû û kevn bixweber li hesabên xwe yên medyaya civakî parve bikin. Hesabên pêşdebiran an mifteyên API ne pêwîst in.
