@@ -144,7 +144,7 @@ The plugin works in 98 languages and shows itself in your WordPress site languag
 
 = Who translated the plugin? Can I help? =
 
-English is the original. Turkish is written and checked by the author, a native Turkish speaker. The other languages were translated with an AI model and have not been reviewed by native speakers yet. We are looking for translation volunteers: if you speak one of these languages, please help on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/smokypost/) and fix anything that sounds wrong. Every correction is welcome, and we will follow what your language team prefers.
+English is the original. Turkish is written and checked by the author, a native Turkish speaker. We are looking for translation volunteers: if you speak one of the other languages, please help on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/smokypost/) and fix anything that sounds wrong. Every correction is welcome, and we will follow what your language team prefers.
 
 == Screenshots ==
 
