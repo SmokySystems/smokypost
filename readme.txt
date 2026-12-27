@@ -1,6 +1,6 @@
 === SmokyPost – Social Auto Share ===
 Contributors: smokysystems
-Tags: auto post, social sharing, facebook, instagram, bluesky
+Tags: auto post, crosspost, auto publish, bluesky, mastodon
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
