@@ -14,9 +14,9 @@ Automatically share new and old posts and pages to your social media accounts. N
 
 SmokyPost shares your WordPress posts and pages to your social media accounts when you publish them. Connect your accounts in a few clicks, choose a page for each platform, and keep publishing as usual. You do not need developer accounts or API keys: you sign in with your normal account and SmokyPost does the rest.
 
-**Available now:** Facebook Pages, Instagram business accounts, Bluesky, Mastodon and Tumblr. With the SmokyPost Pro add-on you can also share to Google Business Profile.
+**Available now:** Facebook Pages, Instagram business accounts, Bluesky, Mastodon, Threads and Tumblr. With the SmokyPost Pro add-on you can also share to Google Business Profile.
 
-**Coming soon:** LinkedIn company pages and Threads. The plugin is ready for them, but the platforms have to approve SmokyPost before everyone can connect an account. Until then, connecting these may not work yet. More platforms are on the way.
+**Coming soon:** LinkedIn company pages. The plugin is ready for them, but LinkedIn has to approve SmokyPost before everyone can connect an account. Until then, connecting LinkedIn may not work yet. More platforms are on the way.
 
 = What you get =
 
@@ -37,7 +37,7 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 = How it works =
 
 1. Install and activate the plugin, then create a free SmokyPost account from the SmokyPost screen in your WordPress admin.
-2. Connect Facebook, Instagram, Bluesky, Mastodon or Tumblr and choose an account. LinkedIn and Threads follow as soon as each platform approves SmokyPost.
+2. Connect Facebook, Instagram, Bluesky, Mastodon, Threads or Tumblr and choose an account. LinkedIn follows as soon as it approves SmokyPost.
 3. Publish a post. SmokyPost shares it with its title, excerpt, link and image.
 
 = Free and paid plans =
@@ -88,7 +88,7 @@ No. You sign in with your normal account; SmokyPost uses its own apps.
 
 = Which platforms are supported? =
 
-Facebook Pages, Instagram business and creator accounts, Bluesky accounts, Mastodon accounts (any Mastodon server) and Tumblr blogs work today. Google Business Profile works with the SmokyPost Pro add-on. LinkedIn company pages and Threads profiles are coming soon: SmokyPost is built for them, but each platform has to approve it before everyone can connect. More platforms are planned.
+Facebook Pages, Instagram business and creator accounts, Bluesky accounts, Mastodon accounts (any Mastodon server), Threads profiles and Tumblr blogs work today. Google Business Profile works with the SmokyPost Pro add-on. LinkedIn company pages are coming soon: SmokyPost is built for them, but LinkedIn has to approve it before everyone can connect. More platforms are planned.
 
 = Is it free? =
 
@@ -155,6 +155,9 @@ English is the original. Turkish is written and checked by the author, a native 
 5. Settings: content types, message template, hashtags, default image and rules for automatically created items.
 
 == Upgrade Notice ==
+
+= 0.3.13 =
+Threads is now open to everyone, also in the Free plan.
 
 = 0.3.12 =
 11 new languages: the plugin now speaks 98.
@@ -280,6 +283,9 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.3.13 =
+* Threads is now open to everyone: connect your Threads profile on the Platforms tab. It is included in the Free plan.
 
 = 0.3.12 =
 * 11 new languages, 98 in total: Javanese, Occitan, Kurdish (Kurmanji), Kyrgyz, Tatar, Cebuano, Gujarati, Marathi, Telugu, Kannada and Malayalam.
