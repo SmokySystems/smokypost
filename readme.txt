@@ -32,7 +32,7 @@ SmokyPost shares your WordPress posts and pages to your social media accounts wh
 * **Works with automated content.** Posts created by other plugins, importers, autoblogs, the REST API and WP-CLI are shared too. You can turn this off, and old imports are skipped.
 * **Any public post type.** Posts, pages, products and more.
 * **Editors and page builders.** Works with the block editor and the classic editor. SmokyPost reads your content the way visitors see it, so shortcodes, page builder content and lazy-loaded images are found.
-* **Your language.** English by default, it follows your site language. More than 80 languages are included and every text can be translated.
+* **Your language.** English by default, it follows your site language. It works in 98 languages, all included, and every text can be translated.
 
 = How it works =
 
@@ -140,7 +140,7 @@ See the External service section above for exactly what is sent and when.
 
 = Which languages does it support? =
 
-The plugin is translated into more than 80 languages and shows itself in your WordPress site language. Support is in English only: please write to us in English.
+The plugin works in 98 languages and shows itself in your WordPress site language. Support is in English only: please write to us in English.
 
 = Who translated the plugin? Can I help? =
 
