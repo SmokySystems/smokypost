@@ -22,6 +22,7 @@ final class Plugin {
 		add_filter( 'script_loader_src', array( self::class, 'keep_version' ), PHP_INT_MAX );
 		add_filter( 'style_loader_src', array( self::class, 'keep_version' ), PHP_INT_MAX );
 		if ( is_admin() ) {
+			SafePost::init();
 			Admin\Page::init();
 			Admin\PostList::init();
 		}

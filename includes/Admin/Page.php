@@ -10,6 +10,7 @@ namespace SmokyPost\Admin;
 use SmokyPost\Api;
 use SmokyPost\Editor;
 use SmokyPost\Mailer;
+use SmokyPost\SafePost;
 use SmokyPost\Settings;
 use SmokyPost\Status;
 
@@ -85,7 +86,7 @@ final class Page {
 
 	public static function enqueue_admin_js() {
 		wp_enqueue_style( 'smokypost-admin', SMOKYPOST_URL . 'assets/css/admin.css', array(), SMOKYPOST_VERSION );
-		wp_enqueue_script( 'smokypost-admin', SMOKYPOST_URL . 'assets/js/admin.js', array(), SMOKYPOST_VERSION, true );
+		wp_enqueue_script( 'smokypost-admin', SMOKYPOST_URL . 'assets/js/admin.js', array( SafePost::SCRIPT ), SMOKYPOST_VERSION, true );
 		wp_localize_script(
 			'smokypost-admin',
 			'smokypostAdmin',

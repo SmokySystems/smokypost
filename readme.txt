@@ -4,7 +4,7 @@ Tags: auto post, crosspost, auto publish, bluesky, mastodon
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.13
+Stable tag: 0.3.14
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -283,6 +283,9 @@ After paying you are taken back to your own site.
 New: upgrade to a paid plan from the Account tab.
 
 == Changelog ==
+
+= 0.3.14 =
+* "Share now", the settings and the SmokyPost box in the classic editor now work on servers with a strict firewall (ModSecurity). Before, the firewall could answer "403 Forbidden" when a text contained HTML or certain words.
 
 = 0.3.13 =
 * Threads is now open to everyone: connect your Threads profile on the Platforms tab. It is included in the Free plan.

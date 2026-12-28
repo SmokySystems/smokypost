@@ -164,7 +164,7 @@ final class Editor {
 		wp_enqueue_script(
 			'smokypost-editor',
 			SMOKYPOST_URL . 'assets/js/editor.js',
-			array( 'wp-plugins', 'wp-edit-post', 'wp-editor', 'wp-block-editor', 'wp-element', 'wp-components', 'wp-data', 'wp-i18n', 'wp-api-fetch', 'wp-hooks' ),
+			array( 'wp-plugins', 'wp-edit-post', 'wp-editor', 'wp-block-editor', 'wp-element', 'wp-components', 'wp-data', 'wp-i18n', 'wp-api-fetch', 'wp-hooks', SafePost::SCRIPT ),
 			SMOKYPOST_VERSION,
 			true
 		);

@@ -215,6 +215,7 @@
 			var extra = hooks ? hooks.applyFilters( 'smokypost.shareNowFields', {}, post.meta ) : {};
 			Object.keys( extra || {} ).forEach( function ( key ) { body.append( key, extra[ key ] ); } );
 			chosen.forEach( function ( p ) { body.append( 'platforms[]', p ); } );
+			window.smokypostPack( body );
 			busyState[ 1 ]( true );
 			window.fetch( data.ajaxUrl, { method: 'POST', credentials: 'same-origin', body: body } )
 				.then( function ( r ) { return r.json(); } )

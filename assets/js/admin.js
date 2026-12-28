@@ -190,6 +190,7 @@
 				body.append( 'share_at', shareAt.value );
 			}
 		}
+		window.smokypostPack( body );
 		if ( out ) {
 			out.textContent = ' ' + ( cfg.working || '…' );
 		}
